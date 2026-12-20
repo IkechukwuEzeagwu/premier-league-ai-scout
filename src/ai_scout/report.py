@@ -491,3 +491,91 @@ def write_targets(t, cfg: dict, out_dir: Path) -> Path:
     pd.concat(frames).sort_values(["slot", "total"], ascending=[True, False]).to_csv(
         out_dir / "03_candidates.csv", index=False)
     return md
+
+
+# ------------------------------------------------------------------ Stage 7: scouting reports
+def _slug(text: str) -> str:
+    from .names import norm_name
+    return norm_name(text).replace(" ", "_")
+
+
+def render_scout_report(r) -> str:
+    p, rep = r.payload, r.report
+    pl, rt = p["player"], p["rating"]
+    L = [f"# {pl['name']} — {p['slot']} · {_title(p['role'].replace(' ', '_'))}", ""]
+    L.append(f"**{r.verdict}** · {star_label(rt['stars_now'])} now · {star_label(rt['stars_potential_estimate'])} "
+             f"potential (estimate) · {p['horizon']} · {p['budget_tier']} budget")
+    L.append("")
+    L.append(f"{pl['club_now']} · age {pl['age']:.0f} · {pl['fc27_positions']} · market value "
+             f"€{pl['market_value_eur_m']:g}m ({pl['market_value_source']}, {pl['market_value_date']}) · contract until {pl['contract_until']} · "
+             f"{pl['minutes_2025_26']} min in {pl['league_2025_26']} 2025-26")
+    L.append("")
+    L.append(f"> {rep['headline']}")
+    L.append("")
+    for title, f in [("Why he fits the need", "why_he_fits_the_need"),
+                     ("Role at United", "tactical_role_at_united"),
+                     ("Compared with the current starter", "comparison_to_current_starter"),
+                     ("Horizon", "horizon_rationale"), ("Budget", "budget_rationale")]:
+        L += [f"**{title}.** {rep[f]}", ""]
+    L += ["**Strengths**", ""] + [f"- {x}" for x in rep["strengths"]] + [""]
+    L += ["**Concerns**", ""] + [f"- {x}" for x in rep["concerns"]] + [""]
+    L += ["## Must verify live", ""] + [f"- [ ] {x}" for x in rep["must_verify"]] + [""]
+    L.append("## The numbers behind this report")
+    L.append("")
+    rows = [[m["metric"], f"{m['weight_in_role']:.0%}", _fmt(m["player_percentile"]),
+             _fmt(m["current_starter_percentile"]), _fmt(m["europe_top5_average_percentile"])]
+            for m in p["role_metrics_percentiles"]]
+    L.append(_table(["Metric", "Weight", pl["name"], p["current_starter"]["name"], "Europe top-5 avg"], rows))
+    L.append("")
+    b = p["rating"]["benchmarks_role_score"]
+    L.append(f"Role score {rt['role_score_0_100']} (current starter {p['current_starter']['role_score_0_100']}; "
+             f"PL top-5 avg {b['premier_league_top5_average']}; Europe top-5 avg {b['europe_top5_average']}). "
+             "Percentiles are against players eligible for the role in the top-5 leagues, 2025-26.")
+    L.append("")
+    L.append("Risk flags: " + ("; ".join(p["risk_factors"]) or "none") + "."
+             + (" In his favour: " + "; ".join(p["reassurances"]) + "." if p.get("reassurances") else ""))
+    L.append("")
+    status = r.status + (f" — numbers not found in the data: {', '.join(r.unsupported)}" if r.unsupported else "")
+    L.append(f"*Report status: {status}." + (f" Written by {r.model}" if r.model else "") +
+             " from the facts above only. Character, fitness and availability are not known to the data.*")
+    L.append("")
+    return "\n".join(L)
+
+
+def write_scout_reports(reports: list, cfg: dict, out_dir: Path) -> Path:
+    folder = out_dir / "04_reports"
+    folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.glob("*.md"):
+        old.unlink()
+    L = [f"# {cfg['club']}: scouting reports", ""]
+    L.append(f"{len(reports)} reports, one per player in the target grids (`03_targets.md`). Each report uses only "
+             "facts computed by the pipeline and ends with a checklist for live scouting. The verdict comes from "
+             "the pipeline (grid rank, total score, preferred horizon), not from the language model.")
+    L.append("")
+    counts = pd.Series([r.status.split(" (")[0] for r in reports]).value_counts().to_dict()
+    L.append("Status: " + ", ".join(f"{v} {k}" for k, v in counts.items()) + ".")
+    if reports and reports[0].llm_error:
+        L.append("")
+        L.append(f"⚠️ The language model could not be used ({reports[0].llm_error}). These are template reports "
+                 "built from the same facts; rerun `python -m ai_scout reports` when the API is available.")
+    L.append("")
+    for slot_key in dict.fromkeys(r.key for r in reports):
+        group = [r for r in reports if r.key == slot_key]
+        L.append(f"## {group[0].slot} · {_title(group[0].role)}")
+        L.append("")
+        rows = []
+        for r in sorted(group, key=lambda r: (-{"Priority target": 2, "Strong option": 1}.get(r.verdict, 0),
+                                              -r.payload["score_breakdown_0_100"]["total"])):
+            fname = f"{r.slot}_{_slug(r.player)}.md"
+            (folder / fname).write_text(render_scout_report(r), encoding="utf-8")
+            pl = r.payload["player"]
+            rows.append([f"[{r.player}](04_reports/{fname})", r.verdict, pl["club_now"], f"{pl['age']:.0f}",
+                         r.payload["horizon"], r.payload["budget_tier"],
+                         star_label(r.payload["rating"]["stars_now"]),
+                         f"{r.payload['score_breakdown_0_100']['total']:.0f}", r.status])
+        L.append(_table(["Player", "Verdict", "Club", "Age", "Horizon", "Budget", "Stars now", "Total", "Status"],
+                        rows))
+        L.append("")
+    index = out_dir / "04_reports.md"
+    index.write_text("\n".join(L), encoding="utf-8")
+    return index

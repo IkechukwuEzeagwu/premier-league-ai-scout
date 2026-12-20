@@ -265,6 +265,7 @@ def candidates_for(u: Universe, cfg: dict, role: str, slot: str, ctx: dict) -> p
     tm = ctx["tm"].loc[mask]
     c["market_value_eur"] = tm["tm_market_value_eur"]
     c["tm_contract_until"] = pd.to_datetime(tm["tm_contract_until"])
+    c["tm_club"] = tm["tm_club"]
     c["budget"] = c["market_value_eur"].map(lambda v: budget_tier(v, cfg["budget_tiers_eur_m"]))
     c["injured_gws"] = ctx["injuries"].reindex(c.index)
 

@@ -374,6 +374,14 @@ REPORT_SCHEMA fields:
 
 The call uses the OpenAI Responses API with strict JSON-schema output, and the key comes from the `OPENAI_API_KEY` environment variable. Check parameter names against the current SDK when you build it. After the call, a **fact checker** pulls every number out of the text and rejects any that is not in the payload. It retries once, then sends the report for human review.
 
+**As built (20 Dec 2026)** — `src/ai_scout/scout_reports.py`, index `04_reports.md`, one file per player in `04_reports/`:
+
+- One report per player in the target grids (68 for United). The payload holds only pipeline facts: player details, role score and stars, benchmarks, role-metric percentiles next to the current starter and the Europe top-5 average, need and reasons, risk flags, score breakdown.
+- Call (checked against the `openai` SDK source, v3.74): `client.responses.create(model, instructions, input, text={"format": {"type": "json_schema", "name": "scouting_report", "schema": ..., "strict": True}}, store=False)`. The model is set in the club config (`gpt-5.4-mini`, low reasoning effort); responses are cached by payload hash in `data/processed/llm_cache/`.
+- The **verdict** (Priority target / Strong option / Monitor) is computed by the pipeline from grid rank, total and preferred horizon, so the LLM never ranks players. `verdict` was dropped from the LLM schema.
+- **Fact checker**: every number in the text must match a payload number (rounding allowed). One retry lists the offending numbers; a second failure is marked "needs human review" with the numbers shown.
+- If the API cannot be used (no key, no credit), one test call fails and every report is written from a **template** using the same payload, with the reason printed in the index. `--no-llm` forces the template; `--limit N` caps the run.
+
 ### Stage 8: Outputs
 
 ```
@@ -421,7 +429,7 @@ Example grid layout (for one need):
 | 5 | Needs analysis + team-style check | Done: `reports/manchester_united_2026-12-20/02_needs.md` |
 | 6 | Growth model (stars_potential), risk score, market-inefficiency index | v0 done (age-curve potential); learned growth model not yet |
 | 7 | 3 × 3 target grid + shadow squad | Done: `reports/manchester_united_2026-12-20/03_targets.md` |
-| 8 | LLM reports + fact checker | Next |
+| 8 | LLM reports + fact checker | Built and tested; LLM run waiting for API credit (template reports for now) |
 | 9 | Backtest + write-up | |
 | 10 | *(Optional)* Streamlit app: choose a club, edit weights, regenerate | |
 
@@ -433,6 +441,7 @@ python -m ai_scout download          # needs a Kaggle account (KAGGLE_USERNAME /
 python -m ai_scout audit --config configs/man_utd.yaml   # 01_squad_audit.md
 python -m ai_scout needs --config configs/man_utd.yaml   # 01 + 02_needs.md and 02_briefs.json
 python -m ai_scout targets --config configs/man_utd.yaml # 01 + 02 + 03_targets.md, 03_targets.json
+python -m ai_scout reports --config configs/man_utd.yaml # 01-03 + 04_reports.md (needs OPENAI_API_KEY; --no-llm for templates)
 pytest
 ```
 

@@ -58,5 +58,8 @@ benchmark_pool:
   europe:         {competitions: ["ENG-Premier League", "ESP-La Liga", "ITA-Serie A", "GER-Bundesliga", "FRA-Ligue 1"]}
 role_familiarity_weight: 0.05         # weight of EA's FC IQ role rating in the fit score (game data, kept small)
 llm:
-  model: "SET_CURRENT_OPENAI_MODEL"
-  temperature: 0.3
+  # OpenAI Responses API. Models available to the key were listed on 20 Dec 2026;
+  # the mini model keeps a full run (~100 reports) to a few dollars.
+  model: "gpt-5.4-mini"
+  reasoning_effort: "low"
+  max_output_tokens: 4000
