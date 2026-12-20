@@ -1,0 +1,131 @@
+player,age,fc_positions,score,stars,pl_rank,role_positions_ok,pl_n,eu_rank,eu_n,gap_pl_top5,gap_eu_top5,minutes_2025_26,clubs_2025_26,minutes_2026_27,low_sample,eaId,formation,slot,role
+Senne Lammens,24,GK,49.2,3.5,5.0,True,24,61.0,113,11.2,34.9,2880.0,Manchester Utd,1350.0,False,254803,4-2-3-1,GK,ball_playing_keeper
+Karl Darlow,36,GK,29.6,2.5,16.0,True,24,101.0,113,30.8,54.6,1980.0,Leeds United,,False,193331,4-2-3-1,GK,ball_playing_keeper
+Tom Heaton,40,GK,,,,True,24,,113,,,,,,True,163264,4-2-3-1,GK,ball_playing_keeper
+Amad,24,RM/RB/RW,70.6,3.5,17.0,True,82,69.0,436,13.5,17.7,2341.0,Manchester Utd,475.0,False,254088,4-2-3-1,RB,wingback
+Diogo Dalot,27,RB/LB/RM/LM,62.8,3.0,25.0,True,82,126.0,436,21.3,25.5,2614.0,Manchester Utd,1086.0,False,234574,4-2-3-1,RB,wingback
+Noussair Mazraoui,29,RB/CB,49.6,2.5,46.0,True,82,236.0,436,34.5,38.7,985.0,Manchester Utd,274.0,False,236401,4-2-3-1,RB,wingback
+Lisandro Martínez,28,CB,66.4,3.5,8.0,True,80,64.0,416,9.4,15.7,1233.0,Manchester Utd,792.0,False,239301,4-2-3-1,RCB,ball_playing_defender
+Harry Maguire,33,CB,59.0,3.5,20.0,True,80,127.0,416,16.8,23.1,1653.0,Manchester Utd,1179.0,False,203263,4-2-3-1,RCB,ball_playing_defender
+Leny Yoro,21,CB,54.5,3.0,27.0,True,80,160.0,416,21.2,27.6,1740.0,Manchester Utd,632.0,False,269087,4-2-3-1,RCB,ball_playing_defender
+Noussair Mazraoui,29,RB/CB,54.2,3.0,30.0,True,80,167.0,416,21.5,27.9,985.0,Manchester Utd,274.0,False,236401,4-2-3-1,RCB,ball_playing_defender
+Ayden Heaven,20,CB,46.8,2.5,43.0,True,80,245.0,416,29.0,35.4,924.0,Manchester Utd,342.0,False,75087,4-2-3-1,RCB,ball_playing_defender
+Matthijs de Ligt,27,CB,44.9,2.5,51.0,True,80,266.0,416,30.9,37.3,1170.0,Manchester Utd,257.0,False,235243,4-2-3-1,RCB,ball_playing_defender
+Harry Maguire,33,CB,63.4,3.5,13.0,True,80,71.0,416,9.7,15.7,1653.0,Manchester Utd,1179.0,False,203263,4-2-3-1,LCB,defender
+Noussair Mazraoui,29,RB/CB,59.4,3.0,24.0,True,80,100.0,416,13.6,19.7,985.0,Manchester Utd,274.0,False,236401,4-2-3-1,LCB,defender
+Leny Yoro,21,CB,59.3,3.0,25.0,True,80,101.0,416,13.8,19.8,1740.0,Manchester Utd,632.0,False,269087,4-2-3-1,LCB,defender
+Matthijs de Ligt,27,CB,55.1,3.0,35.0,True,80,160.0,416,18.0,24.0,1170.0,Manchester Utd,257.0,False,235243,4-2-3-1,LCB,defender
+Ayden Heaven,20,CB,49.0,2.5,50.0,True,80,235.0,416,24.1,30.1,924.0,Manchester Utd,342.0,False,75087,4-2-3-1,LCB,defender
+Lisandro Martínez,28,CB,48.9,2.5,51.0,True,80,236.0,416,24.1,30.2,1233.0,Manchester Utd,792.0,False,239301,4-2-3-1,LCB,defender
+Patrick Dorgu,22,LM/LB,84.1,4.0,5.0,True,82,24.0,436,3.4,10.3,1449.0,Manchester Utd,427.0,False,277432,4-2-3-1,LB,attacking_wingback
+Diogo Dalot,27,RB/LB/RM/LM,65.1,3.5,22.0,True,82,136.0,436,22.3,29.2,2614.0,Manchester Utd,1086.0,False,234574,4-2-3-1,LB,attacking_wingback
+Luke Shaw,31,LB/CDM,31.2,2.0,67.0,True,82,331.0,436,56.3,63.1,3219.0,Manchester Utd,693.0,False,205988,4-2-3-1,LB,attacking_wingback
+Harry Amass,19,LB/CM/LM/LW,,,,True,82,,436,,,,,,True,273599,4-2-3-1,LB,attacking_wingback
+Manuel Ugarte,25,CDM/CM,71.3,3.5,17.0,True,114,49.0,559,11.7,15.9,887.0,Manchester Utd,,True,253306,4-2-3-1,RDM,holding
+Kobbie Mainoo,21,CDM/CM,69.2,3.5,18.0,True,114,60.0,559,13.8,18.0,1662.0,Manchester Utd,862.0,False,269136,4-2-3-1,RDM,holding
+Carlos Baleba,22,CDM/CM,68.2,3.5,23.0,True,114,72.0,559,14.8,19.0,1652.0,Brighton,233.0,False,272500,4-2-3-1,RDM,holding
+Luke Shaw,31,LB/CDM,67.2,3.5,24.0,True,114,78.0,559,15.9,20.1,3219.0,Manchester Utd,693.0,False,205988,4-2-3-1,RDM,holding
+Andrey Santos,22,CM/CDM,61.0,3.0,40.0,True,114,161.0,559,22.0,26.2,1260.0,Chelsea,510.0,False,273018,4-2-3-1,RDM,holding
+Youri Tielemans,29,CM/CDM/CAM,58.1,3.0,54.0,True,114,194.0,559,25.0,29.2,1862.0,Aston Villa,1025.0,False,216393,4-2-3-1,RDM,holding
+Mason Mount,27,CAM/CDM/CM/LM/LW,51.2,2.5,71.0,True,114,286.0,559,31.9,36.1,1017.0,Manchester Utd,382.0,False,233064,4-2-3-1,RDM,holding
+Bruno Fernandes,32,CAM/CM,37.5,2.0,97.0,True,114,419.0,559,45.6,49.8,3063.0,Manchester Utd,1260.0,False,212198,4-2-3-1,RDM,holding
+Harry Amass,19,LB/CM/LM/LW,,,,True,114,,559,,,,,,True,273599,4-2-3-1,RDM,holding
+Bruno Fernandes,32,CAM/CM,75.5,3.5,13.0,True,114,75.0,559,13.9,20.7,3063.0,Manchester Utd,1260.0,False,212198,4-2-3-1,LDM,deep_lying_playmaker
+Kobbie Mainoo,21,CDM/CM,73.0,3.5,15.0,True,114,89.0,559,16.4,23.1,1662.0,Manchester Utd,862.0,False,269136,4-2-3-1,LDM,deep_lying_playmaker
+Youri Tielemans,29,CM/CDM/CAM,71.6,3.5,18.0,True,114,99.0,559,17.8,24.5,1862.0,Aston Villa,1025.0,False,216393,4-2-3-1,LDM,deep_lying_playmaker
+Mason Mount,27,CAM/CDM/CM/LM/LW,65.5,3.5,26.0,True,114,135.0,559,23.8,30.6,1017.0,Manchester Utd,382.0,False,233064,4-2-3-1,LDM,deep_lying_playmaker
+Manuel Ugarte,25,CDM/CM,56.7,3.0,51.0,True,114,210.0,559,32.7,39.5,887.0,Manchester Utd,,True,253306,4-2-3-1,LDM,deep_lying_playmaker
+Andrey Santos,22,CM/CDM,52.3,2.5,63.0,True,114,254.0,559,37.1,43.9,1260.0,Chelsea,510.0,False,273018,4-2-3-1,LDM,deep_lying_playmaker
+Carlos Baleba,22,CDM/CM,51.3,2.5,66.0,True,114,268.0,559,38.1,44.9,1652.0,Brighton,233.0,False,272500,4-2-3-1,LDM,deep_lying_playmaker
+Luke Shaw,31,LB/CDM,48.6,2.5,71.0,True,114,293.0,559,40.8,47.5,3219.0,Manchester Utd,693.0,False,205988,4-2-3-1,LDM,deep_lying_playmaker
+Harry Amass,19,LB/CM/LM/LW,,,,True,114,,559,,,,,,True,273599,4-2-3-1,LDM,deep_lying_playmaker
+Bruno Fernandes,32,CAM/CM,84.6,4.0,6.0,True,126,41.0,649,6.0,12.1,3063.0,Manchester Utd,1260.0,False,212198,4-2-3-1,CAM,playmaker
+Matheus Cunha,27,LM/CAM/ST/LW,68.0,3.5,30.0,True,126,151.0,649,22.6,28.7,2494.0,Manchester Utd,874.0,False,240243,4-2-3-1,CAM,playmaker
+Youri Tielemans,29,CM/CDM/CAM,67.8,3.5,31.0,True,126,155.0,649,22.8,28.9,1862.0,Aston Villa,1025.0,False,216393,4-2-3-1,CAM,playmaker
+Mason Mount,27,CAM/CDM/CM/LM/LW,63.5,3.5,38.0,True,126,200.0,649,27.1,33.3,1017.0,Manchester Utd,382.0,False,233064,4-2-3-1,CAM,playmaker
+Kobbie Mainoo,21,CDM/CM,61.1,3.0,44.0,True,126,219.0,649,29.5,35.7,1662.0,Manchester Utd,862.0,False,269136,4-2-3-1,CAM,playmaker
+Manuel Ugarte,25,CDM/CM,38.4,2.0,93.0,True,126,437.0,649,52.2,58.4,887.0,Manchester Utd,,True,253306,4-2-3-1,CAM,playmaker
+Andrey Santos,22,CM/CDM,34.6,2.0,97.0,True,126,471.0,649,56.0,62.1,1260.0,Chelsea,510.0,False,273018,4-2-3-1,CAM,playmaker
+Carlos Baleba,22,CDM/CM,25.0,1.5,114.0,True,126,548.0,649,65.6,71.7,1652.0,Brighton,233.0,False,272500,4-2-3-1,CAM,playmaker
+Harry Amass,19,LB/CM/LM/LW,,,,True,126,,649,,,,,,True,273599,4-2-3-1,CAM,playmaker
+Amad,24,RM/RB/RW,80.0,3.5,12.0,True,125,65.0,613,11.5,17.8,2341.0,Manchester Utd,475.0,False,254088,4-2-3-1,RW,inside_forward
+Bryan Mbeumo,27,RM/RW/ST,74.4,3.5,25.0,True,125,109.0,613,17.1,23.4,2609.0,Manchester Utd,1168.0,False,243014,4-2-3-1,RW,inside_forward
+Shea Lacey,19,RM/RW,55.4,3.0,65.0,True,125,283.0,613,36.2,42.5,43.0,Manchester Utd,89.0,True,278124,4-2-3-1,RW,inside_forward
+Diogo Dalot,27,RB/LB/RM/LM,33.2,2.0,92.0,True,125,424.0,613,58.3,64.6,2614.0,Manchester Utd,1086.0,False,234574,4-2-3-1,RW,inside_forward
+Marcus Rashford,29,LW/LM/ST,92.7,4.0,3.0,True,125,17.0,613,-1.2,5.1,1763.0,Barcelona,397.0,False,231677,4-2-3-1,LW,inside_forward
+Matheus Cunha,27,LM/CAM/ST/LW,74.7,3.5,23.0,True,125,107.0,613,16.9,23.2,2494.0,Manchester Utd,874.0,False,240243,4-2-3-1,LW,inside_forward
+Patrick Dorgu,22,LM/LB,57.2,3.0,59.0,True,125,264.0,613,34.4,40.7,1449.0,Manchester Utd,427.0,False,277432,4-2-3-1,LW,inside_forward
+Mason Mount,27,CAM/CDM/CM/LM/LW,55.7,3.0,64.0,True,125,282.0,613,35.8,42.1,1017.0,Manchester Utd,382.0,False,233064,4-2-3-1,LW,inside_forward
+Diogo Dalot,27,RB/LB/RM/LM,33.2,2.0,92.0,True,125,424.0,613,58.3,64.6,2614.0,Manchester Utd,1086.0,False,234574,4-2-3-1,LW,inside_forward
+Harry Amass,19,LB/CM/LM/LW,,,,True,125,,613,,,,,,True,273599,4-2-3-1,LW,inside_forward
+Marcus Rashford,29,LW/LM/ST,85.6,4.5,1.0,True,53,7.0,299,-11.3,6.6,1763.0,Barcelona,397.0,False,231677,4-2-3-1,ST,advanced_forward
+Joshua Zirkzee,25,ST,77.1,4.0,3.0,True,53,25.0,299,-2.8,15.2,626.0,Manchester Utd,352.0,True,250961,4-2-3-1,ST,advanced_forward
+Benjamin Šeško,23,ST,62.8,3.5,9.0,True,53,83.0,299,11.5,29.4,1643.0,Manchester Utd,80.0,False,260592,4-2-3-1,ST,advanced_forward
+Bryan Mbeumo,27,RM/RW/ST,61.1,3.5,11.0,True,53,93.0,299,13.2,31.2,2609.0,Manchester Utd,1168.0,False,243014,4-2-3-1,ST,advanced_forward
+Matheus Cunha,27,LM/CAM/ST/LW,46.9,3.0,26.0,True,53,168.0,299,27.3,45.3,2494.0,Manchester Utd,874.0,False,240243,4-2-3-1,ST,advanced_forward
+Senne Lammens,24,GK,49.2,3.5,5.0,True,24,61.0,113,11.2,34.9,2880.0,Manchester Utd,1350.0,False,254803,4-3-3,GK,ball_playing_keeper
+Karl Darlow,36,GK,29.6,2.5,16.0,True,24,101.0,113,30.8,54.6,1980.0,Leeds United,,False,193331,4-3-3,GK,ball_playing_keeper
+Tom Heaton,40,GK,,,,True,24,,113,,,,,,True,163264,4-3-3,GK,ball_playing_keeper
+Amad,24,RM/RB/RW,70.6,3.5,17.0,True,82,69.0,436,13.5,17.7,2341.0,Manchester Utd,475.0,False,254088,4-3-3,RB,wingback
+Diogo Dalot,27,RB/LB/RM/LM,62.8,3.0,25.0,True,82,126.0,436,21.3,25.5,2614.0,Manchester Utd,1086.0,False,234574,4-3-3,RB,wingback
+Noussair Mazraoui,29,RB/CB,49.6,2.5,46.0,True,82,236.0,436,34.5,38.7,985.0,Manchester Utd,274.0,False,236401,4-3-3,RB,wingback
+Lisandro Martínez,28,CB,66.4,3.5,8.0,True,80,64.0,416,9.4,15.7,1233.0,Manchester Utd,792.0,False,239301,4-3-3,RCB,ball_playing_defender
+Harry Maguire,33,CB,59.0,3.5,20.0,True,80,127.0,416,16.8,23.1,1653.0,Manchester Utd,1179.0,False,203263,4-3-3,RCB,ball_playing_defender
+Leny Yoro,21,CB,54.5,3.0,27.0,True,80,160.0,416,21.2,27.6,1740.0,Manchester Utd,632.0,False,269087,4-3-3,RCB,ball_playing_defender
+Noussair Mazraoui,29,RB/CB,54.2,3.0,30.0,True,80,167.0,416,21.5,27.9,985.0,Manchester Utd,274.0,False,236401,4-3-3,RCB,ball_playing_defender
+Ayden Heaven,20,CB,46.8,2.5,43.0,True,80,245.0,416,29.0,35.4,924.0,Manchester Utd,342.0,False,75087,4-3-3,RCB,ball_playing_defender
+Matthijs de Ligt,27,CB,44.9,2.5,51.0,True,80,266.0,416,30.9,37.3,1170.0,Manchester Utd,257.0,False,235243,4-3-3,RCB,ball_playing_defender
+Harry Maguire,33,CB,63.4,3.5,13.0,True,80,71.0,416,9.7,15.7,1653.0,Manchester Utd,1179.0,False,203263,4-3-3,LCB,defender
+Noussair Mazraoui,29,RB/CB,59.4,3.0,24.0,True,80,100.0,416,13.6,19.7,985.0,Manchester Utd,274.0,False,236401,4-3-3,LCB,defender
+Leny Yoro,21,CB,59.3,3.0,25.0,True,80,101.0,416,13.8,19.8,1740.0,Manchester Utd,632.0,False,269087,4-3-3,LCB,defender
+Matthijs de Ligt,27,CB,55.1,3.0,35.0,True,80,160.0,416,18.0,24.0,1170.0,Manchester Utd,257.0,False,235243,4-3-3,LCB,defender
+Ayden Heaven,20,CB,49.0,2.5,50.0,True,80,235.0,416,24.1,30.1,924.0,Manchester Utd,342.0,False,75087,4-3-3,LCB,defender
+Lisandro Martínez,28,CB,48.9,2.5,51.0,True,80,236.0,416,24.1,30.2,1233.0,Manchester Utd,792.0,False,239301,4-3-3,LCB,defender
+Patrick Dorgu,22,LM/LB,84.1,4.0,5.0,True,82,24.0,436,3.4,10.3,1449.0,Manchester Utd,427.0,False,277432,4-3-3,LB,attacking_wingback
+Diogo Dalot,27,RB/LB/RM/LM,65.1,3.5,22.0,True,82,136.0,436,22.3,29.2,2614.0,Manchester Utd,1086.0,False,234574,4-3-3,LB,attacking_wingback
+Luke Shaw,31,LB/CDM,31.2,2.0,67.0,True,82,331.0,436,56.3,63.1,3219.0,Manchester Utd,693.0,False,205988,4-3-3,LB,attacking_wingback
+Harry Amass,19,LB/CM/LM/LW,,,,True,82,,436,,,,,,True,273599,4-3-3,LB,attacking_wingback
+Manuel Ugarte,25,CDM/CM,71.3,3.5,17.0,True,114,49.0,559,11.7,15.9,887.0,Manchester Utd,,True,253306,4-3-3,CDM,holding
+Kobbie Mainoo,21,CDM/CM,69.2,3.5,18.0,True,114,60.0,559,13.8,18.0,1662.0,Manchester Utd,862.0,False,269136,4-3-3,CDM,holding
+Carlos Baleba,22,CDM/CM,68.2,3.5,23.0,True,114,72.0,559,14.8,19.0,1652.0,Brighton,233.0,False,272500,4-3-3,CDM,holding
+Luke Shaw,31,LB/CDM,67.2,3.5,24.0,True,114,78.0,559,15.9,20.1,3219.0,Manchester Utd,693.0,False,205988,4-3-3,CDM,holding
+Andrey Santos,22,CM/CDM,61.0,3.0,40.0,True,114,161.0,559,22.0,26.2,1260.0,Chelsea,510.0,False,273018,4-3-3,CDM,holding
+Youri Tielemans,29,CM/CDM/CAM,58.1,3.0,54.0,True,114,194.0,559,25.0,29.2,1862.0,Aston Villa,1025.0,False,216393,4-3-3,CDM,holding
+Mason Mount,27,CAM/CDM/CM/LM/LW,51.2,2.5,71.0,True,114,286.0,559,31.9,36.1,1017.0,Manchester Utd,382.0,False,233064,4-3-3,CDM,holding
+Bruno Fernandes,32,CAM/CM,37.5,2.0,97.0,True,114,419.0,559,45.6,49.8,3063.0,Manchester Utd,1260.0,False,212198,4-3-3,CDM,holding
+Harry Amass,19,LB/CM/LM/LW,,,,True,114,,559,,,,,,True,273599,4-3-3,CDM,holding
+Bruno Fernandes,32,CAM/CM,71.3,3.5,10.0,True,109,47.0,540,8.0,15.7,3063.0,Manchester Utd,1260.0,False,212198,4-3-3,RCM,box_to_box
+Mason Mount,27,CAM/CDM/CM/LM/LW,70.1,3.5,14.0,True,109,57.0,540,9.2,16.9,1017.0,Manchester Utd,382.0,False,233064,4-3-3,RCM,box_to_box
+Manuel Ugarte,25,CDM/CM,65.7,3.5,23.0,True,109,94.0,540,13.5,21.2,887.0,Manchester Utd,,True,253306,4-3-3,RCM,box_to_box
+Kobbie Mainoo,21,CDM/CM,64.7,3.5,24.0,True,109,100.0,540,14.5,22.2,1662.0,Manchester Utd,862.0,False,269136,4-3-3,RCM,box_to_box
+Youri Tielemans,29,CM/CDM/CAM,62.6,3.5,31.0,True,109,131.0,540,16.6,24.3,1862.0,Aston Villa,1025.0,False,216393,4-3-3,RCM,box_to_box
+Andrey Santos,22,CM/CDM,49.2,2.5,72.0,True,109,291.0,540,30.0,37.7,1260.0,Chelsea,510.0,False,273018,4-3-3,RCM,box_to_box
+Carlos Baleba,22,CDM/CM,44.2,2.0,84.0,True,109,352.0,540,35.1,42.8,1652.0,Brighton,233.0,False,272500,4-3-3,RCM,box_to_box
+Matheus Cunha,27,LM/CAM/ST/LW,,,,False,109,,540,,,2494.0,Manchester Utd,874.0,False,240243,4-3-3,RCM,box_to_box
+Luke Shaw,31,LB/CDM,,,,False,109,,540,,,3219.0,Manchester Utd,693.0,False,205988,4-3-3,RCM,box_to_box
+Harry Amass,19,LB/CM/LM/LW,,,,True,109,,540,,,,,,True,273599,4-3-3,RCM,box_to_box
+Bruno Fernandes,32,CAM/CM,84.6,4.0,6.0,True,126,41.0,649,6.0,12.1,3063.0,Manchester Utd,1260.0,False,212198,4-3-3,LCM,playmaker
+Matheus Cunha,27,LM/CAM/ST/LW,68.0,3.5,30.0,True,126,151.0,649,22.6,28.7,2494.0,Manchester Utd,874.0,False,240243,4-3-3,LCM,playmaker
+Youri Tielemans,29,CM/CDM/CAM,67.8,3.5,31.0,True,126,155.0,649,22.8,28.9,1862.0,Aston Villa,1025.0,False,216393,4-3-3,LCM,playmaker
+Mason Mount,27,CAM/CDM/CM/LM/LW,63.5,3.5,38.0,True,126,200.0,649,27.1,33.3,1017.0,Manchester Utd,382.0,False,233064,4-3-3,LCM,playmaker
+Kobbie Mainoo,21,CDM/CM,61.1,3.0,44.0,True,126,219.0,649,29.5,35.7,1662.0,Manchester Utd,862.0,False,269136,4-3-3,LCM,playmaker
+Manuel Ugarte,25,CDM/CM,38.4,2.0,93.0,True,126,437.0,649,52.2,58.4,887.0,Manchester Utd,,True,253306,4-3-3,LCM,playmaker
+Andrey Santos,22,CM/CDM,34.6,2.0,97.0,True,126,471.0,649,56.0,62.1,1260.0,Chelsea,510.0,False,273018,4-3-3,LCM,playmaker
+Carlos Baleba,22,CDM/CM,25.0,1.5,114.0,True,126,548.0,649,65.6,71.7,1652.0,Brighton,233.0,False,272500,4-3-3,LCM,playmaker
+Luke Shaw,31,LB/CDM,,,,False,126,,649,,,3219.0,Manchester Utd,693.0,False,205988,4-3-3,LCM,playmaker
+Harry Amass,19,LB/CM/LM/LW,,,,True,126,,649,,,,,,True,273599,4-3-3,LCM,playmaker
+Amad,24,RM/RB/RW,80.0,3.5,12.0,True,125,65.0,613,11.5,17.8,2341.0,Manchester Utd,475.0,False,254088,4-3-3,RW,inside_forward
+Bryan Mbeumo,27,RM/RW/ST,74.4,3.5,25.0,True,125,109.0,613,17.1,23.4,2609.0,Manchester Utd,1168.0,False,243014,4-3-3,RW,inside_forward
+Shea Lacey,19,RM/RW,55.4,3.0,65.0,True,125,283.0,613,36.2,42.5,43.0,Manchester Utd,89.0,True,278124,4-3-3,RW,inside_forward
+Diogo Dalot,27,RB/LB/RM/LM,33.2,2.0,92.0,True,125,424.0,613,58.3,64.6,2614.0,Manchester Utd,1086.0,False,234574,4-3-3,RW,inside_forward
+Marcus Rashford,29,LW/LM/ST,89.9,4.5,3.0,True,125,7.0,616,-1.8,3.5,1763.0,Barcelona,397.0,False,231677,4-3-3,LW,winger
+Matheus Cunha,27,LM/CAM/ST/LW,63.1,3.0,43.0,True,125,182.0,616,25.0,30.3,2494.0,Manchester Utd,874.0,False,240243,4-3-3,LW,winger
+Patrick Dorgu,22,LM/LB,62.4,3.0,45.0,True,125,189.0,616,25.7,31.0,1449.0,Manchester Utd,427.0,False,277432,4-3-3,LW,winger
+Mason Mount,27,CAM/CDM/CM/LM/LW,40.7,2.0,88.0,True,125,407.0,616,47.3,52.7,1017.0,Manchester Utd,382.0,False,233064,4-3-3,LW,winger
+Diogo Dalot,27,RB/LB/RM/LM,34.9,2.0,97.0,True,125,457.0,616,53.2,58.5,2614.0,Manchester Utd,1086.0,False,234574,4-3-3,LW,winger
+Harry Amass,19,LB/CM/LM/LW,,,,True,125,,616,,,,,,True,273599,4-3-3,LW,winger
+Marcus Rashford,29,LW/LM/ST,85.6,4.5,1.0,True,53,7.0,299,-11.3,6.6,1763.0,Barcelona,397.0,False,231677,4-3-3,ST,advanced_forward
+Joshua Zirkzee,25,ST,77.1,4.0,3.0,True,53,25.0,299,-2.8,15.2,626.0,Manchester Utd,352.0,True,250961,4-3-3,ST,advanced_forward
+Benjamin Šeško,23,ST,62.8,3.5,9.0,True,53,83.0,299,11.5,29.4,1643.0,Manchester Utd,80.0,False,260592,4-3-3,ST,advanced_forward
+Bryan Mbeumo,27,RM/RW/ST,61.1,3.5,11.0,True,53,93.0,299,13.2,31.2,2609.0,Manchester Utd,1168.0,False,243014,4-3-3,ST,advanced_forward
+Matheus Cunha,27,LM/CAM/ST/LW,46.9,3.0,26.0,True,53,168.0,299,27.3,45.3,2494.0,Manchester Utd,874.0,False,240243,4-3-3,ST,advanced_forward

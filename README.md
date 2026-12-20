@@ -390,18 +390,30 @@ Example grid layout (for one need):
 
 ## 6. Build plan
 
-| Step | Deliverable |
-|---|---|
-| 1 | Data loaders + player identity crosswalk (FPL ↔ Transfermarkt), with match-rate report |
-| 2 | Per-90 table, shrinkage, league-strength adjustment |
-| 3 | Role scoring + star anchors; unit tests |
-| 4 | Squad audit for Manchester United (first output to review) |
-| 5 | Needs analysis + team-style check |
-| 6 | Growth model (stars_potential), risk score, market-inefficiency index |
-| 7 | 3 × 3 target grid + shadow squad |
-| 8 | LLM reports + fact checker |
-| 9 | Backtest + write-up |
-| 10 | *(Optional)* Streamlit app: choose a club, edit weights, regenerate |
+| Step | Deliverable | Status (20 Dec 2026) |
+|---|---|---|
+| 1 | Data loaders + player identity crosswalk (benchmark ↔ FC 27), with match-rate report | Done: 91.9% of the pool linked; FPL squad cross-check in the audit |
+| 2 | Per-90 table, shrinkage, league-strength adjustment | Per-90 + shrinkage done; league-strength adjustment not yet |
+| 3 | Role scoring + star anchors; unit tests | Done |
+| 4 | Squad audit for Manchester United (first output to review) | Done: `reports/manchester_united_2026-12-20/01_squad_audit.md` |
+| 5 | Needs analysis + team-style check | Next |
+| 6 | Growth model (stars_potential), risk score, market-inefficiency index | |
+| 7 | 3 × 3 target grid + shadow squad | |
+| 8 | LLM reports + fact checker | |
+| 9 | Backtest + write-up | |
+| 10 | *(Optional)* Streamlit app: choose a club, edit weights, regenerate | |
+
+### Running it
+
+```bash
+pip install -e ".[dev]"
+python -m ai_scout download          # needs a Kaggle account (KAGGLE_USERNAME / KAGGLE_KEY or ~/.kaggle/kaggle.json)
+python -m ai_scout audit --config configs/man_utd.yaml
+pytest
+```
+
+Raw data stays in `data/raw/` and is never committed. The benchmark ↔ FC 27 links are cached in
+`data/processed/`; pass `--refresh-crosswalk` to rebuild them.
 
 ## 7. Tests
 

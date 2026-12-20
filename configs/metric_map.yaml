@@ -1,39 +1,56 @@
-# Maps the generic metric names used in configs/roles.yaml to source columns.
-# Benchmark source: chuongtrinh/top-5-league-individual-stats-season-20252026 (2025-26).
-# Per-90 rates are computed in code as 90 * total / minutes.
-minutes: "Playing Time_Min"
-npxg: np_xg_under                  # Understat
-xa: xa_under                       # Understat
-xg_chain: xg_chain_under           # Understat; involvement in possessions ending in a shot
-xg_buildup: xg_buildup_under       # Understat; progression proxy (excludes shot and key pass)
-key_passes: keyPasses
-big_chances_created: bigChancesCreated
-final_third_passes: accurateFinalThirdPasses   # proxy for prog_passes
-long_balls_acc: accurateLongBalls
-long_ball_pct: accurateLongBallsPercentage
-pass_pct: accuratePassesPercentage
-crosses_acc: accurateCrosses
-dribbles: successfulDribbles       # proxy for prog_carries
-touches: touches
-possession_lost: possessionLost
-tackles_won: tacklesWon
-interceptions: interceptions
-recoveries: ballRecovery
-possession_won_att_third: possessionWonAttThird
-clearances: clearances
-blocks: outfielderBlocks
-aerial_won: aerialDuelsWon
-aerial_win_pct: aerialDuelsWonPercentage
-ground_duels_won: groundDuelsWon
-dribbled_past: dribbledPast
-errors_to_shot: errorLeadToShot
-goals_prevented: goalsPrevented    # GK only
-high_claims: highClaims
-runs_out_success: successfulRunsOut
-saves: saves
-sofascore_rating: rating
+# Maps the generic metric names used in configs/roles.yaml to dataset columns.
+#
+# Benchmark source: Kaggle chuongtrinh/top-5-league-individual-stats-season-20252026
+# (full 2025-26 season, merged FBref + Understat + Sofascore).
+#
+# Each metric has:
+#   col:    column in the benchmark file
+#   source: which original source the column comes from. Per-90 rates are computed
+#           with THAT source's own minutes column (they differ slightly), so a
+#           player's Understat stats are divided by Understat minutes, and so on.
+#   type:   count -> converted to per 90; pct -> already a 0-100 rate; avg -> already an average
+#
+# Progressive passes/carries are not available; final_third_passes, dribbles and
+# xg_buildup are the closest proxies.
 
-# Basic-tier source: hubertsidorowicz/football-players-stats-2026-2027 (current season, non-PL).
+source_minutes:
+  fbref: "Playing Time_Min"
+  understat: minutes_under
+  sofascore: minutesPlayed
+
+metrics:
+  npxg:                     {col: np_xg_under,                 source: understat, type: count}
+  xa:                       {col: xa_under,                    source: understat, type: count}
+  xg_chain:                 {col: xg_chain_under,              source: understat, type: count}
+  xg_buildup:               {col: xg_buildup_under,            source: understat, type: count}
+  key_passes:               {col: keyPasses,                   source: sofascore, type: count}
+  big_chances_created:      {col: bigChancesCreated,           source: sofascore, type: count}
+  final_third_passes:       {col: accurateFinalThirdPasses,    source: sofascore, type: count}
+  long_balls_acc:           {col: accurateLongBalls,           source: sofascore, type: count}
+  long_ball_pct:            {col: accurateLongBallsPercentage, source: sofascore, type: pct}
+  pass_pct:                 {col: accuratePassesPercentage,    source: sofascore, type: pct}
+  crosses_acc:              {col: accurateCrosses,             source: sofascore, type: count}
+  dribbles:                 {col: successfulDribbles,          source: sofascore, type: count}
+  touches:                  {col: touches,                     source: sofascore, type: count}
+  possession_lost:          {col: possessionLost,              source: sofascore, type: count}
+  tackles_won:              {col: tacklesWon,                  source: sofascore, type: count}
+  interceptions:            {col: interceptions,               source: sofascore, type: count}
+  recoveries:               {col: ballRecovery,                source: sofascore, type: count}
+  possession_won_att_third: {col: possessionWonAttThird,       source: sofascore, type: count}
+  clearances:               {col: clearances,                  source: sofascore, type: count}
+  blocks:                   {col: outfielderBlocks,            source: sofascore, type: count}
+  aerial_won:               {col: aerialDuelsWon,              source: sofascore, type: count}
+  aerial_win_pct:           {col: aerialDuelsWonPercentage,    source: sofascore, type: pct}
+  ground_duels_won:         {col: groundDuelsWon,              source: sofascore, type: count}
+  dribbled_past:            {col: dribbledPast,                source: sofascore, type: count}
+  errors_to_shot:           {col: errorLeadToShot,             source: sofascore, type: count}
+  goals_prevented:          {col: goalsPrevented,              source: sofascore, type: count}
+  high_claims:              {col: highClaims,                  source: sofascore, type: count}
+  runs_out_success:         {col: successfulRunsOut,           source: sofascore, type: count}
+  saves:                    {col: saves,                       source: sofascore, type: count}
+  sofascore_rating:         {col: rating,                      source: sofascore, type: avg}
+
+# Basic-tier source: Kaggle hubertsidorowicz/football-players-stats-2026-2027 (current season).
 basic_tier:
   minutes: Min
   np_goals: G-PK
@@ -46,10 +63,7 @@ basic_tier:
   crosses: Crs
   saves: Saves
 
-# Role-familiarity source: dahipoomjj/ea-fc-27-player-ratings-and-detailed-in-game-stats (FC 27, 24 Oct 2026).
+# Role-familiarity source: Kaggle dahipoomjj/ea-fc-27-player-ratings-and-detailed-in-game-stats.
 fc27:
   positions: positions             # e.g. "CAM, CM"
   fc_iq_roles: fc_iq_roles         # "CAM Playmaker ++: 84.8; CM Playmaker ++: 84.6"
-  overall: overall
-  preferred_foot: preferred_foot
-  height: height
