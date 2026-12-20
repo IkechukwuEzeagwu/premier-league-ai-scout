@@ -323,3 +323,171 @@ def write_needs(n, cfg: dict, out_dir: Path) -> Path:
     n.combined.to_csv(out_dir / "02_needs.csv", index=False)
     (out_dir / "02_briefs.json").write_text(json.dumps(n.briefs, indent=2, ensure_ascii=False), encoding="utf-8")
     return md
+
+
+# ------------------------------------------------------------------ Stages 5-6: targets
+HORIZON_LABEL = {"short_term": "Short term (ready now)", "medium_term": "Medium term (1-2 seasons)",
+                 "long_term": "Long term (develop)"}
+BUDGET_LABEL = {"low": "Low (< €20m)", "mid": "Mid (€20-50m)", "high": "High (> €50m)"}
+
+
+def _money(v: object) -> str:
+    if v is None or pd.isna(v):
+        return "–"
+    v = float(v)
+    return f"€{v / 1e6:.0f}m" if v >= 1e6 else f"€{v / 1e3:.0f}k"
+
+
+def _cell(df: pd.DataFrame) -> str:
+    if df.empty:
+        return "*nobody qualifies*"
+    return "<br>".join(f"**{r.player}** ({r.club_now}, {r.age:.0f}) {star_label(r.stars_now)} now · "
+                       f"{star_label(r.stars_potential)} pot · {_money(r.market_value_eur)} · {r.total:.0f}"
+                       for r in df.itertuples())
+
+
+def render_targets(t, cfg: dict) -> str:
+    from .targets import HORIZON_WEIGHTS
+    L: list[str] = []
+    L.append(f"# {cfg['club']}: target search")
+    L.append("")
+    L.append(f"As of {pd.Timestamp(cfg['as_of_date']):%d %B %Y}. One 3 × 3 grid (horizon × budget) per scouting "
+             "brief from `02_needs.md`, then a shadow squad for the main formation.")
+    L.append("")
+    L.append("**How players are placed and ranked**")
+    L.append("")
+    hz = cfg["horizons"]
+    L.append(f"- **Horizon** (one per player, short term first): short term = age {hz['short_term']['age_min']}-"
+             f"{hz['short_term']['age_max']} and already at the brief's minimum level; medium term = age "
+             f"{hz['medium_term']['age_min']}-{hz['medium_term']['age_max']}, at least 3★ now and 4★ potential; "
+             f"long term = age {hz['long_term']['age_min']}-{hz['long_term']['age_max']} and 4★ potential.")
+    L.append("- **Budget**: Transfermarkt market value (June 2026), low < €20m, mid €20-50m, high > €50m. "
+             "A fee is usually higher than the market value, especially with 4+ years left on a contract.")
+    L.append("- **Total (0-100)**, weighted by horizon (familiarity gets "
+             f"{cfg.get('role_familiarity_weight', 0.05):.0%}, the rest is scaled to fill the remainder):")
+    L.append("")
+    comps = ["performance", "style", "potential", "value", "market_ineff", "risk"]
+    rows = [[HORIZON_LABEL[h]] + [f"{HORIZON_WEIGHTS[h].get(c, 0):.0%}" if HORIZON_WEIGHTS[h].get(c) else "–"
+                                  for c in comps] for h in HORIZON_WEIGHTS]
+    L.append(_table(["Horizon", "Performance", "Style fit", "Potential", "Value", "Market", "Low risk"], rows))
+    L.append("")
+    L.append("Performance = role score. Style fit = percentile on the per-90 metrics that address United's "
+             "team-style weaknesses for this role (role score when none apply). Potential = potential stars. "
+             "Value = more output than the price suggests. Market = how much cheaper the same output is in the "
+             "player's league than in the Premier League (Brighton's 'ponds'). Low risk = 100 minus the risk "
+             "score (small sample, no PL experience, injury record, long contract, age 30+; proven players "
+             "get a bonus).")
+    L.append("")
+    L.append("Every name here is a lead for the scouts to watch live, not a recommendation to sign. The checks "
+             "the data cannot do (character, fitness, tactical fit, whether the club will sell) come in Stage 7.")
+    L.append("")
+
+    for b in t.briefs:
+        key = f"{b['slot']}:{b['role']}"
+        c, grid = t.candidates[key], t.grids[key]
+        L.append(f"## {b['slot']} · {_title(b['role'])} — {b['need_type']}")
+        L.append("")
+        L.append(f"Current starter: {b['current_starter'].rstrip('*')} "
+                 f"{star_label(b['current_starter_stars']) if b['current_starter_stars'] is not None else 'n/a'}. "
+                 f"Minimum level for short-term targets: {star_label(b['target_minimum_stars'])}. "
+                 f"Preferred horizons for this need: {', '.join(h.replace('_', ' ') for h in b['horizons'])}. "
+                 f"Candidates scored: {len(c)}.")
+        if c.attrs.get("style_metrics"):
+            L.append(f"Style-fit metrics: {', '.join(_m(m) for m in c.attrs['style_metrics'])}.")
+        L.append("")
+        rows = []
+        for h in HORIZON_WEIGHTS:
+            mark = " ⭐" if h in b["horizons"] else ""
+            rows.append([HORIZON_LABEL[h] + mark] + [_cell(grid[h][bud]) for bud in cfg["budget_tiers_eur_m"]])
+        L.append(_table(["", *[BUDGET_LABEL.get(x, x) for x in cfg["budget_tiers_eur_m"]]], rows))
+        L.append("")
+        L.append("⭐ = a horizon this need calls for. Each entry: stars now · potential stars · market value · total.")
+        L.append("")
+        shortlisted = pd.concat([grid[h][bud] for h in grid for bud in grid[h]])
+        if not shortlisted.empty:
+            L.append("<details><summary>Component scores and risk flags</summary>")
+            L.append("")
+            rows = []
+            for r in shortlisted.sort_values("total", ascending=False).itertuples():
+                rows.append([r.player, r.horizon.replace("_", " "), r.budget, f"{r.total:.0f}", f"{r.performance:.0f}",
+                             _fmt(r.style), f"{r.potential:.0f}", _fmt(r.value), f"{r.market_ineff:.0f}",
+                             f"{r.risk:.0f}", _fmt(r.familiarity), str(int(r.minutes)),
+                             r.league.split("-", 1)[-1], "; ".join(r.risk_reasons) or "–"])
+            L.append(_table(["Player", "Horizon", "Budget", "Total", "Perf", "Style", "Pot", "Value", "Market",
+                             "Low risk", "FC IQ", "Min 25-26", "League 25-26", "Risk flags"], rows))
+            L.append("")
+            L.append("</details>")
+            L.append("")
+        unconfirmed = c[~c["position_confirmed"] & c["horizon"].notna() & c["budget"].notna()]
+        if not unconfirmed.empty:
+            cut = shortlisted.groupby(["horizon", "budget"])["total"].min() if not shortlisted.empty else pd.Series()
+            hits = unconfirmed[[r.total >= cut.get((r.horizon, r.budget), 0) for r in unconfirmed.itertuples()]]
+            if not hits.empty:
+                L.append("Position unconfirmed (no FC 27 card), would have made the grid: " + ", ".join(
+                    f"{r.player} ({r.club_now}, {r.horizon.replace('_', ' ')}, {r.budget}, {r.total:.0f})"
+                    for r in hits.sort_values("total", ascending=False).itertuples()) + ".")
+                L.append("")
+
+    # ---- shadow squad
+    L.append("## Shadow squad (4-2-3-1)")
+    L.append("")
+    L.append("Brighton keep a successor in mind for every key player, so a sale or injury does not start a search "
+             "from zero (\"lost Caicedo → Baleba\"). Best candidate per horizon for each slot, any budget. Short-"
+             "term successors must be at least half a star better than the current starter.")
+    L.append("")
+    rows = []
+    for r in t.shadow.itertuples():
+        def fmt(d):
+            if not d:
+                return "–"
+            return (f"{d['player']} ({d['club_now']}, {d['age']:.0f}) {star_label(d['stars_now'])} · "
+                    f"{_money(d['market_value_eur'])}")
+        rows.append([r.slot, _title(r.role), f"{r.starter} {star_label(r.starter_stars)}",
+                     fmt(r.short_term), fmt(r.medium_term), fmt(r.long_term)])
+    L.append(_table(["Slot", "Role", "Starter", "Short term", "Medium term", "Long term"], rows))
+    L.append("")
+
+    # ---- league index
+    L.append("## Market index by league")
+    L.append("")
+    rows = [[lg.split("-", 1)[-1], _money(r.median_value), f"{r.median_score:.0f}", _money(r.price_per_point),
+             f"{r.pl_price_ratio:.1f}×", f"{r.market_ineff:.0f}", str(int(r.players))]
+            for lg, r in t.league_index.iterrows()]
+    L.append(_table(["League", "Median value", "Median best role score", "Value per point", "Cheaper than PL",
+                     "Market component", "Starters"], rows))
+    L.append("")
+    L.append("Regular starters (1800+ minutes) in the pool. The same level of output costs several times more in "
+             "the Premier League than elsewhere, which is the gap Brighton exploit.")
+    L.append("")
+    L.append("## Data notes")
+    L.append("")
+    for n in t.notes:
+        L.append(f"- {n}")
+    L.append("- Ages are at the report date. Clubs are FC 27's (summer 2026 moves included) unless FC 27 uses a "
+             "placeholder name, then the 2025-26 club.")
+    L.append("- Injury flags exist only for Premier League players (FPL).")
+    L.append("")
+    return "\n".join(L)
+
+
+def write_targets(t, cfg: dict, out_dir: Path) -> Path:
+    import json
+    out_dir.mkdir(parents=True, exist_ok=True)
+    md = out_dir / "03_targets.md"
+    md.write_text(render_targets(t, cfg), encoding="utf-8")
+    keep = ["player", "club_now", "club_2025_26", "league", "age", "minutes", "score", "stars_now",
+            "stars_potential", "market_value_eur", "budget", "horizon", "total", "performance", "style",
+            "potential", "value", "market_ineff", "risk", "familiarity", "risk_reasons"]
+    payload, frames = [], []
+    for b in t.briefs:
+        key = f"{b['slot']}:{b['role']}"
+        grid = t.grids[key]
+        cells = {h: {bud: grid[h][bud][keep].assign(age=lambda d: d["age"].round(1)).to_dict("records")
+                     for bud in grid[h]} for h in grid}
+        payload.append({"brief": b, "grid": cells})
+        frames.append(t.candidates[key][keep].assign(slot=b["slot"], role=b["role"]))
+    (out_dir / "03_targets.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False, default=str),
+                                             encoding="utf-8")
+    pd.concat(frames).sort_values(["slot", "total"], ascending=[True, False]).to_csv(
+        out_dir / "03_candidates.csv", index=False)
+    return md

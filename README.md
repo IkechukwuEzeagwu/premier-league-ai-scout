@@ -319,6 +319,18 @@ FUNCTION shadow_squad(audit, grids):
         successor = best target in that slot for each horizon (R10: "lost Caicedo → Baleba")
 ```
 
+**As built (20 Dec 2026)** — `src/ai_scout/targets.py`, report `03_targets.md`, payload `03_targets.json` (for Stage 7), all candidates `03_candidates.csv`:
+
+- Candidate pool: the 2025-26 top-5-league pool (900+ minutes), minus players at the club now or last season. The player's **main** FC 27 position must fit the slot; the 129 pool players with no FC 27 card are scored but kept out of the grid (listed as "position unconfirmed").
+- Market value, contract and budget tier: Transfermarkt (June 2026), linked by birth date + name (98% of the pool).
+- `stars_potential` v0: role score + an age allowance (+18 at 16 down to +1 at 26, 0 from 27). The learned growth model above replaces it later.
+- Horizons: one per player, short term first. Short = in the age window and at the brief's minimum stars now; medium = in the window, 3★ now and 4★ potential; long = in the window and 4★ potential.
+- Style fit = percentile on the per-90 metrics behind the club's team-style weaknesses that the role can address; role score when none apply.
+- Value = residual of role score on log10(market value) among candidates (stand-in for the Project 2 gap).
+- Risk (0-100): small sample +25, no PL experience +10, FPL injury record +20, 4+ years of contract +10, age 30+ +10, 2500+ minutes −10. "One standout season" needs a second season of advanced stats and is not built yet.
+- Market index: league median value ÷ median best role score among regular starters, compared with the PL and scaled 0-100 across the five leagues.
+- Shadow squad: best successor per horizon for every 4-2-3-1 slot, any budget.
+
 **Market-inefficiency index** (R5):
 
 ```
@@ -407,9 +419,9 @@ Example grid layout (for one need):
 | 3 | Role scoring + star anchors; unit tests | Done |
 | 4 | Squad audit for Manchester United (first output to review) | Done: `reports/manchester_united_2026-12-20/01_squad_audit.md` |
 | 5 | Needs analysis + team-style check | Done: `reports/manchester_united_2026-12-20/02_needs.md` |
-| 6 | Growth model (stars_potential), risk score, market-inefficiency index | Next |
-| 7 | 3 × 3 target grid + shadow squad | |
-| 8 | LLM reports + fact checker | |
+| 6 | Growth model (stars_potential), risk score, market-inefficiency index | v0 done (age-curve potential); learned growth model not yet |
+| 7 | 3 × 3 target grid + shadow squad | Done: `reports/manchester_united_2026-12-20/03_targets.md` |
+| 8 | LLM reports + fact checker | Next |
 | 9 | Backtest + write-up | |
 | 10 | *(Optional)* Streamlit app: choose a club, edit weights, regenerate | |
 
@@ -420,6 +432,7 @@ pip install -e ".[dev]"
 python -m ai_scout download          # needs a Kaggle account (KAGGLE_USERNAME / KAGGLE_KEY or ~/.kaggle/kaggle.json)
 python -m ai_scout audit --config configs/man_utd.yaml   # 01_squad_audit.md
 python -m ai_scout needs --config configs/man_utd.yaml   # 01 + 02_needs.md and 02_briefs.json
+python -m ai_scout targets --config configs/man_utd.yaml # 01 + 02 + 03_targets.md, 03_targets.json
 pytest
 ```
 
