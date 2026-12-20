@@ -52,8 +52,8 @@ Benchmarks (score): EU top-5 avg 84.2 · PL top-5 avg 60.4 · typical PL starter
 
 | Player | Age | FC 27 pos | Stars | Score | PL rank | EU rank | Best metrics (pct) | Biggest gaps (pct vs EU top 5) | FC IQ | Min 25-26 (club) | Min 26-27 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Senne Lammens | 24 | GK | ★★★½☆ | 49.2 | 5/24 | 61/113 | errors to shot (fewer) 89; goals prevented 79 | pass % 12 vs 83; long-ball % 20 vs 91; goals prevented 79 vs 90 | 81+ | 2880 (Manchester Utd) | 1350 |
-| Karl Darlow | 36 | GK | ★★½☆☆ | 29.6 | 16/24 | 101/113 | accurate long balls 82; errors to shot (fewer) 50 | long-ball % 17 vs 91; pass % 13 vs 83; goals prevented 28 vs 90 | 72+ | 1980 (Leeds United) | – |
+| Senne Lammens | 24 | GK | ★★★½☆ | 49.2 | 5/24 | 61/113 | errors leading to a shot (fewer is better) 89; goals prevented 79 | pass % 12 vs 83; long-ball % 20 vs 91; goals prevented 79 vs 90 | 81+ | 2880 (Manchester Utd) | 1350 |
+| Karl Darlow | 36 | GK | ★★½☆☆ | 29.6 | 16/24 | 101/113 | accurate long balls 82; errors leading to a shot (fewer is better) 50 | long-ball % 17 vs 91; pass % 13 vs 83; goals prevented 28 vs 90 | 72+ | 1980 (Leeds United) | – |
 | Tom Heaton *(low sample)* | 40 | GK | n/a | – | – | – | – | – | – | – | – |
 
 Top 5, Premier League:
@@ -113,11 +113,11 @@ Benchmarks (score): EU top-5 avg 82.1 · PL top-5 avg 75.7 · typical PL starter
 | Player | Age | FC 27 pos | Stars | Score | PL rank | EU rank | Best metrics (pct) | Biggest gaps (pct vs EU top 5) | FC IQ | Min 25-26 (club) | Min 26-27 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Lisandro Martínez | 28 | CB | ★★★½☆ | 66.4 | 8/80 | 64/416 | xG buildup 91; accurate long balls 81 | aerial win % 46 vs 93; interceptions 31 vs 71; pass % 67 vs 83 | 72+ | 1233 (Manchester Utd) | 792 |
-| Harry Maguire | 33 | CB | ★★★½☆ | 59.0 | 20/80 | 127/416 | aerial win % 98; dribbled past (fewer) 84 | interceptions 14 vs 71; pass % 39 vs 83; xG buildup 60 vs 81 | – | 1653 (Manchester Utd) | 1179 |
+| Harry Maguire | 33 | CB | ★★★½☆ | 59.0 | 20/80 | 127/416 | aerial win % 98; times dribbled past (fewer is better) 84 | interceptions 14 vs 71; pass % 39 vs 83; xG buildup 60 vs 81 | – | 1653 (Manchester Utd) | 1179 |
 | Leny Yoro | 21 | CB | ★★★☆☆ | 54.5 | 27/80 | 160/416 | interceptions 91; pass % 58 | aerial win % 44 vs 93; accurate long balls 36 vs 81; xG buildup 48 vs 81 | – | 1740 (Manchester Utd) | 632 |
-| Noussair Mazraoui | 29 | RB/CB | ★★★☆☆ | 54.2 | 30/80 | 167/416 | xG buildup 90; dribbled past (fewer) 68 | aerial win % 41 vs 93; accurate long balls 32 vs 81; pass % 45 vs 83 | 74+ | 985 (Manchester Utd) | 274 |
-| Ayden Heaven | 20 | CB | ★★½☆☆ | 46.8 | 43/80 | 245/416 | xG buildup 75; aerial win % 66 | interceptions 2 vs 71; accurate long balls 29 vs 81; dribbled past (fewer) 42 vs 83 | – | 924 (Manchester Utd) | 342 |
-| Matthijs de Ligt | 27 | CB | ★★½☆☆ | 44.9 | 51/80 | 266/416 | aerial win % 61; interceptions 54 | accurate long balls 27 vs 81; xG buildup 37 vs 81; dribbled past (fewer) 47 vs 83 | – | 1170 (Manchester Utd) | 257 |
+| Noussair Mazraoui | 29 | RB/CB | ★★★☆☆ | 54.2 | 30/80 | 167/416 | xG buildup 90; times dribbled past (fewer is better) 68 | aerial win % 41 vs 93; accurate long balls 32 vs 81; pass % 45 vs 83 | 74+ | 985 (Manchester Utd) | 274 |
+| Ayden Heaven | 20 | CB | ★★½☆☆ | 46.8 | 43/80 | 245/416 | xG buildup 75; aerial win % 66 | interceptions 2 vs 71; accurate long balls 29 vs 81; times dribbled past (fewer is better) 42 vs 83 | – | 924 (Manchester Utd) | 342 |
+| Matthijs de Ligt | 27 | CB | ★★½☆☆ | 44.9 | 51/80 | 266/416 | aerial win % 61; interceptions 54 | accurate long balls 27 vs 81; xG buildup 37 vs 81; times dribbled past (fewer is better) 47 vs 83 | – | 1170 (Manchester Utd) | 257 |
 
 Top 5, Premier League:
 
@@ -145,12 +145,12 @@ Benchmarks (score): EU top-5 avg 79.1 · PL top-5 avg 73.0 · typical PL starter
 
 | Player | Age | FC 27 pos | Stars | Score | PL rank | EU rank | Best metrics (pct) | Biggest gaps (pct vs EU top 5) | FC IQ | Min 25-26 (club) | Min 26-27 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Harry Maguire | 33 | CB | ★★★½☆ | 63.4 | 13/80 | 71/416 | aerial win % 98; dribbled past (fewer) 84 | interceptions 14 vs 84; clearances 68 vs 94; tackles won 53 vs 56 | 67+ | 1653 (Manchester Utd) | 1179 |
-| Noussair Mazraoui | 29 | RB/CB | ★★★☆☆ | 59.4 | 24/80 | 100/416 | tackles won 83; dribbled past (fewer) 68 | aerial win % 41 vs 94; clearances 45 vs 94; interceptions 60 vs 84 | – | 985 (Manchester Utd) | 274 |
-| Leny Yoro | 21 | CB | ★★★☆☆ | 59.3 | 25/80 | 101/416 | interceptions 91; tackles won 66 | clearances 41 vs 94; aerial win % 44 vs 94; dribbled past (fewer) 54 vs 68 | 69+ | 1740 (Manchester Utd) | 632 |
+| Harry Maguire | 33 | CB | ★★★½☆ | 63.4 | 13/80 | 71/416 | aerial win % 98; times dribbled past (fewer is better) 84 | interceptions 14 vs 84; clearances 68 vs 94; tackles won 53 vs 56 | 67+ | 1653 (Manchester Utd) | 1179 |
+| Noussair Mazraoui | 29 | RB/CB | ★★★☆☆ | 59.4 | 24/80 | 100/416 | tackles won 83; times dribbled past (fewer is better) 68 | aerial win % 41 vs 94; clearances 45 vs 94; interceptions 60 vs 84 | – | 985 (Manchester Utd) | 274 |
+| Leny Yoro | 21 | CB | ★★★☆☆ | 59.3 | 25/80 | 101/416 | interceptions 91; tackles won 66 | clearances 41 vs 94; aerial win % 44 vs 94; times dribbled past (fewer is better) 54 vs 68 | 69+ | 1740 (Manchester Utd) | 632 |
 | Matthijs de Ligt | 27 | CB | ★★★☆☆ | 55.1 | 35/80 | 160/416 | aerial win % 61; tackles won 60 | clearances 54 vs 94; aerial win % 61 vs 94; interceptions 54 vs 84 | 70+ | 1170 (Manchester Utd) | 257 |
 | Ayden Heaven | 20 | CB | ★★½☆☆ | 49.0 | 50/80 | 235/416 | tackles won 76; aerial win % 66 | interceptions 2 vs 84; clearances 59 vs 94; aerial win % 66 vs 94 | 67+ | 924 (Manchester Utd) | 342 |
-| Lisandro Martínez | 28 | CB | ★★½☆☆ | 48.9 | 51/80 | 236/416 | dribbled past (fewer) 78; tackles won 48 | interceptions 31 vs 84; clearances 42 vs 94; aerial win % 46 vs 94 | – | 1233 (Manchester Utd) | 792 |
+| Lisandro Martínez | 28 | CB | ★★½☆☆ | 48.9 | 51/80 | 236/416 | times dribbled past (fewer is better) 78; tackles won 48 | interceptions 31 vs 84; clearances 42 vs 94; aerial win % 46 vs 94 | – | 1233 (Manchester Utd) | 792 |
 
 Top 5, Premier League:
 
@@ -209,14 +209,14 @@ Benchmarks (score): EU top-5 avg 87.3 · PL top-5 avg 83.1 · typical PL starter
 
 | Player | Age | FC 27 pos | Stars | Score | PL rank | EU rank | Best metrics (pct) | Biggest gaps (pct vs EU top 5) | FC IQ | Min 25-26 (club) | Min 26-27 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Manuel Ugarte *(low sample)* | 25 | CDM/CM | ★★★½☆ | 71.3 | 17/114 | 49/559 | tackles won 99; interceptions 96 | dribbled past (fewer) 6 vs 75; pass % 49 vs 83; recoveries 71 vs 87 | – | 887 (Manchester Utd) | – |
+| Manuel Ugarte *(low sample)* | 25 | CDM/CM | ★★★½☆ | 71.3 | 17/114 | 49/559 | tackles won 99; interceptions 96 | times dribbled past (fewer is better) 6 vs 75; pass % 49 vs 83; recoveries 71 vs 87 | – | 887 (Manchester Utd) | – |
 | Kobbie Mainoo | 21 | CDM/CM | ★★★½☆ | 69.2 | 18/114 | 60/559 | pass % 84; recoveries 76 | tackles won 55 vs 88; interceptions 68 vs 97; recoveries 76 vs 87 | 74+ | 1662 (Manchester Utd) | 862 |
-| Carlos Baleba | 22 | CDM/CM | ★★★½☆ | 68.2 | 23/114 | 72/559 | interceptions 92; recoveries 88 | dribbled past (fewer) 32 vs 75; tackles won 54 vs 88; pass % 62 vs 83 | 76+ | 1652 (Brighton) | 233 |
-| Luke Shaw | 31 | LB/CDM | ★★★½☆ | 67.2 | 24/114 | 78/559 | dribbled past (fewer) 94; interceptions 89 | recoveries 3 vs 87; tackles won 73 vs 88; interceptions 89 vs 97 | – | 3219 (Manchester Utd) | 693 |
-| Andrey Santos | 22 | CM/CDM | ★★★☆☆ | 61.0 | 40/114 | 161/559 | interceptions 85; pass % 84 | recoveries 19 vs 87; dribbled past (fewer) 36 vs 75; tackles won 73 vs 88 | 75+ | 1260 (Chelsea) | 510 |
-| Youri Tielemans | 29 | CM/CDM/CAM | ★★★☆☆ | 58.1 | 54/114 | 194/559 | tackles won 94; recoveries 54 | dribbled past (fewer) 19 vs 75; interceptions 52 vs 97; recoveries 54 vs 87 | – | 1862 (Aston Villa) | 1025 |
-| Mason Mount | 27 | CAM/CDM/CM/LM/LW | ★★½☆☆ | 51.2 | 71/114 | 286/559 | recoveries 77; tackles won 59 | interceptions 45 vs 97; pass % 32 vs 83; dribbled past (fewer) 33 vs 75 | – | 1017 (Manchester Utd) | 382 |
-| Bruno Fernandes | 32 | CAM/CM | ★★☆☆☆ | 37.5 | 97/114 | 419/559 | recoveries 73; tackles won 40 | interceptions 23 vs 97; dribbled past (fewer) 15 vs 75; pass % 34 vs 83 | – | 3063 (Manchester Utd) | 1260 |
+| Carlos Baleba | 22 | CDM/CM | ★★★½☆ | 68.2 | 23/114 | 72/559 | interceptions 92; recoveries 88 | times dribbled past (fewer is better) 32 vs 75; tackles won 54 vs 88; pass % 62 vs 83 | 76+ | 1652 (Brighton) | 233 |
+| Luke Shaw | 31 | LB/CDM | ★★★½☆ | 67.2 | 24/114 | 78/559 | times dribbled past (fewer is better) 94; interceptions 89 | recoveries 3 vs 87; tackles won 73 vs 88; interceptions 89 vs 97 | – | 3219 (Manchester Utd) | 693 |
+| Andrey Santos | 22 | CM/CDM | ★★★☆☆ | 61.0 | 40/114 | 161/559 | interceptions 85; pass % 84 | recoveries 19 vs 87; times dribbled past (fewer is better) 36 vs 75; tackles won 73 vs 88 | 75+ | 1260 (Chelsea) | 510 |
+| Youri Tielemans | 29 | CM/CDM/CAM | ★★★☆☆ | 58.1 | 54/114 | 194/559 | tackles won 94; recoveries 54 | times dribbled past (fewer is better) 19 vs 75; interceptions 52 vs 97; recoveries 54 vs 87 | – | 1862 (Aston Villa) | 1025 |
+| Mason Mount | 27 | CAM/CDM/CM/LM/LW | ★★½☆☆ | 51.2 | 71/114 | 286/559 | recoveries 77; tackles won 59 | interceptions 45 vs 97; pass % 32 vs 83; times dribbled past (fewer is better) 33 vs 75 | – | 1017 (Manchester Utd) | 382 |
+| Bruno Fernandes | 32 | CAM/CM | ★★☆☆☆ | 37.5 | 97/114 | 419/559 | recoveries 73; tackles won 40 | interceptions 23 vs 97; times dribbled past (fewer is better) 15 vs 75; pass % 34 vs 83 | – | 3063 (Manchester Utd) | 1260 |
 | Harry Amass *(low sample)* | 19 | LB/CM/LM/LW | n/a | – | – | – | – | – | – | – | – |
 
 Top 5, Premier League:
@@ -397,8 +397,8 @@ Benchmarks (score): EU top-5 avg 84.2 · PL top-5 avg 60.4 · typical PL starter
 
 | Player | Age | FC 27 pos | Stars | Score | PL rank | EU rank | Best metrics (pct) | Biggest gaps (pct vs EU top 5) | FC IQ | Min 25-26 (club) | Min 26-27 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Senne Lammens | 24 | GK | ★★★½☆ | 49.2 | 5/24 | 61/113 | errors to shot (fewer) 89; goals prevented 79 | pass % 12 vs 83; long-ball % 20 vs 91; goals prevented 79 vs 90 | 81+ | 2880 (Manchester Utd) | 1350 |
-| Karl Darlow | 36 | GK | ★★½☆☆ | 29.6 | 16/24 | 101/113 | accurate long balls 82; errors to shot (fewer) 50 | long-ball % 17 vs 91; pass % 13 vs 83; goals prevented 28 vs 90 | 72+ | 1980 (Leeds United) | – |
+| Senne Lammens | 24 | GK | ★★★½☆ | 49.2 | 5/24 | 61/113 | errors leading to a shot (fewer is better) 89; goals prevented 79 | pass % 12 vs 83; long-ball % 20 vs 91; goals prevented 79 vs 90 | 81+ | 2880 (Manchester Utd) | 1350 |
+| Karl Darlow | 36 | GK | ★★½☆☆ | 29.6 | 16/24 | 101/113 | accurate long balls 82; errors leading to a shot (fewer is better) 50 | long-ball % 17 vs 91; pass % 13 vs 83; goals prevented 28 vs 90 | 72+ | 1980 (Leeds United) | – |
 | Tom Heaton *(low sample)* | 40 | GK | n/a | – | – | – | – | – | – | – | – |
 
 Top-5 lists for Ball Playing Keeper: see the first slot that uses this role above.
@@ -422,11 +422,11 @@ Benchmarks (score): EU top-5 avg 82.1 · PL top-5 avg 75.7 · typical PL starter
 | Player | Age | FC 27 pos | Stars | Score | PL rank | EU rank | Best metrics (pct) | Biggest gaps (pct vs EU top 5) | FC IQ | Min 25-26 (club) | Min 26-27 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Lisandro Martínez | 28 | CB | ★★★½☆ | 66.4 | 8/80 | 64/416 | xG buildup 91; accurate long balls 81 | aerial win % 46 vs 93; interceptions 31 vs 71; pass % 67 vs 83 | 72+ | 1233 (Manchester Utd) | 792 |
-| Harry Maguire | 33 | CB | ★★★½☆ | 59.0 | 20/80 | 127/416 | aerial win % 98; dribbled past (fewer) 84 | interceptions 14 vs 71; pass % 39 vs 83; xG buildup 60 vs 81 | – | 1653 (Manchester Utd) | 1179 |
+| Harry Maguire | 33 | CB | ★★★½☆ | 59.0 | 20/80 | 127/416 | aerial win % 98; times dribbled past (fewer is better) 84 | interceptions 14 vs 71; pass % 39 vs 83; xG buildup 60 vs 81 | – | 1653 (Manchester Utd) | 1179 |
 | Leny Yoro | 21 | CB | ★★★☆☆ | 54.5 | 27/80 | 160/416 | interceptions 91; pass % 58 | aerial win % 44 vs 93; accurate long balls 36 vs 81; xG buildup 48 vs 81 | – | 1740 (Manchester Utd) | 632 |
-| Noussair Mazraoui | 29 | RB/CB | ★★★☆☆ | 54.2 | 30/80 | 167/416 | xG buildup 90; dribbled past (fewer) 68 | aerial win % 41 vs 93; accurate long balls 32 vs 81; pass % 45 vs 83 | 74+ | 985 (Manchester Utd) | 274 |
-| Ayden Heaven | 20 | CB | ★★½☆☆ | 46.8 | 43/80 | 245/416 | xG buildup 75; aerial win % 66 | interceptions 2 vs 71; accurate long balls 29 vs 81; dribbled past (fewer) 42 vs 83 | – | 924 (Manchester Utd) | 342 |
-| Matthijs de Ligt | 27 | CB | ★★½☆☆ | 44.9 | 51/80 | 266/416 | aerial win % 61; interceptions 54 | accurate long balls 27 vs 81; xG buildup 37 vs 81; dribbled past (fewer) 47 vs 83 | – | 1170 (Manchester Utd) | 257 |
+| Noussair Mazraoui | 29 | RB/CB | ★★★☆☆ | 54.2 | 30/80 | 167/416 | xG buildup 90; times dribbled past (fewer is better) 68 | aerial win % 41 vs 93; accurate long balls 32 vs 81; pass % 45 vs 83 | 74+ | 985 (Manchester Utd) | 274 |
+| Ayden Heaven | 20 | CB | ★★½☆☆ | 46.8 | 43/80 | 245/416 | xG buildup 75; aerial win % 66 | interceptions 2 vs 71; accurate long balls 29 vs 81; times dribbled past (fewer is better) 42 vs 83 | – | 924 (Manchester Utd) | 342 |
+| Matthijs de Ligt | 27 | CB | ★★½☆☆ | 44.9 | 51/80 | 266/416 | aerial win % 61; interceptions 54 | accurate long balls 27 vs 81; xG buildup 37 vs 81; times dribbled past (fewer is better) 47 vs 83 | – | 1170 (Manchester Utd) | 257 |
 
 Top-5 lists for Ball Playing Defender: see the first slot that uses this role above.
 
@@ -436,12 +436,12 @@ Benchmarks (score): EU top-5 avg 79.1 · PL top-5 avg 73.0 · typical PL starter
 
 | Player | Age | FC 27 pos | Stars | Score | PL rank | EU rank | Best metrics (pct) | Biggest gaps (pct vs EU top 5) | FC IQ | Min 25-26 (club) | Min 26-27 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Harry Maguire | 33 | CB | ★★★½☆ | 63.4 | 13/80 | 71/416 | aerial win % 98; dribbled past (fewer) 84 | interceptions 14 vs 84; clearances 68 vs 94; tackles won 53 vs 56 | 67+ | 1653 (Manchester Utd) | 1179 |
-| Noussair Mazraoui | 29 | RB/CB | ★★★☆☆ | 59.4 | 24/80 | 100/416 | tackles won 83; dribbled past (fewer) 68 | aerial win % 41 vs 94; clearances 45 vs 94; interceptions 60 vs 84 | – | 985 (Manchester Utd) | 274 |
-| Leny Yoro | 21 | CB | ★★★☆☆ | 59.3 | 25/80 | 101/416 | interceptions 91; tackles won 66 | clearances 41 vs 94; aerial win % 44 vs 94; dribbled past (fewer) 54 vs 68 | 69+ | 1740 (Manchester Utd) | 632 |
+| Harry Maguire | 33 | CB | ★★★½☆ | 63.4 | 13/80 | 71/416 | aerial win % 98; times dribbled past (fewer is better) 84 | interceptions 14 vs 84; clearances 68 vs 94; tackles won 53 vs 56 | 67+ | 1653 (Manchester Utd) | 1179 |
+| Noussair Mazraoui | 29 | RB/CB | ★★★☆☆ | 59.4 | 24/80 | 100/416 | tackles won 83; times dribbled past (fewer is better) 68 | aerial win % 41 vs 94; clearances 45 vs 94; interceptions 60 vs 84 | – | 985 (Manchester Utd) | 274 |
+| Leny Yoro | 21 | CB | ★★★☆☆ | 59.3 | 25/80 | 101/416 | interceptions 91; tackles won 66 | clearances 41 vs 94; aerial win % 44 vs 94; times dribbled past (fewer is better) 54 vs 68 | 69+ | 1740 (Manchester Utd) | 632 |
 | Matthijs de Ligt | 27 | CB | ★★★☆☆ | 55.1 | 35/80 | 160/416 | aerial win % 61; tackles won 60 | clearances 54 vs 94; aerial win % 61 vs 94; interceptions 54 vs 84 | 70+ | 1170 (Manchester Utd) | 257 |
 | Ayden Heaven | 20 | CB | ★★½☆☆ | 49.0 | 50/80 | 235/416 | tackles won 76; aerial win % 66 | interceptions 2 vs 84; clearances 59 vs 94; aerial win % 66 vs 94 | 67+ | 924 (Manchester Utd) | 342 |
-| Lisandro Martínez | 28 | CB | ★★½☆☆ | 48.9 | 51/80 | 236/416 | dribbled past (fewer) 78; tackles won 48 | interceptions 31 vs 84; clearances 42 vs 94; aerial win % 46 vs 94 | – | 1233 (Manchester Utd) | 792 |
+| Lisandro Martínez | 28 | CB | ★★½☆☆ | 48.9 | 51/80 | 236/416 | times dribbled past (fewer is better) 78; tackles won 48 | interceptions 31 vs 84; clearances 42 vs 94; aerial win % 46 vs 94 | – | 1233 (Manchester Utd) | 792 |
 
 Top-5 lists for Defender: see the first slot that uses this role above.
 
@@ -464,14 +464,14 @@ Benchmarks (score): EU top-5 avg 87.3 · PL top-5 avg 83.1 · typical PL starter
 
 | Player | Age | FC 27 pos | Stars | Score | PL rank | EU rank | Best metrics (pct) | Biggest gaps (pct vs EU top 5) | FC IQ | Min 25-26 (club) | Min 26-27 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Manuel Ugarte *(low sample)* | 25 | CDM/CM | ★★★½☆ | 71.3 | 17/114 | 49/559 | tackles won 99; interceptions 96 | dribbled past (fewer) 6 vs 75; pass % 49 vs 83; recoveries 71 vs 87 | – | 887 (Manchester Utd) | – |
+| Manuel Ugarte *(low sample)* | 25 | CDM/CM | ★★★½☆ | 71.3 | 17/114 | 49/559 | tackles won 99; interceptions 96 | times dribbled past (fewer is better) 6 vs 75; pass % 49 vs 83; recoveries 71 vs 87 | – | 887 (Manchester Utd) | – |
 | Kobbie Mainoo | 21 | CDM/CM | ★★★½☆ | 69.2 | 18/114 | 60/559 | pass % 84; recoveries 76 | tackles won 55 vs 88; interceptions 68 vs 97; recoveries 76 vs 87 | 74+ | 1662 (Manchester Utd) | 862 |
-| Carlos Baleba | 22 | CDM/CM | ★★★½☆ | 68.2 | 23/114 | 72/559 | interceptions 92; recoveries 88 | dribbled past (fewer) 32 vs 75; tackles won 54 vs 88; pass % 62 vs 83 | 76+ | 1652 (Brighton) | 233 |
-| Luke Shaw | 31 | LB/CDM | ★★★½☆ | 67.2 | 24/114 | 78/559 | dribbled past (fewer) 94; interceptions 89 | recoveries 3 vs 87; tackles won 73 vs 88; interceptions 89 vs 97 | – | 3219 (Manchester Utd) | 693 |
-| Andrey Santos | 22 | CM/CDM | ★★★☆☆ | 61.0 | 40/114 | 161/559 | interceptions 85; pass % 84 | recoveries 19 vs 87; dribbled past (fewer) 36 vs 75; tackles won 73 vs 88 | 75+ | 1260 (Chelsea) | 510 |
-| Youri Tielemans | 29 | CM/CDM/CAM | ★★★☆☆ | 58.1 | 54/114 | 194/559 | tackles won 94; recoveries 54 | dribbled past (fewer) 19 vs 75; interceptions 52 vs 97; recoveries 54 vs 87 | – | 1862 (Aston Villa) | 1025 |
-| Mason Mount | 27 | CAM/CDM/CM/LM/LW | ★★½☆☆ | 51.2 | 71/114 | 286/559 | recoveries 77; tackles won 59 | interceptions 45 vs 97; pass % 32 vs 83; dribbled past (fewer) 33 vs 75 | – | 1017 (Manchester Utd) | 382 |
-| Bruno Fernandes | 32 | CAM/CM | ★★☆☆☆ | 37.5 | 97/114 | 419/559 | recoveries 73; tackles won 40 | interceptions 23 vs 97; dribbled past (fewer) 15 vs 75; pass % 34 vs 83 | – | 3063 (Manchester Utd) | 1260 |
+| Carlos Baleba | 22 | CDM/CM | ★★★½☆ | 68.2 | 23/114 | 72/559 | interceptions 92; recoveries 88 | times dribbled past (fewer is better) 32 vs 75; tackles won 54 vs 88; pass % 62 vs 83 | 76+ | 1652 (Brighton) | 233 |
+| Luke Shaw | 31 | LB/CDM | ★★★½☆ | 67.2 | 24/114 | 78/559 | times dribbled past (fewer is better) 94; interceptions 89 | recoveries 3 vs 87; tackles won 73 vs 88; interceptions 89 vs 97 | – | 3219 (Manchester Utd) | 693 |
+| Andrey Santos | 22 | CM/CDM | ★★★☆☆ | 61.0 | 40/114 | 161/559 | interceptions 85; pass % 84 | recoveries 19 vs 87; times dribbled past (fewer is better) 36 vs 75; tackles won 73 vs 88 | 75+ | 1260 (Chelsea) | 510 |
+| Youri Tielemans | 29 | CM/CDM/CAM | ★★★☆☆ | 58.1 | 54/114 | 194/559 | tackles won 94; recoveries 54 | times dribbled past (fewer is better) 19 vs 75; interceptions 52 vs 97; recoveries 54 vs 87 | – | 1862 (Aston Villa) | 1025 |
+| Mason Mount | 27 | CAM/CDM/CM/LM/LW | ★★½☆☆ | 51.2 | 71/114 | 286/559 | recoveries 77; tackles won 59 | interceptions 45 vs 97; pass % 32 vs 83; times dribbled past (fewer is better) 33 vs 75 | – | 1017 (Manchester Utd) | 382 |
+| Bruno Fernandes | 32 | CAM/CM | ★★☆☆☆ | 37.5 | 97/114 | 419/559 | recoveries 73; tackles won 40 | interceptions 23 vs 97; times dribbled past (fewer is better) 15 vs 75; pass % 34 vs 83 | – | 3063 (Manchester Utd) | 1260 |
 | Harry Amass *(low sample)* | 19 | LB/CM/LM/LW | n/a | – | – | – | – | – | – | – | – |
 
 Top-5 lists for Holding: see the first slot that uses this role above.

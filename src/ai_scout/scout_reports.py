@@ -36,7 +36,7 @@ from .pipeline import Universe
 from .targets import Targets
 
 LLM_CACHE = DATA_PROCESSED / "llm_cache"
-PROMPT_VERSION = "v1"
+PROMPT_VERSION = "v2"
 
 SYSTEM_PROMPT = """You are a professional football scout writing for {club}'s recruitment department.
 
@@ -46,6 +46,11 @@ Rules you must follow:
 - Percentiles are against players eligible for the same role in Europe's top five leagues (2025-26, 900+ minutes). Say "percentile" when you use one.
 - "stars" are on a 1-5 scale anchored to benchmarks: 5 = average of the Europe top 5 in the role, 4 = average of the Premier League top 5, 3 = typical Premier League starter.
 - The potential rating is a simple age-based estimate; describe it as an estimate.
+- The statistics are from 2025-26, the last full season. The report date is in the 2026-27 season, so never call 2025-26 "this season"; say "last season" or "in 2025-26".
+- For comparisons use the ready-made fields "player_vs_current_starter" and "player_vs_europe_top5_average" (higher / similar / lower). Do not re-derive them, and do not contradict them.
+- Strengths: only metrics where the player is "higher" or "similar" against the Europe top-5 average, or at the 80th percentile or above. Concerns: metrics marked "lower" against the Europe top-5 average, plus the risk factors. One clear sentence per bullet.
+- "video_game_role_rating_ea_fc27" is from a video game. It is not evidence of performance; mention it at most once, as a video-game rating, or leave it out.
+- Write ages as whole numbers. "reassurances" are points in the player's favour, not risks.
 - Character, attitude, work rate, leadership, adaptation and off-field fit are UNKNOWN to you. Do not describe them. Turn them into concrete questions for live scouts in "must_verify".
 - Do not rank the player against other targets and do not recommend signing him: the club's process decides that.
 - Write in British English, plainly, for a head of recruitment. No hype.
@@ -108,6 +113,17 @@ def _label(metric: str) -> str:
     return _m(metric)
 
 
+def _compare(a: object, b: object, margin: int = 5) -> str | None:
+    """'higher' / 'lower' / 'similar' (within `margin` percentile points)."""
+    if a is None or b is None:
+        return None
+    if a >= b + margin:
+        return "higher"
+    if a <= b - margin:
+        return "lower"
+    return "similar"
+
+
 def verdict_for(row: pd.Series, brief: dict, cell_rank: int) -> str:
     """Deterministic verdict (the LLM never ranks players)."""
     preferred = row["horizon"] in brief["horizons"]
@@ -149,6 +165,8 @@ def build_payload(u: Universe, t: Targets, cfg: dict, brief: dict, idx: int, row
             "player_percentile": _r(pcts.at[idx, m], 0),
             "current_starter_percentile": starter_pcts.get(m),
             "europe_top5_average_percentile": _r(eu_top_avg[m], 0),
+            "player_vs_current_starter": _compare(_r(pcts.at[idx, m], 0), starter_pcts.get(m)),
+            "player_vs_europe_top5_average": _compare(_r(pcts.at[idx, m], 0), _r(eu_top_avg[m], 0)),
         })
 
     contract = row.get("tm_contract_until")
@@ -162,6 +180,8 @@ def build_payload(u: Universe, t: Targets, cfg: dict, brief: dict, idx: int, row
     fam = row.get("familiarity")
     return {
         "club": cfg["club"],
+        "report_date": f"{pd.Timestamp(cfg['as_of_date']):%d %B %Y} (during the 2026-27 season)",
+        "stats_season": "2025-26 (the last full season). All minutes, scores and percentiles are from 2025-26.",
         "formations": brief["formations"],
         "slot": slot,
         "role": role.replace("_", " "),
@@ -174,7 +194,7 @@ def build_payload(u: Universe, t: Targets, cfg: dict, brief: dict, idx: int, row
         },
         "player": {
             "name": row["player"],
-            "age": _r(row["age"]),
+            "age": int(row["age"]),
             "club_now": row["club_now"],
             "club_2025_26": row["club_2025_26"],
             "league_2025_26": str(row["league"]).split("-", 1)[-1],
@@ -207,7 +227,7 @@ def build_payload(u: Universe, t: Targets, cfg: dict, brief: dict, idx: int, row
         "reassurances": [x for x in row["risk_reasons"] if x.startswith("proven")],
         "score_breakdown_0_100": {k: _r(row[k], 0) for k in
                                   ["total", "performance", "style", "potential", "value", "market_ineff", "risk"]},
-        "ea_fc27_role_familiarity": (_r(fam, 0) if fam and fam > 0 else None),
+        "video_game_role_rating_ea_fc27": (_r(fam, 0) if fam and fam > 0 else None),
         "rank_in_grid_cell": cell_rank,
     }
 
@@ -248,6 +268,7 @@ def allowed_numbers(payload: dict) -> set[float]:
             vals |= {round(v * 100), round(v * 100, 1)}
     vals |= {1.0, 2.0, 3.0, 4.0, 5.0}       # the star scale itself, "top 5", "top-five leagues"
     vals |= {2025.0, 2026.0, 26.0, 27.0}   # season labels such as 2025-26
+    vals |= {90.0}                         # "over 90 minutes": the length of a match
     return vals
 
 

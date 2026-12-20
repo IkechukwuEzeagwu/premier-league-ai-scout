@@ -380,6 +380,7 @@ The call uses the OpenAI Responses API with strict JSON-schema output, and the k
 - Call (checked against the `openai` SDK source, v3.74): `client.responses.create(model, instructions, input, text={"format": {"type": "json_schema", "name": "scouting_report", "schema": ..., "strict": True}}, store=False)`. The model is set in the club config (`gpt-5.4-mini`, low reasoning effort); responses are cached by payload hash in `data/processed/llm_cache/`.
 - The **verdict** (Priority target / Strong option / Monitor) is computed by the pipeline from grid rank, total and preferred horizon, so the LLM never ranks players. `verdict` was dropped from the LLM schema.
 - **Fact checker**: every number in the text must match a payload number (rounding allowed). One retry lists the offending numbers; a second failure is marked "needs human review" with the numbers shown.
+- Prompt v2 (after reading the first LLM drafts): the payload states that the stats are from 2025-26 and the report date is in 2026-27; it carries ready-made `higher / similar / lower` comparisons against the current starter and the Europe top-5 average, so the model does no arithmetic; the EA FC 27 rating is labelled as video-game data; "fewer is better" metrics are named that way.
 - If the API cannot be used (no key, no credit), one test call fails and every report is written from a **template** using the same payload, with the reason printed in the index. `--no-llm` forces the template; `--limit N` caps the run.
 
 ### Stage 8: Outputs
@@ -429,7 +430,7 @@ Example grid layout (for one need):
 | 5 | Needs analysis + team-style check | Done: `reports/manchester_united_2026-12-20/02_needs.md` |
 | 6 | Growth model (stars_potential), risk score, market-inefficiency index | v0 done (age-curve potential); learned growth model not yet |
 | 7 | 3 × 3 target grid + shadow squad | Done: `reports/manchester_united_2026-12-20/03_targets.md` |
-| 8 | LLM reports + fact checker | Built and tested; LLM run waiting for API credit (template reports for now) |
+| 8 | LLM reports + fact checker | Done: `reports/manchester_united_2026-12-20/04_reports.md` |
 | 9 | Backtest + write-up | |
 | 10 | *(Optional)* Streamlit app: choose a club, edit weights, regenerate | |
 

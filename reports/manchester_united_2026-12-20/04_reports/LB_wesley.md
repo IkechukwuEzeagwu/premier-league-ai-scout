@@ -4,36 +4,40 @@
 
 AS Roma · age 23 · LB/RB/RM/LM · market value €40m (Transfermarkt, June 2026) · contract until June 2030 · 2448 min in Serie A 2025-26
 
-> Wesley (AS Roma, 23) rates 3.5 stars now as a attacking wingback (role score 77.9).
+> Wesley is a 23-year-old Roma full-back who offers medium-term depth and attacking output from the left-back slot.
 
-**Why he fits the need.** Need: plan succession (starter 84 vs PL top-5 average 87; starter Patrick Dorgu: injured in 16 gameweeks of the last year; cover Luke Shaw: age 31, contract to Jun 2027).
+**Why he fits the need.** He matches the succession-planning brief for LB in a 4-2-3-1 or 4-3-3 by bringing strong chance-creation and progression numbers in 2025-26, while carrying a profile that sits below the Europe top-5 average in several key attacking wingback actions. His age, contract to June 2030, and mid-market value make him a plausible medium-term option rather than a short-term stopgap.
 
-**Role at United.** LB as a attacking wingback in the 4-2-3-1, 4-3-3.
+**Role at United.** As an attacking wingback in a 4-2-3-1 or 4-3-3, he would be expected to overlap, provide final-third progression, and supply service from wide areas, especially from left-back. The data suggests a player who can help advance possession and create from deep-to-high wide zones, though not yet at the level of the top Europe-wide benchmark in the role.
 
-**Compared with the current starter.** Current starter Patrick Dorgu: 4.0 stars, role score 84.1.
+**Compared with the current starter.** Compared with Patrick Dorgu, Wesley is similar on xA, higher on final-third passes, and lower on accurate crosses, dribbles and big chances created. He looks less complete than the current starter, but he does bring a useful passing profile for the role.
 
-**Horizon.** Placed in the medium term horizon; potential estimate 4.0 stars.
+**Horizon.** The medium-term horizon fits because he is 23 and under contract to June 2030, so he is a development-and-coverage option rather than an immediate short-term fix.
 
-**Budget.** Market value €40m (Transfermarkt, June 2026), mid budget tier.
+**Budget.** His market value is €40.0m, which sits in the mid budget tier of 20 to 50. That aligns with a planning-signing profile rather than a high-cost move.
 
 **Strengths**
 
-- xA: 90th percentile
-- big chances created: 89th percentile
-- final-third passes: 84th percentile
+- His xA is in the 90th percentile, and it is similar to the current starter, which supports chance creation from wide areas.
+- His final-third passes are in the 84th percentile and higher than the current starter, so he can help sustain pressure and move play into advanced zones.
+- His big chances created are in the 89th percentile, which is a strong creative output for the role even if it is below the Europe top-5 average.
+- He played 2448 minutes in 2025-26, so the last full season provides a meaningful sample of his role output.
 
 **Concerns**
 
-- accurate crosses: 73rd percentile (Europe top-5 average 92nd)
-- dribbles: 54th percentile (Europe top-5 average 89th)
-- no Premier League experience in 2025-26
+- His accurate crosses are in the 73rd percentile and lower than both the current starter and the Europe top-5 average, which limits the quality of delivery from wide areas.
+- His dribbles are in the 54th percentile and lower than the current starter and the Europe top-5 average, so he is not a strong ball-carrying wingback by this data.
+- His xA, final-third passes and big chances created are all lower than the Europe top-5 average, so his end product is still below the elite benchmark.
+- He had no Premier League experience in 2025-26, so adaptation to England remains untested.
 
 ## Must verify live
 
-- [ ] How does he behave when the team is losing or he is left out?
-- [ ] Is his fitness and injury record clean (club medical data)?
-- [ ] Would he and his club consider a move now, and at what fee?
-- [ ] Does he fit the coach's demands for this role when watched live?
+- [ ] How well does he handle the physical demands and speed of Premier League wide defending over 90 minutes?
+- [ ] Can he repeat his 2025-26 final-third passing and chance-creation output against stronger opposition?
+- [ ] How reliable is his crossing under pressure in live matches, given the lower cross percentile?
+- [ ] How secure is he defensively when exposed in transition from left-back?
+- [ ] What is his character, communication, and response to coaching in day-to-day work?
+- [ ] Is there any fitness or availability issue that would affect availability across a Premier League season?
 
 ## The numbers behind this report
 
@@ -49,4 +53,4 @@ Role score 77.9 (current starter 84.1; PL top-5 avg 87.5; Europe top-5 avg 94.3)
 
 Risk flags: no Premier League experience in 2025-26.
 
-*Report status: template. from the facts above only. Character, fitness and availability are not known to the data.*
+*Report status: fact-checked. Written by gpt-5.4-mini from the facts above only. Character, fitness and availability are not known to the data.*

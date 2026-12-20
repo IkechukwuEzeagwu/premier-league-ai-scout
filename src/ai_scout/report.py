@@ -16,10 +16,10 @@ METRIC_LABEL = {
     "long_ball_pct": "long-ball %", "pass_pct": "pass %", "crosses_acc": "accurate crosses",
     "dribbles": "dribbles", "tackles_won": "tackles won", "interceptions": "interceptions",
     "recoveries": "recoveries", "clearances": "clearances", "blocks": "blocks", "aerial_won": "aerials won",
-    "aerial_win_pct": "aerial win %", "ground_duels_won": "ground duels won", "dribbled_past": "dribbled past (fewer)",
-    "errors_to_shot": "errors to shot (fewer)", "goals_prevented": "goals prevented", "high_claims": "high claims",
+    "aerial_win_pct": "aerial win %", "ground_duels_won": "ground duels won", "dribbled_past": "times dribbled past (fewer is better)",
+    "errors_to_shot": "errors leading to a shot (fewer is better)", "goals_prevented": "goals prevented", "high_claims": "high claims",
     "runs_out_success": "sweeping (runs out)", "saves": "saves", "sofascore_rating": "Sofascore rating",
-    "possession_lost": "possession lost (fewer)", "touches": "touches",
+    "possession_lost": "possession lost (fewer is better)", "touches": "touches",
     "possession_won_att_third": "possession won in final third", "big_chances_created": "big chances created",
 }
 

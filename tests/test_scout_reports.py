@@ -21,7 +21,7 @@ PAYLOAD = {
          "current_starter_percentile": 62, "europe_top5_average_percentile": 86}],
     "current_starter": {"name": "Starter", "stars_now": 3.0, "role_score_0_100": 62.8},
     "risk_factors": ["no Premier League experience in 2025-26"], "reassurances": [],
-    "score_breakdown_0_100": {"total": 87}, "ea_fc27_role_familiarity": 82, "rank_in_grid_cell": 1,
+    "score_breakdown_0_100": {"total": 87}, "video_game_role_rating_ea_fc27": 82, "rank_in_grid_cell": 1,
 }
 
 
@@ -39,7 +39,7 @@ def test_schema_is_strict_compatible():
 
 
 def test_fact_checker_accepts_payload_numbers_and_rounding():
-    ok = _report("Scores 88.4 (rounded 88), 92nd percentile, €18m, contract to 2030, 25% weight, 4-2-3-1.")
+    ok = _report("Scores 88.4 (rounded 88), 92nd percentile, €18m, contract to 2030, 25% weight, 4-2-3-1, over 90 minutes.")
     assert sr.check_facts(ok, PAYLOAD) == []
 
 

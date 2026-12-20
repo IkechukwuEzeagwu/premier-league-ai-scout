@@ -21,7 +21,7 @@ Every name here is a lead for the scouts to watch live, not a recommendation to 
 ## LCB · Defender — plan succession
 
 Current starter: Harry Maguire ★★★½☆. Minimum level for short-term targets: ★★★½☆. Preferred horizons for this need: long term, medium term. Candidates scored: 347.
-Style-fit metrics: tackles won, interceptions, blocks, dribbled past (fewer), errors to shot (fewer), aerials won, aerial win %, clearances, high claims, recoveries.
+Style-fit metrics: tackles won, interceptions, blocks, times dribbled past (fewer is better), errors leading to a shot (fewer is better), aerials won, aerial win %, clearances, high claims, recoveries.
 
 |  | Low (< €20m) | Mid (€20-50m) | High (> €50m) |
 |---|---|---|---|
@@ -91,7 +91,7 @@ Style-fit metrics: aerials won, aerial win %, clearances, high claims.
 ## RB · Wingback — upgrade starter
 
 Current starter: Diogo Dalot ★★★☆☆. Minimum level for short-term targets: ★★★½☆. Preferred horizons for this need: short term, medium term. Candidates scored: 197.
-Style-fit metrics: interceptions, recoveries, blocks, dribbled past (fewer), errors to shot (fewer).
+Style-fit metrics: interceptions, recoveries, blocks, times dribbled past (fewer is better), errors leading to a shot (fewer is better).
 
 |  | Low (< €20m) | Mid (€20-50m) | High (> €50m) |
 |---|---|---|---|
@@ -122,7 +122,7 @@ Position unconfirmed (no FC 27 card), would have made the grid: James Garner (Ev
 ## RCB · Ball Playing Defender — plan succession
 
 Current starter: Lisandro Martínez ★★★½☆. Minimum level for short-term targets: ★★★½☆. Preferred horizons for this need: long term, medium term. Candidates scored: 347.
-Style-fit metrics: tackles won, interceptions, blocks, dribbled past (fewer), errors to shot (fewer), aerials won, aerial win %, clearances, high claims, recoveries.
+Style-fit metrics: tackles won, interceptions, blocks, times dribbled past (fewer is better), errors leading to a shot (fewer is better), aerials won, aerial win %, clearances, high claims, recoveries.
 
 |  | Low (< €20m) | Mid (€20-50m) | High (> €50m) |
 |---|---|---|---|
@@ -160,7 +160,7 @@ Style-fit metrics: tackles won, interceptions, blocks, dribbled past (fewer), er
 ## LB · Attacking Wingback — plan succession
 
 Current starter: Patrick Dorgu ★★★★☆. Minimum level for short-term targets: ★★★★☆. Preferred horizons for this need: long term, medium term. Candidates scored: 200.
-Style-fit metrics: interceptions, recoveries, blocks, dribbled past (fewer), errors to shot (fewer).
+Style-fit metrics: interceptions, recoveries, blocks, times dribbled past (fewer is better), errors leading to a shot (fewer is better).
 
 |  | Low (< €20m) | Mid (€20-50m) | High (> €50m) |
 |---|---|---|---|

@@ -4,36 +4,38 @@
 
 AFC Bournemouth · age 23 · RB/RM/RW · market value €10m (Transfermarkt, June 2026) · contract until June 2029 · 1990 min in La Liga 2025-26
 
-> Juanlu Sánchez (AFC Bournemouth, 23) rates 4 stars now as a wingback (role score 78.0).
+> Juanlu Sánchez is a 23-year-old right-back/right-sided wide player who offers stronger ball-winning and carrying than Diogo Dalot, with enough value profile to fit a low-budget, medium-term upgrade search.
 
-**Why he fits the need.** Need: upgrade starter (starter 63 vs PL top-5 average 84).
+**Why he fits the need.** The need is an upgrade starter at RB/wingback, and Juanlu’s 78 role score is above Dalot’s 62.8. In 2025-26 he paired elite tackling output with strong dribbling, which suits a wingback role in a 4-2-3-1 or 4-3-3. The fit is not complete because his chance creation and recovery numbers do not match the best Europe top-5 benchmark and he has no Premier League experience in 2025-26.
 
-**Role at United.** RB as a wingback in the 4-2-3-1, 4-3-3.
+**Role at United.** In a 4-2-3-1 or 4-3-3 he would play as the right-sided full-back/wingback who can step high, carry the ball, and support wide progression while also handling defensive duels. His profile points to an aggressive defender who can advance play on the right, rather than a pure chance-creation specialist.
 
-**Compared with the current starter.** Current starter Diogo Dalot: 3.0 stars, role score 62.8.
+**Compared with the current starter.** He grades above Diogo Dalot on the role score, 78 to 62.8, and the data points to a more proactive defensive ball-winner with more dribbling threat. Dalot still has the better chance-creation profile in xA, so the comparison is one of clearer defensive and carrying strengths rather than an across-the-board upgrade.
 
-**Horizon.** Placed in the medium term horizon; potential estimate 4.0 stars.
+**Horizon.** Medium term fits the age, the 23-year-old profile, and the fact that he is not a finished article in every attacking phase. He is more of a structured squad-to-starter development case than an immediate complete solution.
 
-**Budget.** Market value €10m (Transfermarkt, June 2026), low budget tier.
+**Budget.** Low budget is consistent with the market value of EUR 10.0m and the under 20 tier. The contract to June 2029 means there is no obvious short contract lever in the data, but the valuation still sits well inside the low tier.
 
 **Strengths**
 
-- tackles won: 96th percentile
-- dribbles: 90th percentile
-- accurate crosses: 79th percentile
+- Tackles won: 96th percentile, and higher than both the current starter and the Europe top-5 average for the role.
+- Dribbles: 90th percentile, higher than the current starter and similar to the Europe top-5 average.
+- Accurate crosses: 79th percentile, higher than the current starter and one of the better delivery numbers in the role pool.
 
 **Concerns**
 
-- recoveries: 77th percentile (Europe top-5 average 92nd)
-- xA: 47th percentile (Europe top-5 average 92nd)
-- no Premier League experience in 2025-26
+- xA: 47th percentile, lower than the current starter and lower than the Europe top-5 average.
+- Recoveries: 77th percentile, similar to the current starter but lower than the Europe top-5 average.
+- He has no Premier League experience in 2025-26, so the league transition remains untested.
 
 ## Must verify live
 
-- [ ] How does he behave when the team is losing or he is left out?
-- [ ] Is his fitness and injury record clean (club medical data)?
-- [ ] Would he and his club consider a move now, and at what fee?
-- [ ] Does he fit the coach's demands for this role when watched live?
+- [ ] How does he handle the defensive and positional demands of Premier League wingback play, especially against faster wide players?
+- [ ] Can he keep the same tackling and dribbling level when asked to play higher and more aggressively in possession?
+- [ ] What is his delivery quality under pressure compared with open-play crossing numbers in the data?
+- [ ] How well does he adapt to a 4-2-3-1 and 4-3-3 when the right-back must balance overlap with rest defence?
+- [ ] Is there any fitness concern that is not captured in the 2025-26 minutes total of 1990?
+- [ ] What do live observers say about his communication, discipline, and response to coaching?
 
 ## The numbers behind this report
 
@@ -49,4 +51,4 @@ Role score 78.0 (current starter 62.8; PL top-5 avg 84.1; Europe top-5 avg 88.3)
 
 Risk flags: no Premier League experience in 2025-26.
 
-*Report status: template. from the facts above only. Character, fitness and availability are not known to the data.*
+*Report status: fact-checked. Written by gpt-5.4-mini from the facts above only. Character, fitness and availability are not known to the data.*
