@@ -77,11 +77,11 @@ Role names follow EA SPORTS FC 27's **FC IQ roles** (Playmaker, Deep Lying Playm
 | CAM | Playmaker | Bruno Fernandes: CAM Playmaker ++ (84.8) |
 | RW | Inside Forward | Mbeumo: RM/RW Inside Forward + (86.5); Amad: RM/RW Inside Forward + |
 | LW | Inside Forward | Cunha, Rashford: LM/LW Inside Forward + |
-| ST | Advanced Forward | Rashford: ST Advanced Forward + (85.7); Zirkzee: ST Advanced Forward +; **but** Šeško is listed as Poacher / Target Forward |
+| ST | Advanced Forward (**confirmed by the user, 20 Dec 2026**) | Rashford: ST Advanced Forward + (85.7); Zirkzee: ST Advanced Forward +. Šeško is listed as Poacher / Target Forward |
 
 For the 4-3-3, the back five stay the same, then **CDM** Holding, **RCM** Box to Box (Ugarte: CM Box to Box +), **LCM** Playmaker (Bruno), **RW** Inside Forward, **LW** Winger (Rashford: LW Winger + 83.5), **ST** Advanced Forward.
 
-These are EA's views of the *players*, not the manager's instructions. Treat the table as a starting point and edit `configs/man_utd.yaml` to match how the coach actually wants each slot played. The striker slot needs a decision: an Advanced Forward profile fits Rashford and Zirkzee, while Šeško, the main striker signing, is rated as a Poacher / Target Forward.
+These are EA's views of the *players*, not the manager's instructions. Treat the table as a starting point and edit `configs/man_utd.yaml` to match how the coach actually wants each slot played. **Striker decision:** the user chose to keep **Advanced Forward** in both formations. So the scout looks for mobile, all-round strikers (scoring, dribbling, link-up and chance creation), not a pure box finisher. In the squad audit, Šeško is still scored in this role; his Poacher / Target Forward profile shows up as gaps in dribbling and creation.
 
 ### Every club, not just United
 The same FC 27 file gives positions and FC IQ roles for every club in the leagues it covers. Two uses:

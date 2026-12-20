@@ -21,7 +21,7 @@ formations:
       CAM: playmaker
       RW:  inside_forward
       LW:  inside_forward
-      ST:  advanced_forward
+      ST:  advanced_forward        # confirmed by the user (20 Dec 2026)
   "4-3-3":
     weight: 0.3
     slots:
@@ -35,7 +35,7 @@ formations:
       LCM: playmaker
       RW:  inside_forward
       LW:  winger
-      ST:  advanced_forward
+      ST:  advanced_forward        # confirmed by the user (20 Dec 2026)
 
 squad_filter:
   gender: "Men's Football"            # FC 27 "Man Utd" also contains the women's team
