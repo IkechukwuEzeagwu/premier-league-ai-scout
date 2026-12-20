@@ -4,38 +4,40 @@
 
 AFC Bournemouth · age 23 · RB/RM/RW · market value €10m (Transfermarkt, June 2026) · contract until June 2029 · 1990 min in La Liga 2025-26
 
-> Juanlu Sánchez is a 23-year-old right-back/right-sided wide player who offers stronger ball-winning and carrying than Diogo Dalot, with enough value profile to fit a low-budget, medium-term upgrade search.
+> Juanlu Sánchez is a 23-year-old right-back/wingback who offers elite ball-winning, good dribbling and usable crossing for a right-sided wide role.
 
-**Why he fits the need.** The need is an upgrade starter at RB/wingback, and Juanlu’s 78 role score is above Dalot’s 62.8. In 2025-26 he paired elite tackling output with strong dribbling, which suits a wingback role in a 4-2-3-1 or 4-3-3. The fit is not complete because his chance creation and recovery numbers do not match the best Europe top-5 benchmark and he has no Premier League experience in 2025-26.
+**Why he fits the need.** Manchester United need an upgrade at RB for the wingback slot, and Juanlu’s 78 role score and 4.0 stars now suggest a clear step above the current starter profile. Last season he posted 96 percentile tackles won and 90 percentile dribbles, which suit a side needing more stability and progression from full-back. His 79 percentile accurate crosses also give him a route to contribute in the final third, even if his 47 percentile xA shows limited chance creation output compared with the top end of the role.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3 he would play as the right-sided full-back/wingback who can step high, carry the ball, and support wide progression while also handling defensive duels. His profile points to an aggressive defender who can advance play on the right, rather than a pure chance-creation specialist.
+**Role at United.** In a 4-2-3-1 or 4-3-3, he would play as the right-back/wingback who can defend aggressively, carry the ball past pressure and provide width on the right. He looks best as the more active full-back rather than an inverted organiser, with licence to overlap and recover into defensive shape.
 
-**Compared with the current starter.** He grades above Diogo Dalot on the role score, 78 to 62.8, and the data points to a more proactive defensive ball-winner with more dribbling threat. Dalot still has the better chance-creation profile in xA, so the comparison is one of clearer defensive and carrying strengths rather than an across-the-board upgrade.
+**Compared with the current starter.** Compared with Diogo Dalot, he profiles as a stronger defender and a more effective ball-carrier, with better tackles won, dribbles and accurate crosses, but he is weaker in xA and only similar in recoveries.
 
-**Horizon.** Medium term fits the age, the 23-year-old profile, and the fact that he is not a finished article in every attacking phase. He is more of a structured squad-to-starter development case than an immediate complete solution.
+**Horizon.** The 4.0 stars now and 4.0 stars potential estimate point to a player who can help in the medium term without being a pure long-term project. At 23, he is already near the age where a role-specific step up should be visible, but the lack of Premier League experience means the transition should still be managed.
 
-**Budget.** Low budget is consistent with the market value of EUR 10.0m and the under 20 tier. The contract to June 2029 means there is no obvious short contract lever in the data, but the valuation still sits well inside the low tier.
+**Budget.** The June 2026 market value of EUR 10.0m fits the low budget tier of under 20 and aligns with the 95 value score and 100 market inefficiency score. That makes him financially consistent with a lower-cost upgrade search rather than a major outlay.
 
 **Strengths**
 
-- Tackles won: 96th percentile, and higher than both the current starter and the Europe top-5 average for the role.
-- Dribbles: 90th percentile, higher than the current starter and similar to the Europe top-5 average.
-- Accurate crosses: 79th percentile, higher than the current starter and one of the better delivery numbers in the role pool.
+- Tackles won at the 96 percentile and above the Europe top-5 average, so he looks strong in duels and defensive actions for the role.
+- Dribbles at the 90 percentile and similar to the Europe top-5 average, which supports carrying the ball and advancing play from deep.
+- Accurate crosses at the 79 percentile and higher than the current starter, so he offers a usable delivery threat from wide areas.
+- Recoveries at the 77 percentile and similar to the current starter, which is adequate for repeated defensive work in a wingback role.
 
 **Concerns**
 
-- xA: 47th percentile, lower than the current starter and lower than the Europe top-5 average.
-- Recoveries: 77th percentile, similar to the current starter but lower than the Europe top-5 average.
-- He has no Premier League experience in 2025-26, so the league transition remains untested.
+- xA at the 47 percentile and lower than the Europe top-5 average, so the final ball and chance creation are not top-tier for the role.
+- Accurate crosses are still lower than the Europe top-5 average, despite being a relative strength against the current starter.
+- Recoveries are lower than the Europe top-5 average, so his overall defensive regaining volume is not elite by continent-wide standards.
+- He has no Premier League experience in 2025-26, which is a clear adaptation risk for a medium-term Premier League move.
 
 ## Must verify live
 
-- [ ] How does he handle the defensive and positional demands of Premier League wingback play, especially against faster wide players?
-- [ ] Can he keep the same tackling and dribbling level when asked to play higher and more aggressively in possession?
-- [ ] What is his delivery quality under pressure compared with open-play crossing numbers in the data?
-- [ ] How well does he adapt to a 4-2-3-1 and 4-3-3 when the right-back must balance overlap with rest defence?
-- [ ] Is there any fitness concern that is not captured in the 2025-26 minutes total of 1990?
-- [ ] What do live observers say about his communication, discipline, and response to coaching?
+- [ ] How quickly can he adapt to the intensity and physical demands of the Premier League, given no Premier League experience in 2025-26?
+- [ ] Can he sustain the defensive output over repeated high-tempo matches in a right-back or wingback role?
+- [ ] Is his crossing repeatable under Premier League pressure, not just in open play situations?
+- [ ] How does he cope when asked to defend wide transitions and big chances against, which is a current team weakness?
+- [ ] Can he play the role in both a 4-2-3-1 and 4-3-3 without losing his defensive balance?
+- [ ] What do live scouts see in his concentration, communication and response to setbacks during matches?
 
 ## The numbers behind this report
 

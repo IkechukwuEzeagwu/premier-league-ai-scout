@@ -311,7 +311,13 @@ def write_target_figures(t, starter_scores: dict, out_dir: Path) -> list[Path]:
 
 
 def write_profile_figures(reports: list, out_dir: Path) -> list[Path]:
-    return [profile_figure(r, out_dir) for r in reports]
+    """Draw one profile per report and remove profiles of players no longer on the shortlist."""
+    paths = [profile_figure(r, out_dir) for r in reports]
+    keep = {p.resolve() for p in paths}
+    for old in (out_dir / FIG_DIR / PROFILE_DIR).glob("*.png"):
+        if old.resolve() not in keep:
+            old.unlink()
+    return paths
 
 
 def starter_scores(a, cfg: dict) -> dict:

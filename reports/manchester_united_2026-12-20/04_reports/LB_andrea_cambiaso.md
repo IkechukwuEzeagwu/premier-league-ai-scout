@@ -1,42 +1,42 @@
 # Andrea Cambiaso — LB · Attacking Wingback
 
-**Strong option** · ★★★★☆ now · ★★★★☆ potential (estimate) · short term · mid budget
+**Monitor** · ★★★★☆ now · ★★★★☆ potential (estimate) · short term · mid budget
 
 Juventus FC · age 26 · LB/RB/RM/LM · market value €20m (Transfermarkt, June 2026) · contract until June 2029 · 2769 min in Serie A 2025-26
 
-> Andrea Cambiaso is a 26-year-old Juventus full-back who offers strong chance creation and passing from left-back for an attacking wingback role.
+> Andrea Cambiaso is a 26-year-old Juventus left-back who offers strong chance creation and progression from the flank for an attacking wingback role.
 
-**Why he fits the need.** He fits the short-term succession brief because he is a proven top-five-league performer with 2769 minutes in 2025-26, and his output on xA, final-third passes and big chances created matches the attacking demands of the slot. The profile is less about beating a man often and more about progressing play and supplying the final action from wide areas.
+**Why he fits the need.** He fits the short-term succession need because he has 2769 minutes in 2025-26, plays LB/RB/RM/LM, and his attacking output matches the role profile closely. His role score is 79.7, with 4.0 stars now and an estimated 4.0 stars potential, which is close enough to the current starter profile to consider for a planning horizon rather than a development project. The market value of 20.0 and contract to June 2029 place him in the mid budget tier.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3 he would operate as the left-back stepping high to support possession, provide width and deliver into advanced areas, while still being available to circulate the ball into the final third. His numbers suggest a creator-first wingback rather than an isolated dribbler.
+**Role at United.** In a 4-2-3-1 or 4-3-3 he would play as the left-sided attacking wingback, providing width, advanced passing and delivery from the flank while supporting buildup into the final third. His numbers suggest a full-back who can help move the ball forward and add final action rather than a pure ball-carrier.
 
-**Compared with the current starter.** Against Patrick Dorgu, he is similar for chance creation and crossing, higher for final-third passing, and lower for dribbling. His current starter comparison points to a more polished distributor and creator, but not a clear upgrade in one-vs-one carrying.
+**Compared with the current starter.** Compared with Patrick Dorgu, he is similar in xA, accurate crosses and big chances created, and higher in final-third passes, but lower in dribbles. The overall profile is close to the current starter rather than a clear step above him.
 
-**Horizon.** The short-term case is based on a ready-made 26-year-old with 2769 minutes in 2025-26, already operating as a left-sided wide defender with output in the key creation metrics for the role. The estimate of 4.0 stars now and 4.0 stars potential suggests a stable level rather than major upside.
+**Horizon.** This is a short-term succession profile rather than a long-term project. At 26, with 2769 minutes in 2025-26 and an estimated 4.0 stars potential, he looks ready to contribute now rather than require major development.
 
-**Budget.** A market value of EUR 20.0m in June 2026 places him at the bottom of the mid budget tier, which aligns with a plan-succession purchase rather than a premium replacement. The valuation and contract to June 2029 also indicate a player who may require a proper fee, not a low-cost deal.
+**Budget.** His market value is 20.0, which places him in the mid budget tier, so he sits within the club's stated budget range for this need. The value case is helped by the fact that the role score is 79.7 and the current starter comparison is broadly close.
 
 **Strengths**
 
-- His xA was at the 94th percentile and was similar to the Europe top-5 average, which supports end product from the flank.
-- His final-third passes were at the 93rd percentile and higher than the current starter, which suits a team looking to build attacks from full-back.
-- His big chances created were at the 95th percentile and were similar to the Europe top-5 average, showing strong chance supply.
-- His accurate crosses were at the 86th percentile and were similar to the current starter, giving a reliable crossing base.
+- xA is at the 94 percentile, with a player_vs_europe_top5_average of similar, which supports chance creation from wide areas.
+- final-third passes are at the 93 percentile, and player_vs_europe_top5_average is similar, which fits a progressive attacking full-back role.
+- big chances created are at the 95 percentile, with player_vs_europe_top5_average similar, which points to strong end product for the position.
+- accurate crosses are at the 86 percentile and player_vs_current_starter is similar, giving him a useful delivery profile from the left side.
 
 **Concerns**
 
-- His dribbles were only at the 30th percentile and lower than both the current starter and the Europe top-5 average, so he is not a strong ball-carrying outlet.
-- His accurate crosses were lower than the Europe top-5 average, so the crossing volume is useful but not elite against the best role players.
-- There is no Premier League experience in 2025-26, so adaptation to the league remains untested.
+- dribbles are at the 30 percentile, with player_vs_current_starter lower and player_vs_europe_top5_average lower, so he may add less on-ball separation than the role ideally needs.
+- accurate crosses are lower than the Europe top-5 average, so the delivery level is not clearly above the elite benchmark even if it is useful.
+- There is no Premier League experience in 2025-26, which is a clear adaptation risk for a short-term planning need.
 
 ## Must verify live
 
-- [ ] How does he handle the physical and tactical demands of Premier League wide defending over long periods?
-- [ ] Can he sustain the same attacking output when asked to play higher and wider in a more intense pressing game?
-- [ ] How does he defend transitions and the space behind him when the full-back is high?
-- [ ] Is his crossing and final-third delivery repeatable against stronger, faster opposition?
-- [ ] How comfortable is he switching between LB and the other listed positions when the game state changes?
-- [ ] What is the view on his fitness robustness, given the need for a reliable successor in a position affected by injury cover requirements?
+- [ ] Can he sustain the attacking wingback role in the Premier League tempo without losing defensive structure?
+- [ ] How reliable is his crossing technique under higher pressure and against deeper defensive blocks?
+- [ ] Can he repeat his final-third passing and chance creation against stronger wide defenders than in Serie A?
+- [ ] How does he handle repeated recovery runs and transition defending in a back four?
+- [ ] Is he physically robust enough to handle a full Premier League schedule from the left side?
+- [ ] What do live scouts see in his communication, professionalism and adaptation to a new league?
 
 ## The numbers behind this report
 

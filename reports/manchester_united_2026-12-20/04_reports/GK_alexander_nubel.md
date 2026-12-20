@@ -1,6 +1,6 @@
 # Alexander Nübel — GK · Ball Playing Keeper
 
-**Strong option** · ★★★★★ now · ★★★★★ potential (estimate) · short term · low budget
+**Monitor** · ★★★★★ now · ★★★★★ potential (estimate) · short term · low budget
 
 Beşiktaş · age 30 · GK · market value €12m (Transfermarkt, June 2026) · contract until June 2029 · 3060 min in Bundesliga 2025-26
 

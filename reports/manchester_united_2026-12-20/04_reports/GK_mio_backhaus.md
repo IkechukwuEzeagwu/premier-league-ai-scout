@@ -1,42 +1,40 @@
 # Mio Backhaus — GK · Ball Playing Keeper
 
-**Priority target** · ★★★★½ now · ★★★★½ potential (estimate) · medium term · low budget
+**Monitor** · ★★★★½ now · ★★★★½ potential (estimate) · medium term · low budget
 
 SC Freiburg · age 22 · GK · market value €15m (Transfermarkt, June 2026) · contract until unknown · 2880 min in Bundesliga 2025-26
 
-> Mio Backhaus is a 22-year-old ball-playing goalkeeper who offers strong passing and long distribution, with room to grow as a shot-stopper.
+> Mio Backhaus is a 22-year-old ball-playing goalkeeper who offers strong distribution and medium-term depth value, but with shot-stopping and error-risk concerns.
 
-**Why he fits the need.** He matches the ball-playing keeper brief in 4-2-3-1 and 4-3-3, and the numbers show clear value for depth: his pass % is 87th percentile and long-ball % is 89th percentile, both higher or similar to the Europe top-5 average. He is also a medium-term option at a low budget tier, with a market value of €15.0m as of June 2026.
+**Why he fits the need.** Manchester United need depth in goal, and Backhaus fits the ball-playing brief with a 87 percentile pass % and 89 percentile long-ball %. His market value is €15.0m in June 2026, which sits inside the low budget tier, and he already has 2880 minutes in a top-5 league equivalent environment through last season.
 
-**Role at United.** As a ball-playing keeper, he would be used to start attacks from the back in 4-2-3-1 and 4-3-3, offering reliable short distribution and a credible long pass option when the press is set. He looks suited to covering the starter rather than immediately displacing him, while giving the back line a goalkeeper comfortable receiving and releasing the ball.
+**Role at United.** In a 4-2-3-1 or 4-3-3, he would be the deeper build-up goalkeeper, receiving under pressure, keeping passing options open, and using longer distribution when the press is set. His profile suits a team that wants the keeper to support possession and vary build-up, rather than one that is asked to carry the side through pure shot-stopping alone.
 
-**Compared with the current starter.** Compared with Senne Lammens, Backhaus looks stronger for distribution and ball security from the available metrics, but weaker in goals prevented and accurate long balls. The current starter is rated 3.5 stars and Backhaus 4.5 stars, so the data suggests a higher-ceiling depth option rather than a like-for-like downgrade.
+**Compared with the current starter.** Compared with Senne Lammens, Backhaus looks stronger in pass % and long-ball %, but weaker in goals prevented and errors leading to a shot. He would add a different build-up profile, not a clear upgrade in all areas.
 
-**Horizon.** The club need is medium term, and Backhaus is 22 with a 4.5-star potential estimate, so he fits a development path rather than an immediate short-term fix.
+**Horizon.** The horizon is medium term because he is 22 and the estimate for potential is 4.5 stars, so he looks more like a developing option than a finished solution.
 
-**Budget.** His market value of €15.0m as of June 2026 sits under the low budget tier of under 20, which makes him feasible within the current budget frame.
+**Budget.** The market value of €15.0m sits in the low budget tier of under 20, so he is financially compatible with a depth addition rather than a major outlay.
 
 **Strengths**
 
-- Pass % is at the 87th percentile and is higher than the current starter, while also being similar to the Europe top-5 average.
-- Long-ball % is at the 89th percentile and is higher than the current starter, while also being similar to the Europe top-5 average.
-- He has proven volume from 2025-26, with 2880 minutes in a top-5 league, which supports the sample size behind the role data.
+- Pass %: 87 percentile, and it is similar to the Europe top-5 average, which supports secure distribution.
+- Long-ball %: 89 percentile, and it is similar to the Europe top-5 average, which gives him a useful range of distribution from the back.
 
 **Concerns**
 
-- Goals prevented is at the 66th percentile and is lower than the Europe top-5 average, so he is not yet elite in the main stopping metric.
-- Accurate long balls are at the 41st percentile and are lower than both the current starter and the Europe top-5 average, so the long distribution quality is uneven despite the volume.
-- Errors leading to a shot are at the 7th percentile and are lower than both the current starter and the Europe top-5 average, which is a clear risk for a goalkeeper.
-- There is no Premier League experience in 2025-26, so adaptation to the league remains unproven.
+- Goals prevented is 66 percentile and lower than the Europe top-5 average, so the shot-stopping output is not a clear strength.
+- Errors leading to a shot is 7 percentile and lower than the Europe top-5 average, which is a major risk factor for a keeper in this role.
+- He has no Premier League experience in 2025-26, so translation to England is untested.
 
 ## Must verify live
 
-- [ ] How does he cope with Premier League tempo, pressure and crossing volume, given that he had no Premier League experience in 2025-26?
-- [ ] What is the live assessment of his decision-making under pressure, especially because errors leading to a shot are at the 7th percentile?
-- [ ] How dependable is his longer distribution in matches, given that accurate long balls are only at the 41st percentile despite a high long-ball %?
-- [ ] How does he organise and communicate the back line in live matches?
-- [ ] Is there any hidden fitness issue or availability concern not shown in the season data?
-- [ ] How does he respond after an error, and what is his day-to-day professionalism like?
+- [ ] How does he respond to sustained pressure in possession, especially when pressed on his weaker side?
+- [ ] Does he communicate clearly and organise the box well on crosses and set pieces?
+- [ ] How consistent is his decision-making when playing short versus going long?
+- [ ] What is the staff view on his concentration levels across 90 minutes?
+- [ ] Does he handle physical duels and traffic in the six-yard area reliably?
+- [ ] Any concerns on character, attitude, work rate, leadership, adaptation, or off-field fit?
 
 ## The numbers behind this report
 

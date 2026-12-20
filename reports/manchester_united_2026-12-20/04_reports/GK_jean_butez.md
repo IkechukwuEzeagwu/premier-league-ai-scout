@@ -4,40 +4,40 @@
 
 Como 1907 · age 31 · GK · market value €8m (Transfermarkt, June 2026) · contract until June 2030 · 3420 min in Serie A 2025-26
 
-> Jean Butez is a 31-year-old ball-playing goalkeeper who offers strong passing, long distribution and low error rates as short-term depth.
+> Jean Butez is a 31-year-old ball-playing goalkeeper with elite passing and long distribution for the role, offering short-term depth for Manchester United.
 
-**Why he fits the need.** He fits the add-depth brief because his profile is strong in build-up and distribution, and his 2025-26 output sits above the Europe top-5 average in pass %, long-ball %, accurate long balls and errors leading to a shot. The role score is 83.8, close to the Europe top-5 average of 84.2 and well above the Premier League top-5 average of 60.4.
+**Why he fits the need.** The need is short-term depth behind a starter who is below the Premier League top-5 average, and Butez rates very strongly for the role with an 83.8 role score and 5.0 stars now. In 2025-26 he was well above the Europe top-5 average in pass % and long-ball %, while also being above average in accurate long balls and errors leading to a shot. His profile suits a ball-playing keeper slot in 4-2-3-1 and 4-3-3, where build-up quality and secure distribution matter.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3, he would function as a ball-playing reserve keeper who can help United play through pressure, switch play early and look for direct distance with long passing when needed. He is best viewed as depth behind the starter rather than a style change.
+**Role at United.** He would operate as the first-phase goalkeeper in possession, helping United play through pressure with a high pass % and frequent long distribution when needed. In a 4-2-3-1 or 4-3-3 he would be expected to support circulation from the back, switch play, and provide a reliable outlet for the centre-backs, while still needing to handle the shot-stopping side of the role at Premier League level.
 
-**Compared with the current starter.** Compared with Senne Lammens, he is higher in pass %, long-ball %, accurate long balls and errors leading to a shot, but lower in goals prevented.
+**Compared with the current starter.** Compared with Senne Lammens, Butez is much stronger on pass %, long-ball %, accurate long balls and errors leading to a shot, but weaker on goals prevented.
 
-**Horizon.** The short-term horizon fits a 31-year-old keeper with a proven 3420 minutes in a top-5 league and a profile that looks ready to cover immediately.
+**Horizon.** The brief is short term, and Butez is 31 with a proven top-5 league workload of 3420 minutes in 2025-26, which fits an immediate depth need rather than a long development horizon. The age profile and the 2025-26 data support a readiness-based view rather than a long-term project.
 
-**Budget.** The low budget tier suits a player with a market value of 8.0 and a contract until June 2030, even if the age profile limits resale upside.
+**Budget.** The market value is EUR 8.0m and the budget tier is low, under 20, so he sits within the stated range. The value score of 97 also points to strong market fit for a depth signing.
 
 **Strengths**
 
-- Pass % is at the 97th percentile and higher than the Europe top-5 average, so he offers reliable distribution from the back.
-- Long-ball % is at the 99th percentile and higher than the Europe top-5 average, which supports direct progression and switching play.
-- Accurate long balls are higher than the Europe top-5 average and sit at the 61st percentile, giving him a usable range in distribution.
-- Errors leading to a shot are at the 97th percentile and higher than the Europe top-5 average, which is a reassuring sign for a backup goalkeeper.
+- Pass % was in the 97th percentile and above the Europe top-5 average.
+- Long-ball % was in the 99th percentile and above the Europe top-5 average.
+- Errors leading to a shot was in the 97th percentile, so he was well above the Europe top-5 average on that risk metric.
+- Accurate long balls were in the 61st percentile and above the Europe top-5 average.
 
 **Concerns**
 
-- Goals prevented is lower than the Europe top-5 average, so his shot-stopping impact is not as strong as the benchmark group.
-- He has no Premier League experience in 2025-26, so the adaptation to English football remains untested.
-- He is 31, and the recruitment file flags 30+ as a resale-value risk.
-- His current-starter comparison on goals prevented is lower, so he does not clearly beat the present number-one in the main stopping metric.
+- Goals prevented was in the 69th percentile and below the Europe top-5 average.
+- He had no Premier League experience in 2025-26.
+- He is 31, so resale value is limited.
+- His goals prevented was also lower than the current starter.
 
 ## Must verify live
 
-- [ ] How quickly can he adapt to Premier League tempo, pressing and aerial traffic in live training and match scenarios?
-- [ ] Can he maintain the same distribution level under sustained pressure from elite English opposition?
-- [ ] Does he cope well with United’s set-piece defensive demands, given the team weakness in set-piece xG against?
-- [ ] Is he physically robust enough to handle the workload of a backup keeper who may need irregular but immediate starts?
-- [ ] What do live scouts see in his communication and organisation of the back line during matches?
-- [ ] How does he respond after mistakes or setbacks in-game, based on live observation rather than data?
+- [ ] How does he handle the speed and press intensity of the Premier League in live matches?
+- [ ] Is his shot-stopping level consistent enough against stronger shot quality than he faced in Serie A?
+- [ ] How secure is he when dealing with set pieces, given the team weakness in set-piece xG against?
+- [ ] Can he repeat his passing and long-distribution numbers under heavier pressure and faster transitions?
+- [ ] What is his physical readiness across a full Premier League schedule at 31?
+- [ ] Are there any character, attitude, adaptation or off-field fit concerns that need checking with former staff?
 
 ## The numbers behind this report
 

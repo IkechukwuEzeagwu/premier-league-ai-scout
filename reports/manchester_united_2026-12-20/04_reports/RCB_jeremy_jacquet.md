@@ -1,44 +1,43 @@
 # Jérémy Jacquet — RCB · Ball Playing Defender
 
-**Priority target** · ★★★★½ now · ★★★★★ potential (estimate) · medium term · high budget
+**Strong option** · ★★★★½ now · ★★★★★ potential (estimate) · medium term · high budget
 
 Liverpool · age 21 · CB · market value €55m (Transfermarkt, June 2026) · contract until June 2031 · 1671 min in Ligue 1 2025-26
 
-> Jérémy Jacquet is a 21-year-old ball-playing centre-back who offers elite aerial dominance and strong defensive security for the RCB slot.
+> Jérémy Jacquet is a 21-year-old ball-playing centre-back who offers elite aerial and recovery numbers for the RCB role.
 
-**Why he fits the need.** He fits a plan-succession brief because he already grades above the current starter on overall role score, is strong in the key RCB defensive traits, and has a medium-term horizon that matches the club’s need to prepare for the next cycle.
+**Why he fits the need.** United need succession planning at RCB, with the current starter on a 66 role score against a Premier League top-5 average of 76 and Lisandro Martínez contracted to June 2027. Jacquet’s 76 role score, 4.5 stars now, and 5.0 star potential estimate make him a strong medium-term fit for a ball-playing defender slot in a 4-2-3-1 or 4-3-3.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3 he would play as the right-sided centre-back in a back four, helping build from the right half-space, using his long passing when available, and protecting the channel behind the full-back. His profile suits a ball-playing defender rather than a pure stopper.
+**Role at United.** As the right-sided centre-back in a back four, he would be expected to defend space, win aerials, step in to receive, and circulate securely under pressure. In United’s 4-2-3-1 or 4-3-3, he would likely be the more progressive of the two centre-backs on that side, with long passing and buildup involvement supporting the first and second phases.
 
-**Compared with the current starter.** Compared with Lisandro Martínez, he is stronger on role score, aerial win %, times dribbled past, pass %, and interceptions, while accurate long balls and xG buildup are similar or slightly behind depending on the metric.
+**Compared with the current starter.** Compared with Lisandro Martínez, Jacquet is clearly stronger in aerial win %, times dribbled past, and interceptions, while his accurate long balls are similar and his xG buildup is lower.
 
-**Horizon.** The club’s need is for medium-term succession, and his age of 21 plus the 2025-26 evidence suggest a player whose development curve can be aligned with that horizon rather than only an immediate stopgap.
+**Horizon.** This is a medium-term fit rather than an immediate stylistic upgrade. The 2025-26 data point to high-end physical and defensive indicators, but the smaller minutes base and lack of Premier League exposure mean the projection should be treated as an estimate rather than a certainty.
 
-**Budget.** The market value of 55.0 million and a June 2031 contract place him in the high budget tier, so the deal would sit in the club’s most expensive band rather than a value purchase.
+**Budget.** His market value is €55.0m and the budget tier is high, so this sits in the over 50 band. The value and market inefficiency scores of 93 and 93 support a premium-level deal only if the recruitment team is comfortable with the risk profile and contract situation to June 2031.
 
 **Strengths**
 
-- Aerial win % is at the 99th percentile and is higher than the Europe top-5 average, which supports dominance in both boxes.
-- Times dribbled past is at the 96th percentile and is higher than the Europe top-5 average, which points to strong one-v-one protection.
-- Accurate long balls are at the 80th percentile and are similar to the Europe top-5 average, which supports direct progression from deep.
-- Pass % is at the 76th percentile and is higher than the current starter, which is helpful for controlled build-up.
+- Aerially dominant: his aerial win % is at the 99th percentile and is higher than the Europe top-5 average.
+- Hard to beat physically in duels: times dribbled past is at the 96th percentile and higher than the Europe top-5 average.
+- Reliable in expansion play: accurate long balls are at the 80th percentile and are similar to the Europe top-5 average.
+- Useful in buildup: xG buildup is at the 79th percentile and is similar to the Europe top-5 average.
 
 **Concerns**
 
-- Pass % is lower than the Europe top-5 average, so there is still a gap to the elite standard in this role.
-- Interceptions are at the 44th percentile and are lower than the Europe top-5 average, which may limit disruption of passing lanes.
-- He played 1671 minutes in 2025-26, so the sample is small and needs live confirmation over a larger body of work.
-- He has no Premier League experience in 2025-26, so translation to England remains unproven.
-- His contract runs to June 2031, which creates a price premium risk.
+- Pass % is at the 76th percentile, but it is lower than the Europe top-5 average.
+- Interceptions are only at the 44th percentile and are lower than the Europe top-5 average.
+- The sample is limited to 1671 minutes in 2025-26, which reduces certainty.
+- He has no Premier League experience in 2025-26, so translation to United’s level is unproven.
 
 ## Must verify live
 
-- [ ] Can he repeat the 2025-26 level across a larger sample than 1671 minutes?
-- [ ] How does he handle the tempo, physicality and pressing demands of Premier League defending?
-- [ ] Is he comfortable consistently receiving and progressing the ball as the right-sided centre-back in a 4-2-3-1 and 4-3-3?
-- [ ] Do live scouts see any repeated issues in his positioning when the ball is not on his side, given the lower interceptions figure?
-- [ ] Is there any fitness concern or durability issue that could affect availability, given the small sample?
-- [ ] What is his response under pressure in transitions and set-piece defending against stronger domestic opposition?
+- [ ] Can he cope with United’s pressing and build-up demands as an RCB in live Premier League intensity?
+- [ ] How consistent is his decision-making when receiving under pressure on his right foot and under aggressive counter-pressing?
+- [ ] Does he maintain his aerial and recovery level across repeated matches, given the 1671 minutes sample in 2025-26?
+- [ ] Is there any hidden fitness or availability concern that is not captured in the data?
+- [ ] How quickly does he adapt to defensive spacing, line height, and partner coordination in a back four?
+- [ ] What is his character, professionalism, communication, and leadership level in training and match environments?
 
 ## The numbers behind this report
 

@@ -1,42 +1,43 @@
 # Jacobo Ramón — RCB · Ball Playing Defender
 
-**Strong option** · ★★★★☆ now · ★★★★½ potential (estimate) · medium term · mid budget
+**Monitor** · ★★★★☆ now · ★★★★½ potential (estimate) · medium term · mid budget
 
 Como 1907 · age 21 · CB · market value €30m (Transfermarkt, June 2026) · contract until June 2030 · 2742 min in Serie A 2025-26
 
-> Jacobo Ramón is a 21-year-old ball-playing centre-back who offers strong passing efficiency and aerial security for the RCB slot.
+> Jacobo Ramón is a 21-year-old ball-playing centre-back who offers high pass security and aerial presence for the RCB slot.
 
-**Why he fits the need.** He fits a plan-succession brief because he is already established with 2742 minutes in 2025-26, has a 70.7 role score and 4.0 stars now, and his style aligns with a ball-playing defender in 4-2-3-1 and 4-3-3. The estimate of 4.5 stars potential supports medium-term upside, while his current market value of EUR 30.0m sits in the mid budget tier of 20 to 50.
+**Why he fits the need.** He fits a plan-succession brief because his role score is 70.7, above the current starter’s 66.4, and his profile is already strong enough for a medium-term pathway rather than an immediate emergency fix. In 2025-26 he played 2742 minutes in Serie A, with standout work in pass %, aerial win % and interceptions, while also carrying a 4.5 stars potential estimate.
 
-**Role at United.** At United he would profile as the right-sided centre-back in a back four, stepping into build-up, circulating safely, and defending the channel in transition. In 4-2-3-1 and 4-3-3 he would be asked to support possession from the first line, cover the right side of central defence, and help manage direct play and set-piece phases.
+**Role at United.** In a 4-2-3-1 or 4-3-3 he would operate as the right-sided centre-back in a back four, helping circulation from the first phase, holding a higher starting position when United build, and defending aerially and in duels on the right side. His profile suits a ball-playing defender more than a pure stopper.
 
-**Compared with the current starter.** Compared with Lisandro Martínez, Ramón is a more complete present-day profile on the published role score, with 70.7 against 66.4, and he rates higher now at 4.0 stars versus 3.5. On the key metrics, he is stronger in pass %, interceptions and aerial win %, but weaker in accurate long balls, xG buildup and times dribbled past.
+**Compared with the current starter.** Compared with Lisandro Martínez, Ramón is ahead on role score, pass %, interceptions and aerial win %, but behind on accurate long balls, xG buildup and times dribbled past; overall he looks like a different but credible medium-term successor profile rather than a like-for-like upgrade.
 
-**Horizon.** The report date is 20 December 2026 during the 2026-27 season, so this is a medium-term succession case rather than an immediate replacement case. His age of 21, contract to June 2030, and 2025-26 workload of 2742 minutes suggest a player with time to develop while remaining relevant to a planning cycle around Martínez’s contract to Jun 2027.
+**Horizon.** The medium-term horizon fits his age of 21, his 4.5 stars potential estimate, and the fact that his current level already sits above the current starter in overall role score. He looks more like a player to develop into the role than a finished solution for the next few months.
 
-**Budget.** His June 2026 market value of EUR 30.0m places him in the mid budget tier of 20 to 50. The score breakdown also points to a solid value case, with value at 82 and total at 77, while the risk element remains a consideration for any move from Serie A to the Premier League.
+**Budget.** His market value is €30.0m, which sits in the club’s mid budget tier of 20 to 50. That makes him financially plausible for a succession plan without moving into the high tier.
 
 **Strengths**
 
-- Pass % is at the 91 percentile and is higher than both the current starter and the Europe top-5 average.
-- xG buildup is at the 78 percentile and is similar to the Europe top-5 average.
-- Aerial win % is at the 91 percentile and is similar to the Europe top-5 average.
+- Pass % is 91st percentile and higher than both the current starter and the Europe top-5 average.
+- Aerial win % is 91st percentile and similar to the Europe top-5 average, which supports his work defending crosses and set plays.
+- Interceptions are 64th percentile and higher than the current starter, giving him some value in reading play from the right side.
+- He logged 2742 minutes in Serie A last season, and the 2500+ minute reassurance points to proven availability at top-flight level.
 
 **Concerns**
 
-- Accurate long balls are at the 53 percentile and are lower than the current starter and the Europe top-5 average.
-- Interceptions are at the 64 percentile and are lower than the Europe top-5 average.
-- Times dribbled past is at the 46 percentile and is lower than the current starter and the Europe top-5 average.
-- He has no Premier League experience in 2025-26.
+- Accurate long balls are 53rd percentile and lower than both the current starter and the Europe top-5 average, so the longer passing range is not a strength.
+- XG buildup is 78th percentile and only similar to the Europe top-5 average, but lower than the current starter, so his contribution to attacking progression is not clearly above United’s current level.
+- Times dribbled past is 46th percentile and lower than both the current starter and the Europe top-5 average, which is a clear ball-security concern for a defender in this slot.
+- He has no Premier League experience in 2025-26, so the adaptation risk to England remains untested.
 
 ## Must verify live
 
-- [ ] How does he handle the speed and physicality of Premier League pressing and transition defending, given no Premier League experience in 2025-26?
-- [ ] Can he consistently play the right-sided role in a back four, including starting angles, cover shadows and body shape when building from the back?
-- [ ] Is his long-range distribution reliable enough for our build-up demands, given the lower result in accurate long balls?
-- [ ] How secure is he when defending wide spaces and one-v-one situations on the right side of central defence?
-- [ ] How does he perform under sustained pressure in possession, especially when the opponent targets him early in matches?
-- [ ] What do live scouts see regarding his durability, preparation and general adaptation to a new league environment?
+- [ ] How does he handle the pace and physicality of Premier League-style pressing and direct play?
+- [ ] Can he maintain his defensive timing and passing quality against stronger forward lines than those he faced in Serie A last season?
+- [ ] Is his positioning on the right side of a back four reliable when the team is defending wide spaces and transitions?
+- [ ] How does he respond when asked to play longer passes more frequently than his current output suggests?
+- [ ] What do live scouts see in his communication, concentration and response to setbacks over 90 minutes?
+- [ ] Are there any fitness or durability issues not shown by the 2742 minutes he played last season?
 
 ## The numbers behind this report
 

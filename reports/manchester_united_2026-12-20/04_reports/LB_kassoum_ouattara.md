@@ -4,40 +4,39 @@
 
 Beşiktaş · age 22 · LB/LM/LW · market value €12m (Transfermarkt, June 2026) · contract until June 2028 · 967 min in Ligue 1 2025-26
 
-> Kassoum Ouattara is a 22-year-old left-back who offers clear end product in advanced areas, with a market value of €12.0m and room to develop into the role.
+> Kassoum Ouattara is a 22-year-old left-back/wing option who offers strong end product and crossing for an attacking wingback role.
 
-**Why he fits the need.** He fits the short- to medium-term succession brief because he is already close to the current starter in some attacking indicators, while his age and contract profile suit a development purchase under the low budget tier. His last season profile shows strong delivery and chance creation from wide areas, which aligns with an attacking wingback role in a 4-2-3-1 or 4-3-3.
+**Why he fits the need.** He fits a succession-plan profile on the left side: he is 22, is listed as LB/LM/LW, and his attacking outputs are strong in the key delivery metrics for the role, with xA at the 91st percentile, accurate crosses at the 81st percentile and big chances created at the 92nd percentile in 2025-26. The market value of Eur 12.0m and contract to June 2028 also sit within the low budget tier.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3, he would be used as an advanced left-back who provides width, supports progression on the outside, and contributes as a crossing outlet rather than as the main deep progressor. His profile suggests a role focused more on final-third delivery and chance creation than on carrying the ball repeatedly through traffic.
+**Role at United.** In a 4-2-3-1 or 4-3-3, he would project as the left-sided attacking wingback/full-back who provides width, overlaps and chance creation from wide areas, rather than a high-volume final-third connector. The data points to a player whose value is in delivery and chance creation, with less evidence of central combination play or 1v1 carrying volume.
 
-**Compared with the current starter.** Compared with Patrick Dorgu, Ouattara is similar on xA, accurate crosses and big chances created, but lower on dribbles and final-third passes; overall he looks closer to a specialist attacking support option than a direct like-for-like upgrade.
+**Compared with the current starter.** Compared with Patrick Dorgu, he is similar on xA, accurate crosses and big chances created, but lower on dribbles and final-third passes. His 73.6 role score is below Dorgu’s 84.1, so he looks more like a development/coverage option than an immediate upgrade.
 
-**Horizon.** The medium-term label fits because the player is young, has a 4.0-star potential estimate, and is not yet proven at Premier League level. He looks more suited to a planned transition path than an immediate first-choice solution.
+**Horizon.** The medium-term horizon fits his age of 22 and the estimate of 4.0 stars potential. He looks more suited to succession planning than an instant solution, especially given the small sample and lack of Premier League exposure.
 
-**Budget.** The market value of €12.0m sits in the low budget tier, which makes him financially compatible with a succession plan. The value and age profile also create market inefficiency upside, reflected in the 93 market inefficiency score.
+**Budget.** This is a low-budget option: the market value is Eur 12.0m, which sits under 20, and the market inefficiency score is 93. The value case is stronger than the short-term certainty case.
 
 **Strengths**
 
-- His xA was at the 91st percentile, which is similar to the current starter and well above the level of a typical full-back.
-- His accurate crosses were at the 81st percentile, again similar to the current starter and a useful fit for an attacking wingback role.
-- His big chances created were at the 92nd percentile, showing strong final action production from the left side.
-- He is 22, so the age-based potential estimate is 4.0 stars, which supports medium-term development.
+- xA is at the 91st percentile and is similar to the current starter, so he already shows strong chance-assist output for the role.
+- accurate crosses are at the 81st percentile and are similar to the current starter, which supports a crossing-based wide role.
+- big chances created are at the 92nd percentile and are similar to the current starter, showing useful attacking output from the left side.
 
 **Concerns**
 
-- His dribbles were at the 70th percentile, which is lower than both the current starter and the Europe top-5 average.
-- His final-third passes were at the 35th percentile, well below both comparison baselines and a concern for build-up involvement.
-- He had only 967 minutes in 2025-26, so the sample is small.
-- He has no Premier League experience in 2025-26, so adaptation to the league and pace remains untested.
+- dribbles are at the 70th percentile, but this is lower than the Europe top-5 average, so there is less evidence of consistent ball progression by carrying.
+- final-third passes are at the 35th percentile and are lower than the Europe top-5 average, which raises questions about volume and quality of combination play high up the pitch.
+- the player has only 967 minutes in 2025-26, which is a small sample and increases performance risk.
+- he had no Premier League experience in 2025-26, so translation to the league remains unproven.
 
 ## Must verify live
 
-- [ ] Can he defend the back post and deal with repeated far-post crosses as a left-back in a Premier League context?
-- [ ] How does he handle repeated high-intensity defensive transitions when the team loses the ball high up the pitch?
-- [ ] Does he have the physical durability to manage a heavier match load than the 967 minutes he played in 2025-26?
-- [ ] How quickly can he adapt to Premier League speed, contact and spacing after a season in Ligue 1?
-- [ ] What is his level of consistency when asked to combine with the left-sided winger and the inside midfielder in sustained possession?
-- [ ] Are there any fitness or availability concerns that affected his limited minutes in 2025-26?
+- [ ] Can he defend the back post and deal with repeated transitions as a left-back in the Premier League?
+- [ ] How reliable is his defensive concentration over 90 minutes when the team is under pressure?
+- [ ] Can he sustain the attacking output against stronger opponents and in a more physical league?
+- [ ] Is his fitness record stable enough to support a higher-minute role after only 967 minutes in 2025-26?
+- [ ] How quickly does he adapt tactically to a 4-2-3-1 and a 4-3-3 at a higher tempo?
+- [ ] What do live scouts see regarding his attitude, work rate, leadership and adaptation, which are not captured in the data?
 
 ## The numbers behind this report
 

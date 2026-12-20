@@ -4,40 +4,40 @@
 
 Real Madrid · age 21 · CB · market value €60m (Transfermarkt, June 2026) · contract until June 2030 · 2034 min in La Liga 2025-26
 
-> Dean Huijsen is a 21-year-old left-sided centre-back who offers elite long passing and strong build-up output for the RCB slot.
+> Dean Huijsen is a 21-year-old ball-playing centre-back who offers elite long passing and strong build-up value, with clear room to improve without the ball.
 
-**Why he fits the need.** He fits a plan-succession brief because the current starter is 66 in role score against a Premier League top-5 average of 76, while Huijsen posted a 72.4 role score, 4.0 stars now and a 5.0-star estimate. His profile suits the ball-playing defender role in a 4-2-3-1 or 4-3-3, with strong progression metrics and room to grow into the position over the medium term.
+**Why he fits the need.** He fits the succession plan at RCB because his role score is 72.4, above Lisandro Martínez’s 66.4, and his profile already aligns with the passing demands of a ball-playing defender. In 2025-26 he was 97th percentile for accurate long balls and 90th percentile for xG buildup, which suits a back line that needs cleaner progression and better territory control.
 
-**Role at United.** At RCB in a 4-2-3-1 or 4-3-3, he would be the right-sided centre-back who helps build play through vertical passing, switches and controlled circulation, rather than a pure ball-winner. The data points to a defender who can advance possession and support xG buildup, with some limitations in defensive event volume.
+**Role at United.** In a 4-2-3-1 or 4-3-3 he would play as the right-sided centre-back, stepping into first phase possession, switching play from the back and helping United progress through the right half-space. He looks suited to a possession-first RCB role rather than a pure stopper role, with the passing range to break pressure and the baseline security to hold a high starting position.
 
-**Compared with the current starter.** Compared with Lisandro Martínez, Huijsen offers a clearer upgrade in long passing and xG buildup, while his pass % is higher and his aerial win % is also higher than Martínez’s. On the defensive side, his interceptions remain below the Europe top-5 average, so he looks more like a succession option for ball progression than a straight like-for-like defensive replacement.
+**Compared with the current starter.** Compared with Lisandro Martínez, Huijsen is the stronger succession fit on the available data: he has a higher role score, stronger long passing and comparable build-up output, while Martínez remains the more established starter with a 3.5-star current level.
 
-**Horizon.** The medium-term horizon fits his age of 21, his 5.0-star potential estimate, and the fact that the current starter is 66 in role score with contract to June 2027. He is already close enough in level to be part of succession planning rather than a distant development case.
+**Horizon.** This is a medium-term fit rather than an instant upgrade. The data points to a player already strong in the right passing behaviours, but the lower interception and aerial indicators suggest he still needs development before he matches the complete demands of the role across all phases.
 
-**Budget.** The budget tier is high, and his market value is EUR 60.0m in June 2026, which sits in the over 50 bracket. The value and the 80 total score suggest a premium recruitment case rather than a lower-cost solution.
+**Budget.** The budget tier is high and his market value is 60.0m euros, which sits in the over 50 band. That places him inside the level of investment expected for a succession plan at centre-back rather than a low-cost depth move.
 
 **Strengths**
 
-- Accurate long balls are at the 97th percentile, and the comparison to the Europe top-5 average is higher, which supports line-breaking distribution from RCB.
-- xG buildup is at the 90th percentile and higher than the Europe top-5 average, which fits a centre-back asked to help structure possession.
-- Times dribbled past is at the 81st percentile and similar to the Europe top-5 average, suggesting a decent level of security when isolated.
-- His role score of 72.4 sits well above the typical Premier League starter benchmark of 51.0, and his 4.0 stars now are above the current starter’s 3.5.
+- Accurate long balls were at the 97th percentile in 2025-26, giving him a clear route to progress play from the RCB slot.
+- xG buildup was at the 90th percentile, which supports chance creation from possession phases and suits a ball-playing defender.
+- Times dribbled past was at the 81st percentile, so he was above the Europe top-5 average for limiting being beaten on the dribble.
+- His role score of 72.4 and 4.0 stars now both sit above the current starter’s 66.4 and 3.5 stars, which supports the fit for the role.
 
 **Concerns**
 
-- Pass % is lower than the Europe top-5 average despite being higher than the current starter, so pure passing reliability is not elite at that level.
-- Interceptions are at the 23rd percentile and lower than the Europe top-5 average, which is a concern for defensive activity and reading of play.
-- Aerial win % is at the 60th percentile and lower than the Europe top-5 average, so he is not top-end in the air for this role.
-- He has no Premier League experience in 2025-26, so adaptation to the league remains an open risk.
+- Interceptions were only at the 23rd percentile, which is well below the Europe top-5 average and does not point to a strong reading-and-stopping profile.
+- Pass % was at the 74th percentile but below the Europe top-5 average percentile of 83, so there is still a gap in passing security versus the best peers.
+- Aerial win % was at the 60th percentile and below the Europe top-5 average percentile of 93, so he is not yet elite in the air for this role.
+- He has no Premier League experience in 2025-26, which is a live adaptation risk for a move into England.
 
 ## Must verify live
 
-- [ ] Can he handle the physical demands and tempo of the Premier League after no Premier League experience in 2025-26?
-- [ ] How does he defend the far-post area, box entries and aerial duels in live matches, given the 60th percentile aerial win %?
-- [ ] Is his reading of play strong enough to raise the 23rd percentile interceptions output in a Premier League structure?
-- [ ] Can he maintain long passing quality under heavy pressure in the RCB role, not just in settled possession?
-- [ ] What do live scouts see regarding leadership, communication and concentration in defensive transitions?
-- [ ] Are there any fitness, availability or adaptation concerns that are not captured in the data?
+- [ ] How does he handle the Premier League’s tempo, contact and repeated defensive transitions in live matches?
+- [ ] Can he sustain his long-passing quality when pressed aggressively on his weaker side or after a poor first touch?
+- [ ] Does he consistently defend the space behind a higher line when isolated in open-field recovery situations?
+- [ ] How reliable is he in aerial duels against physical centre-forwards and at defending set pieces?
+- [ ] What do live scouts observe about his concentration, communication and decision-making under pressure?
+- [ ] Is there any fitness concern or match-load issue that could affect availability across a full Premier League season?
 
 ## The numbers behind this report
 

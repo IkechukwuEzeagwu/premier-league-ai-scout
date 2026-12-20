@@ -4,40 +4,40 @@
 
 Nott'm Forest · age 24 · CB · market value €50m (Transfermarkt, June 2026) · contract until June 2030 · 2130 min in Premier League 2025-26
 
-> Murillo is a 24-year-old central defender who offers strong ball-winning and ball-retention indicators for the LCB slot, but with clear aerial limitations.
+> Murillo is a 24-year-old left-sided centre-back who offers ball-winning and defensive recovery qualities for the LCB role.
 
-**Why he fits the need.** In 2025-26 he played 2130 minutes for Nottingham Forest and posted a 61.8 role score, with standout showings for interceptions and ball security. For a succession plan at LCB, he brings a profile that is competitive in the duel and defensive-reading phases, while the data also show clear gaps in aerial work that matter for this role.
+**Why he fits the need.** He fits a plan-succession brief because he is already at 3.5 stars now, with a 61.8 role score, and his profile is stronger than the current starter in interceptions and in being dribbled past less often, while also matching the required 4-2-3-1 and 4-3-3 usage at centre-back.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3 he would project as the left-sided centre-back, tasked with defending space, stepping into interceptions, and helping United build from the back. His profile suggests more value in reading play and ground defending than in dominant aerial defending or set-piece clearing.
+**Role at United.** In a 4-2-3-1 or 4-3-3 he would play as the left centre-back, stepping up to intercept, covering space when the line is exposed, and defending one-v-one without changing the basic structure.
 
-**Compared with the current starter.** He is broadly in the same bracket as Harry Maguire on overall standing, but the data do not show a clear upgrade on the current starter for this specific role. He is stronger in interceptions, but weaker in aerial win % and only similar on tackles won and clearances.
+**Compared with the current starter.** Compared with Harry Maguire, he is similar overall in role score range at 61.8 versus 63.4, stronger in interceptions, similar in tackles won and clearances, but weaker in aerial win %.
 
-**Horizon.** The need is for a short-term succession plan, and Murillo is 24 with a 3.5-star current grade and a 3.5-star potential estimate. That makes him a near-term option rather than a development-only pick, but the ceiling in the data is not clearly above current starter level.
+**Horizon.** This is a short-term need, and Murillo is 24 with a 3.5-star present rating and 3.5-star potential estimate, so he is already at a usable level rather than a distant development case.
 
-**Budget.** This is a high-budget case: his market value was EUR 50.0m in June 2026, which sits at the top end of the stated budget tier. The value score is 75, but the buying range still places him in an expensive bracket for a succession move.
+**Budget.** The budget tier is high and his market value is EUR 50.0m, which sits at the top end of the mid band and around the threshold for the high band, so the deal would need to be treated as a major spend.
 
 **Strengths**
 
-- Interceptions are a clear positive: 82nd percentile, and similar to the Europe top-5 average.
-- Times dribbled past is a positive area: 82nd percentile and higher than the Europe top-5 average, which supports one-v-one defending.
-- Tackles won is steady: 53rd percentile and similar to the Europe top-5 average.
-- Clearances are acceptable for the role: 66th percentile and similar to the current starter, even though they are lower than the Europe top-5 average.
+- Interceptions: 82nd percentile, which is higher than the Europe top-5 average at 84th percentile.
+- Times dribbled past: 82nd percentile, which is higher than the Europe top-5 average at 68th percentile.
+- Tackles won: 53rd percentile, which is similar to the Europe top-5 average at 56th percentile.
+- Clearances: 66th percentile, which is similar to the current starter and gives a workable baseline for box defending.
 
 **Concerns**
 
-- Aerial win % is a major concern: 27th percentile and lower than the Europe top-5 average, which is relevant to LCB defending and set pieces.
-- Clearances are lower than the Europe top-5 average, so the volume of box protection actions is below the benchmark.
-- His 2025-26 injury record includes 4 Premier League injury gameweeks last year, so availability needs checking.
-- The current starter is already at 3.5 stars and 63.4 role score, so Murillo does not clearly outperform the incumbent on the available data.
+- Aerial win %: 27th percentile, which is lower than the Europe top-5 average at 94th percentile.
+- Clearances: 66th percentile, which is lower than the Europe top-5 average at 94th percentile.
+- His current role score of 61.8 is below the Europe top-5 average benchmark of 79.1, so the overall level is not yet at the top-end benchmark for the role.
+- The last full season included 2130 minutes, but the available data do not show whether he can sustain this level through a fuller burden at a bigger club.
 
 ## Must verify live
 
-- [ ] Can he reliably play as the left-sided centre-back in a back four, not only as a generic CB?
-- [ ] How does he cope aerially against Premier League-level box defending and set pieces, given the low aerial win %?
-- [ ] What explains the 4 Premier League injury gameweeks last year, and is there any ongoing fitness concern?
-- [ ] How consistent is his defensive concentration over a full season, especially when the team is under sustained pressure?
-- [ ] How comfortable is he receiving and circulating under pressure on the left side when United build from deep?
-- [ ] What is his character and adaptation profile for moving to a larger club, including response to competition for the position?
+- [ ] Can he handle the physical and aerial demands of the LCB role in Premier League defending against direct play?
+- [ ] How does he organise the back line and communicate in a higher-pressure possession team?
+- [ ] Can he maintain his level across a full season workload beyond the 2130 minutes recorded in 2025-26?
+- [ ] Does he fit the timing and positioning demands of a left-sided centre-back in both 4-2-3-1 and 4-3-3?
+- [ ] What is the medical view on the 4 Premier League injury gameweeks last year?
+- [ ] How does he respond when pressed into repeated defensive transitions and set-piece defending?
 
 ## The numbers behind this report
 

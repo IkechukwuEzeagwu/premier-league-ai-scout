@@ -4,39 +4,39 @@
 
 Real Sociedad · age 26 · LB/CM/LM · market value €15m (Transfermarkt, June 2026) · contract until June 2030 · 2701 min in La Liga 2025-26
 
-> Sergio Gómez is a 26-year-old attacking wingback/left-back who offers elite end product from wide areas and a viable short-term cover option.
+> Sergio Gómez is a 26-year-old attacking left-back with strong delivery and chance creation, suited to a short-term succession plan.
 
-**Why he fits the need.** He fits the plan-succession brief because he is already 26, has 2701 minutes in 2025-26, and carries a 4.0 stars now rating with an estimated 4.0 stars potential. His output in last season sits at a level that is close to the current starter in the key chance-creation areas, while his market value of €15.0m sits in the low budget tier under 20.
+**Why he fits the need.** He fits the succession brief because he is already a proven 2500+ minute player in a top-5 league, has a 4.0 stars now profile, and sits in the low budget tier at a market value of €15.0m as of June 2026. In 2025-26 he offered elite final-third output in chance creation and crossing, which suits an attacking wingback role in Manchester United’s 4-2-3-1 or 4-3-3.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3, he would play as the left-back who pushes high and supplies width, with the licence to arrive into the final third, deliver crosses, and create chances from the left channel. He looks best as an attacking wingback rather than a pure defensive full-back.
+**Role at United.** As an attacking wingback at LB in a 4-2-3-1 or 4-3-3, he would be asked to give width, supply crosses, and progress possession into advanced areas rather than rely on dribbling to beat opponents. His profile points to a left-sided creator who can support the winger and help sustain pressure high up the pitch.
 
-**Compared with the current starter.** Compared with Patrick Dorgu, he is similar for chance creation, similar for xA and big chances created, higher for accurate crosses and higher for final-third passes, but lower for dribbles and the overall role score is slightly below Dorgu's 84.1.
+**Compared with the current starter.** Against Patrick Dorgu, Gómez is similar in xA and big chances created, higher in accurate crosses and final-third passes, and lower in dribbles. Overall, he looks like a steadier chance-creation option rather than a more direct ball-carrier.
 
-**Horizon.** This is a short-term fit because he is already established at 26, has proven 2500+ min in a top-5 league, and his 4.0 stars now rating is already in the usable range for the role.
+**Horizon.** This is a short-term need because the slot is being planned for succession, the current starter is below the Premier League top-5 average in role score, and there is cover uncertainty with Luke Shaw aged 31 and under contract to June 2027. Gómez is already 26, so he is ready to contribute now rather than being a development-only target.
 
-**Budget.** At €15.0m and in the low budget band under 20, he fits the financial level for a succession plan without needing a mid or high-tier outlay.
+**Budget.** The deal fits a low budget tier because his market value is €15.0m, which sits under €20m, and the score breakdown gives a strong value signal. That makes him compatible with a controlled spend for a succession plan.
 
 **Strengths**
 
-- xA was at the 96th percentile in 2025-26, which is similar to the current starter and above the Europe top-five average.
-- accurate crosses were at the 92nd percentile, which is higher than the current starter and similar to the Europe top-five average.
-- big chances created were at the 96th percentile, which is similar to both the current starter and the Europe top-five average.
-- final-third passes were at the 80th percentile, which is higher than the current starter and gives him useful progression from the left side.
+- His xA was 96th percentile, and the club model rates it as similar to the Europe top-5 average.
+- His accurate crosses were 92nd percentile and higher than the current starter, which supports a crossing-based wingback role.
+- His big chances created were 96th percentile, showing strong final-ball output from wide areas.
+- His final-third passes were 80th percentile, which gives him reliable advanced-ball volume for a left-sided build-up role.
 
 **Concerns**
 
-- dribbles were at the 46th percentile, which is lower than the current starter and lower than the Europe top-five average.
-- final-third passes were lower than the Europe top-five average despite being at the 80th percentile, so the passing volume is not yet elite by that benchmark.
-- there is no Premier League experience in 2025-26, so the adaptation step is untested in this environment.
+- His dribbles were 46th percentile and lower than both the current starter and the Europe top-5 average, so he is not a strong one-v-one carrier.
+- His final-third passes are marked lower than the Europe top-5 average, so the passing volume at the top end of the role is not at elite level despite the 80th percentile rank.
+- He has no Premier League experience in 2025-26, so there is adaptation risk to the league and tempo.
 
 ## Must verify live
 
-- [ ] How does he cope with Premier League tempo and physical duels when pressed high on the left?
-- [ ] Can he maintain his attacking output from left-back when asked to defend deeper phases for long spells?
-- [ ] Does he have the mobility and repeat-sprint capacity to play as an attacking wingback in a 4-2-3-1 and 4-3-3 over a full league schedule?
-- [ ] Is his crossing and final-ball quality repeatable against stronger defensive blocks than he faced in La Liga?
-- [ ] Is he available to adapt quickly to a more direct, more transition-heavy league environment?
-- [ ] Are there any fitness or robustness concerns that could affect a player with 2701 minutes last season?
+- [ ] Can he handle the defensive demands of Premier League full-back play in open-field transitions and back-post defending?
+- [ ] Is he physically robust enough to repeat high-intensity runs in a demanding wingback role over a full Premier League season?
+- [ ] How quickly can he adapt to Manchester United’s pressing and rest-defence requirements from LB?
+- [ ] Does he maintain the same quality of delivery and chance creation when pressed by stronger, faster opponents than in La Liga?
+- [ ] What is his character, attitude, and response to competition for the position?
+- [ ] Are there any fitness or availability concerns not captured in the 2025-26 minutes total?
 
 ## The numbers behind this report
 

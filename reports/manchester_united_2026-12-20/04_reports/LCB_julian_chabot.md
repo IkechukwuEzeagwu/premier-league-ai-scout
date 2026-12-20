@@ -4,39 +4,38 @@
 
 VfB Stuttgart · age 28 · CB · market value €15m (Transfermarkt, June 2026) · contract until June 2028 · 2294 min in Bundesliga 2025-26
 
-> Julian Chabot is a 28-year-old left-sided centre-back who offers strong aerial presence, ball-winning in the air and volume defending for a short-term LCB succession plan.
+> Julian Chabot is a 28-year-old centre-back who offers strong aerial, defensive volume and ball-winning protection for the LCB slot.
 
-**Why he fits the need.** He fits the succession brief because his role score of 78.4 is above the current starter’s 63.4, and his key defensive volume numbers are strong enough for a low-budget short-term move. He is especially useful against the team weaknesses of xG against, set-piece xG against and big chances against because his profile is built around aerial work, clearances and resisting dribblers, rather than low blocks of pure tackling volume.
+**Why he fits the need.** United need succession planning at LCB, with the current starter on 63 versus the Premier League top-5 average of 73 and Harry Maguire aged 33 with a contract to June 2027. Chabot’s 78.4 role score, 5.0 current stars and 5.0 potential estimate suggest he is already at the level needed for a short-term solution, and his 2025-26 output shows clear strengths in the actions United need at centre-back.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3 he would play as the left-sided centre-back, defending the box, attacking crosses, stepping into interceptions and covering wide spaces when the full-back advances. His profile suits a team that wants the LCB to win the first contact, clear danger and protect the left channel rather than carry the ball as a primary task.
+**Role at United.** In a 4-2-3-1 or 4-3-3, he would project as the left-sided centre-back: holding a compact line, attacking aerial balls, clearing pressure, stepping into interceptions and protecting the box rather than being asked to carry the ball or dominate duels through tackling volume.
 
-**Compared with the current starter.** Compared with Harry Maguire, Chabot grades similarly in aerial win %, but is higher in clearances, interceptions and times dribbled past, while being lower in tackles won. On the role score he sits above Maguire’s 63.4, and he looks more active in defensive volume without obviously solving every aspect of the position.
+**Compared with the current starter.** Compared with Harry Maguire, Chabot looks stronger in clearances, interceptions and times dribbled past, while aerial win % is similar and tackles won is lower.
 
-**Horizon.** This is a short-term horizon target, and at 28 he is already in a finished age band for the role rather than a development signing. His 2025-26 output gives a ready-made option for immediate cover or succession planning at LCB.
+**Horizon.** This is a short-term succession need, and Chabot is already 28 with a 2025-26 output that sits near or above the Europe top-5 average in several role metrics. His 5.0 stars now and 5.0 potential estimate indicate he is already at a high level rather than a longer development project.
 
-**Budget.** The market value is €15.0m and the budget tier is low, which places him inside the under 20 bracket. That makes him structurally compatible with a lower-cost succession move rather than a major outlay.
+**Budget.** He fits the low budget tier, with a market value of EUR 15.0m in June 2026 and contract running to June 2028, so he sits under the club’s under 20 bracket.
 
 **Strengths**
 
-- Aerial win % is at the 95th percentile and is similar to the Europe top-5 average, which supports work against crossing and set pieces.
-- Clearances are at the 99th percentile and are higher than the Europe top-5 average, so he handles sustained pressure well.
-- Interceptions are at the 81st percentile and are similar to the Europe top-5 average, which suggests useful anticipation in the back line.
-- Times dribbled past are at the 89th percentile and are higher than the Europe top-5 average, so he is hard to beat in one-v-one defending.
+- Clearances are a major strength: he is at the 99th percentile and higher than the Europe top-5 average.
+- Aerial win % is elite: he is at the 95th percentile and similar to the Europe top-5 average.
+- Interceptions are strong: he is at the 81st percentile and similar to the Europe top-5 average.
+- Times dribbled past is a positive: he is at the 89th percentile and higher than the Europe top-5 average.
 
 **Concerns**
 
-- Tackles won are at the 29th percentile and are lower than the Europe top-5 average, so his direct tackling output is a weakness.
-- There is no Premier League experience in 2025-26, so the translation to the league needs checking.
-- He is 28, so this is a short-term solution rather than a long runway option for development.
+- Tackles won is a weakness: he is at the 29th percentile and lower than the Europe top-5 average.
+- He has no Premier League experience in 2025-26, which is a risk factor for a short-term Premier League role.
 
 ## Must verify live
 
-- [ ] How does he handle Premier League pace and physicality in live sessions, given the lack of Premier League experience in 2025-26?
-- [ ] Can he defend large spaces to the left of the centre-back pair in our 4-2-3-1 and 4-3-3 structures?
-- [ ] Does he maintain the same aerial and clearance levels when facing stronger set-piece loads than in the Bundesliga?
-- [ ] How reliable is he when isolated in wide channels and asked to defend without help from the full-back?
-- [ ] What is his physical availability across a full Premier League calendar, including repeat high-intensity weeks?
-- [ ] How does he communicate with teammates and organise the line under pressure?
+- [ ] How does he handle Premier League tempo and physical contact, given he had no Premier League experience in 2025-26?
+- [ ] Can he hold the LCB role specifically in a 4-2-3-1 and 4-3-3, including defending the left channel?
+- [ ] How reliable is his concentration over repeated defensive phases, especially when the team is under sustained pressure?
+- [ ] Can he cope with the specific set-piece demands of United’s defending, given the team weakness in set-piece xG against?
+- [ ] What is his availability record and physical robustness over long runs of matches?
+- [ ] How does he interact with partners and full-backs in the back line, including communication and organisation?
 
 ## The numbers behind this report
 

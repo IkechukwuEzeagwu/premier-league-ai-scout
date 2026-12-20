@@ -1,43 +1,42 @@
 # Alexis Saelemaekers — RB · Wingback
 
-**Monitor** · ★★★★☆ now · ★★★★☆ potential (estimate) · short term · mid budget
+**Strong option** · ★★★★☆ now · ★★★★☆ potential (estimate) · short term · mid budget
 
 Milan · age 27 · RB/RM · market value €20m (Transfermarkt, June 2026) · contract until June 2031 · 2788 min in Serie A 2025-26
 
-> Alexis Saelemaekers is a 27-year-old right-sided wingback option who offers strong ball carrying, chance creation and ball-winning output for the RB slot.
+> Alexis Saelemaekers is a 27-year-old RB/RM who offers high-end carrying, useful chance creation and solid defensive volume for a wingback role.
 
-**Why he fits the need.** United need an upgrade starter at RB because the current starter level is below the Premier League top-5 average, and Saelemaekers brings a strong role score of 80.1, 4.0 stars now, and profile outputs that compare well with the current starter in several key areas.
+**Why he fits the need.** Manchester United need an upgrade starter at RB for a wingback role, and Saelemaekers brings stronger production than Diogo Dalot in the key attacking and defensive actions that matter for that slot. In 2025-26 he rated 80.1 in the role, versus Dalot's 62.8, and his profile matches the requirement for a more active wide defender in 4-2-3-1 and 4-3-3 structures.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3 he would play as an aggressive right-sided wingback, giving width high up the pitch, carrying the ball from deeper areas, supporting the winger in wide combinations and helping restore possession after loss.
+**Role at United.** He would play as the right-sided wingback in both 4-2-3-1 and 4-3-3, starting higher and wider than a normal full-back, with licence to carry the ball, support wide combinations and provide delivery, while still recovering into the defensive line when possession is lost.
 
-**Compared with the current starter.** Compared with Diogo Dalot, Saelemaekers is higher in dribbles, xA, tackles won, accurate crosses and recoveries, so he looks like a more proactive attacking and pressing option from the same slot.
+**Compared with the current starter.** Compared with Diogo Dalot, he is a clear upgrade in the role score and is higher on dribbles, recoveries, xA, tackles won and accurate crosses, although his attacking and defensive outputs still sit below the Europe top-5 average in most of those actions.
 
-**Horizon.** This is a short-term fit because he is 27, already logged 2788 minutes in 2025-26, and has a 4.0 stars now profile rather than a development-led one.
+**Horizon.** This is a short-term fit because he is 27 and already has 2788 minutes in 2025-26, so he should be ready for an immediate role rather than a development project. The stars potential estimate is 4.0, which suggests a stable level rather than major upside.
 
-**Budget.** The value case is workable for a mid budget tier, with a June 2026 market value of EUR 20.0m, but the long contract until June 2031 points to a price premium rather than a cheap buy.
+**Budget.** He sits in the mid budget tier, with a market value of 20.0 and a value score of 92. The contract to June 2031 is a caution on price, but the overall package is still aligned to a mid-tier spend rather than a high-fee move.
 
 **Strengths**
 
-- Dribbles are a clear strength: 98th percentile, and higher than the current starter and the Europe top-5 average.
-- Chance creation is strong: xA is 81st percentile, and higher than the current starter.
-- Recoveries are very high: 93rd percentile, and similar to the Europe top-5 average.
-- He adds useful defensive output for the role: tackles won are 65th percentile, and higher than the current starter.
+- Dribbling is a major strength: he sits at the 98th percentile, well above the current starter's 65 and above the Europe top-5 average.
+- Recovery work is a plus: he is at the 93rd percentile and similar to the Europe top-5 average benchmark.
+- Chance creation is a positive point: his xA is at the 81st percentile, which is above the threshold for strong role output and better than the current starter's 68th percentile.
 
 **Concerns**
 
-- Accurate crosses are only 69th percentile and lower than the Europe top-5 average, so the final delivery level is not elite.
-- xA is 81st percentile but still lower than the Europe top-5 average, so there is a gap to the very best attacking full-backs.
-- Tackles won are 65th percentile and lower than the Europe top-5 average, which leaves room for stronger duel output.
-- He has no Premier League experience in 2025-26, and the contract situation carries a price premium because he has 4+ years on contract.
+- Accurate crosses are still below the Europe top-5 average, even if he is above Diogo Dalot on the same metric.
+- Tackles won are below the Europe top-5 average, so the defensive ceiling against elite opposition is not yet at that benchmark.
+- He has no Premier League experience in 2025-26, so translation to this league is untested.
+- The contract runs until June 2031, which fits the stated price premium risk.
 
 ## Must verify live
 
-- [ ] How does he handle the pace and physical demands of Premier League wide defending over a full season?
-- [ ] What is his day-to-day attitude to coaching, discipline and role acceptance?
-- [ ] How does he react when asked to play deeper and defend large spaces behind him?
-- [ ] Is his fitness record robust enough for repeated high-intensity runs from wingback in the 4-2-3-1 and 4-3-3?
-- [ ] How does he communicate and organise around him when asked to hold width and protect the right side?
-- [ ] Does his crossing quality hold up under Premier League pressure and when fatigue sets in?
+- [ ] Can he hold the physical demands of repeated Premier League transitions over a full season in a wingback role?
+- [ ] How well does he defend the back post and the far-side channel when the team is exposed in rest defence?
+- [ ] Is his crossing quality consistent under pressure, or does it drop when he is closed down early?
+- [ ] Does he maintain output when asked to play deeper or narrower rather than as a natural wide runner?
+- [ ] Any concerns on availability, durability or game-to-game physical readiness that are not visible in the data?
+- [ ] How quickly does he adapt to instructions and in-game adjustments from the right side?
 
 ## The numbers behind this report
 

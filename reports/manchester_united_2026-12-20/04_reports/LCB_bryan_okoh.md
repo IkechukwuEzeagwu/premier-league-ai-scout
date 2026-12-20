@@ -4,39 +4,40 @@
 
 AJ Auxerre · age 23 · CB · market value €4m (Transfermarkt, June 2026) · contract until June 2029 · 1005 min in Ligue 1 2025-26
 
-> Bryan Okoh is a 23-year-old centre-back who offers elite interception volume and a low-cost medium-term option for the left side of defence.
+> Bryan Okoh is a 23-year-old centre-back at Auxerre who offers strong ball-winning and recovery numbers for a medium-term LCB succession plan.
 
-**Why he fits the need.** He fits a plan-succession brief because his overall role score of 70.7 is above Harry Maguire’s 63.4, and his profile brings a clear strength in reading play, with interceptions at the 99th percentile and above the Europe top-5 average. He is also in a low budget tier, with a June 2026 market value of EUR 4.0m, and his stars potential estimate of 4.5 suggests room to grow.
+**Why he fits the need.** He fits the succession brief because his overall role score is 70.7, above the current starter’s 63.4, and he brings elite interception output with a 99th percentile mark in 2025-26. He also fits the budget and horizon well, with a market value of EUR 4.0m, a contract to June 2029, and a low-budget profile.
 
-**Role at United.** As an LCB in a back four, he would be used on the left side of the central defensive pair in a 4-2-3-1 or 4-3-3. The data points to a defender who can step into passing lanes and support defensive work across the left channel, rather than one built mainly on dominant aerial output or tackle volume.
+**Role at United.** In a 4-2-3-1 or 4-3-3 he would project as the left-sided centre-back, staying connected to the back line, stepping in to read passes, and handling more of the recovery and clearance work when United defend deeper or face transitions.
 
-**Compared with the current starter.** Compared with Harry Maguire, he is stronger on overall role score and much stronger on interceptions, but weaker on aerial win %, tackles won, and times dribbled past. That makes him a different type of LCB rather than a like-for-like replacement.
+**Compared with the current starter.** Compared with Harry Maguire, Okoh is better for interceptions and clearance volume, but weaker in aerial win %, tackles won, and overall familiarity with Premier League demands.
 
-**Horizon.** The medium-term horizon is sensible because he is 23 and the potential estimate is 4.5, so there is still room for development. His contract runs to June 2029, which also reduces immediate urgency and supports a staged succession approach.
+**Horizon.** The medium-term horizon fits because he is 23, his estimate for potential is 4.5 stars, and his contract runs to June 2029, so there is time to develop him without immediate pressure to replace the starter.
 
-**Budget.** He sits in the low budget tier, with a market value of EUR 4.0m and a budget range of under 20. That combination gives the club a financially realistic option for a succession plan without pushing into the mid or high tiers.
+**Budget.** The budget case is straightforward: his market value is EUR 4.0m, which sits comfortably in the low tier under 20, and his value score is 95 with market inefficiency at 93.
 
 **Strengths**
 
-- Interceptions are at the 99th percentile and higher than the Europe top-5 average, which stands out as his clearest defensive strength.
-- Clearances are at the 80th percentile, giving him a useful box-defending contribution from the left side.
-- His overall role score of 70.7 is above Harry Maguire’s 63.4, so the current starter comparison is favourable on total fit.
+- Interceptions are a major strength: he was in the 99th percentile and higher than the Europe top-5 average.
+- Clearances are above the current starter’s level, with an 80th percentile mark, which supports a more active defensive role.
+- He is harder to beat than the current starter in open play, with fewer times dribbled past and a 58th percentile mark.
+- His overall role score of 70.7 sits above the current starter’s 63.4, giving him a better statistical fit for the slot.
 
 **Concerns**
 
-- Aerial win % is at the 78th percentile but lower than the Europe top-5 average, which is a concern for an LCB role that may need stronger aerial reliability.
-- Tackles won are at the 40th percentile and lower than the Europe top-5 average, so his direct ball-winning is not a strength.
-- Times dribbled past are at the 58th percentile and lower than the Europe top-5 average, which leaves some doubt about containment in one-v-one defending.
-- The sample is small, with under 1800 min in 2025-26, and he had no Premier League experience in 2025-26.
+- Aerial win % is only in the 78th percentile and is lower than the Europe top-5 average, which matters for the left centre-back role.
+- Tackles won are below both the current starter and the Europe top-5 average, at the 40th percentile.
+- He comes with a small sample risk, having played 1005 minutes in 2025-26, which is below the level you would prefer for a full conviction move.
+- He has no Premier League experience in 2025-26, so the step to United would need live verification.
 
 ## Must verify live
 
-- [ ] Can he hold up physically and technically in Premier League pace and duels, given he had no Premier League experience in 2025-26?
-- [ ] Does his aerial game translate well enough for an LCB role in a back four, especially on set pieces and back-post defending?
-- [ ] Is his interception-heavy style reliable when asked to defend deeper against stronger attacking sides?
-- [ ] How does he respond when isolated in wider left-sided defending situations, including recovery runs and 1v1 moments?
-- [ ] What is his availability and durability profile beyond the small sample of under 1800 min in 2025-26?
-- [ ] What do live scouts observe about his attitude, work habits, leadership, and adaptation to a bigger club environment?
+- [ ] Can he hold the LCB lane in a back four when the team is defending larger spaces behind the full-back?
+- [ ] How reliable is his aerial defending against Premier League-level centre-forwards and set-piece traffic?
+- [ ] Can he sustain his defensive output over a larger minute load than the 1005 minutes he played in 2025-26?
+- [ ] How quickly does he adapt to faster circulation and higher pressing intensity than in Ligue 1?
+- [ ] Is his fitness record robust enough for the demands of regular Premier League rotation?
+- [ ] How does he respond to coaching detail and role changes in a possession and transition-heavy side?
 
 ## The numbers behind this report
 

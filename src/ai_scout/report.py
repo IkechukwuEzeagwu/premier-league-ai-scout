@@ -834,11 +834,10 @@ def render_backtest(bt, cfg: dict) -> str:
                     + "): extending the search to other leagues matters more than tuning the weights."
                     if len(hidden_top) else ""))
     L.append("")
-    L.append("**What to change, based on this.** Raise the weight of performance, and of potential in the "
-             "medium term, before trusting the composite over the raw role score; keep value and market "
-             "inefficiency for budget questions only; rebuild risk once injury and contract histories are linked; "
-             "and add data for the leagues Brighton buy from. These are suggestions for the next version: the "
-             "weights in this run are unchanged.")
+    L.append("**What changed, based on this.** The short and medium term weights were re-tuned on the summer "
+             "2024 rows and checked on summer 2025 (`08_reweight.md`); the totals in this report use the new "
+             "weights. Still open: rebuild risk once injury and contract histories are linked, and add data for "
+             "the leagues Brighton buy from.")
     L.append("")
 
     # ---- how
@@ -936,6 +935,110 @@ def render_backtest(bt, cfg: dict) -> str:
              "version could not have.")
     L.append("")
     return "\n".join(L)
+
+
+def _cname(k: str) -> str:
+    return "market inefficiency" if k == "market_ineff" else k.replace("_", " ")
+
+
+def _w(weights: dict) -> str:
+    return ", ".join(f"{_cname(k)} {v:.2f}" for k, v in sorted(weights.items(), key=lambda x: -x[1]) if v)
+
+
+def _diff(old: dict, new: dict) -> str:
+    keys = sorted(set(old) | set(new))
+    parts = [f"{_cname(k)} {old.get(k, 0):.2f} → {new.get(k, 0):.2f}" for k in keys
+             if abs(old.get(k, 0) - new.get(k, 0)) > 1e-9]
+    return "; ".join(parts) or "no change"
+
+
+def render_reweight(rw, cfg: dict) -> str:
+    from .reweight import FIXED, FREE, STEP, TEST_YEAR, TOLERANCE, TRAIN_YEAR
+    t = rw.table
+    L = ["# Re-weighting and retest", ""]
+    L.append(f"Run on {pd.Timestamp(cfg['as_of_date']):%d %B %Y}. The backtest (`07_backtest.md`) found that the "
+             "Stage 6 totals ranked players worse than the role score alone. This stage re-tunes the short and "
+             f"medium term weights on the summer {TRAIN_YEAR} rows only and checks the result on summer "
+             f"{TEST_YEAR}, which the tuning never saw.")
+    L.append("")
+    L.append("## The rule")
+    L.append("")
+    L.append(f"- Search every weighting of {', '.join(_cname(f) for f in FREE)} in steps of {STEP:.2f}.")
+    L.append(f"- Hold {' and '.join(FIXED)} at their Stage 6 weights. Style cannot be tested (the backtest uses "
+             "the role score as style). Risk is meant to predict playing time, not role score, and the backtest "
+             "has no injury or contract data to test it fairly.")
+    L.append("- Score each weighting by the mean of two rank correlations on the training year: with the "
+             "next-season role score, and with the next-season role score relative to price.")
+    L.append(f"- Among weightings within {TOLERANCE} of the best, keep the one closest to Stage 6. A smaller "
+             "change is less likely to be fitted to one summer's noise.")
+    L.append("- Long term is not tuned: it has fewer than 30 rows per summer. Its weights are unchanged.")
+    L.append("")
+    L.append("The training year, the objective, the tolerance and the closest-to-Stage-6 choice were set before "
+             "any run. Holding risk fixed was decided after a first run that let it vary: that run set risk to 0, "
+             "because a score built only from minutes, league and age does not predict role score (ρ about −0.05) "
+             "even though it does predict who plays (ρ about 0.24 with being a regular). That first run also printed 2025 results, so the test year is not fully untouched.")
+    L.append("")
+    L.append("## Result")
+    L.append("")
+    for hz in rw.weights:
+        tried, near = rw.search[hz]
+        w = rw.weights[hz]
+        L.append(f"### {HZ[hz].capitalize()}")
+        L.append("")
+        L.append(f"{tried} weightings tried; {near} were within {TOLERANCE} of the best on {TRAIN_YEAR}.")
+        L.append("")
+        L.append(f"- Stage 6: {_w(w['Stage 6'])}")
+        L.append(f"- **Tuned (now in use): {_w(w['tuned'])}**")
+        L.append(f"- Best on {TRAIN_YEAR}: {_w(w['best on 2024'])}")
+        L.append("")
+        L.append(f"| Weighting | Sample | n | ρ future score (95% CI) | ρ vs price | Objective | Top 20% regulars |")
+        L.append("|---|---|---|---|---|---|---|")
+        for r in t[t["horizon"] == hz].sort_values(["as_of_year"]).itertuples():
+            L.append(f"| {r.weighting} | {r.as_of_year} ({r.sample}) | {r.n} | {r.rho_future_score:.2f} "
+                     f"({r.ci_low:.2f} to {r.ci_high:.2f}) | {r.rho_vs_price:.2f} | {r.objective:.3f} | "
+                     f"{r.top20_regular:.0%} |")
+        L.append("")
+        te = t[(t["horizon"] == hz) & (t["sample"] == "test")].set_index("weighting")
+        old, new, only = te.loc["Stage 6"], te.loc["tuned"], te.loc["role score only"]
+        L.append(f"On {TEST_YEAR}, the objective moves from {old.objective:.3f} to {new.objective:.3f}, "
+                 f"ρ with future score from {old.rho_future_score:.2f} to {new.rho_future_score:.2f}, and ρ "
+                 f"against price from {old.rho_vs_price:.2f} to {new.rho_vs_price:.2f}. The share of the top 20% "
+                 f"who were regulars the next season "
+                 + (f"is {new.top20_regular:.0%} for both." if round(old.top20_regular, 2) == round(new.top20_regular, 2)
+                    else f"goes from {old.top20_regular:.0%} to {new.top20_regular:.0%}.")
+                 + f" The role score alone reaches ρ {only.rho_future_score:.2f} with "
+                 f"future score but only {only.rho_vs_price:.2f} against price.")
+        L.append("")
+    L.append("## What it means")
+    L.append("")
+    s_te = t[(t["horizon"] == "short_term") & (t["sample"] == "test")].set_index("weighting")
+    m_te = t[(t["horizon"] == "medium_term") & (t["sample"] == "test")].set_index("weighting")
+    L.append(f"- **Medium term changed most.** The Stage 6 weights leaned on potential and value; the data say "
+             f"the current role score carries most of what is knowable about a 20-25 year old's next season, and "
+             f"a cheap price for a player that age is more often a warning than a bargain. The tuned weights lift "
+             f"ρ with future score from {m_te.loc['Stage 6', 'rho_future_score']:.2f} to "
+             f"{m_te.loc['tuned', 'rho_future_score']:.2f} out of sample. Potential is still in the total, and "
+             "the medium-term rules still require 4★ potential to enter the grid.")
+    L.append(f"- **Short term changed little.** The rule kept the smallest change that was close to the best: "
+             f"{_diff(rw.weights['short_term']['Stage 6'], rw.weights['short_term']['tuned'])}. It helps against price (ρ "
+             f"{s_te.loc['Stage 6', 'rho_vs_price']:.2f} to {s_te.loc['tuned', 'rho_vs_price']:.2f}). Larger "
+             f"moves towards potential did better on {TEST_YEAR} too, but the rule does not pick them, "
+             "and choosing them now would mean tuning on the test year.")
+    L.append("- **Limits.** Two summers, top-5 leagues only, and wide intervals: the medium-term intervals for "
+             "Stage 6 and tuned overlap. The re-weighting does not fix what the backtest cannot see (injuries, "
+             "contracts, other leagues). The 20% risk weight in the short term stays a judgment call.")
+    L.append("")
+    L.append("Files: `08_reweight.csv` (every weighting x summer x horizon). Built with `python -m ai_scout backtest`.")
+    L.append("")
+    return "\n".join(L)
+
+
+def write_reweight(rw, cfg: dict, out_dir: Path) -> Path:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    md = out_dir / "08_reweight.md"
+    md.write_text(render_reweight(rw, cfg), encoding="utf-8")
+    rw.table.round(4).to_csv(out_dir / "08_reweight.csv", index=False)
+    return md
 
 
 def write_backtest(bt, cfg: dict, out_dir: Path) -> Path:

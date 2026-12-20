@@ -4,40 +4,40 @@
 
 Chelsea · age 26 · CB · market value €50m (Transfermarkt, June 2026) · contract until June 2029 · 3085 min in Premier League 2025-26
 
-> Maxence Lacroix is a 26-year-old centre-back who offers high-end athletic defending and ball-winning numbers for an LCB role.
+> Maxence Lacroix is a 26-year-old left-sided centre-back option for a short-term succession plan, offering strong ball-winning and recovery traits with proven top-flight minutes.
 
-**Why he fits the need.** For a short-term plan-succession brief at LCB, he looks like a live option because his 2025-26 profile combines strong tackling, strong recovery defending and very high volume defensive work. He also has proven exposure to a top-5 league with 3085 minutes in 2025-26, and his 4.5-star current level suggests he is already above a typical Premier League starter.
+**Why he fits the need.** He fits the succession brief because his role score is 77.2, above the current starter’s 63.4, and he has 3085 minutes in 2025-26 in a top-five league. He also brings useful defensive actions at the level of clearances (97th percentile, similar to the Europe top-5 average), tackles won (69th percentile, higher), and times dribbled past (75th percentile, higher), which suits a side needing more control of xG against, set-piece xG against and big chances against.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3, he would play as the left-sided centre-back, defending space behind the full-back, stepping into duels, clearing danger and helping protect against transitions. His profile also suits a higher defensive line because he is strong in tackling and is less often dribbled past than the current starter.
+**Role at United.** In a 4-2-3-1 or 4-3-3, he would play as the left centre-back, stepping out to intercept and tackle while covering space behind the left side. His profile suggests a defender who can handle direct pressure and recover behind a higher line, while the aerial work and dominance in the box should still be checked live before any decision.
 
-**Compared with the current starter.** He looks stronger than Harry Maguire in clearances, tackles won and times dribbled past, but weaker in aerial win % and only slightly stronger in interceptions, so the profile is more mobile and recovery-based rather than aerially dominant.
+**Compared with the current starter.** Compared with Harry Maguire, Lacroix grades higher in role score and is stronger in clearances, interceptions, tackles won and times dribbled past, but lower in aerial win %. Maguire’s current starter role score is 63.4, and Lacroix is the more dynamic defender on the available data.
 
-**Horizon.** For a short-term need, the estimate is attractive because he is 26 and already operating at a high level in a top-5 league. The 5.0 potential estimate suggests further upside, but the current level is already close to an immediate squad solution rather than a long development case.
+**Horizon.** This is a short-term need, and Lacroix is 26 with 3085 minutes in 2025-26, so he looks ready to compete for the role now rather than needing development time.
 
-**Budget.** The market value is EUR 50.0m as of June 2026, which places him at the top end of the available budget band. That aligns with the high budget tier and reflects a player who is already established rather than a discount option.
+**Budget.** The budget tier is high and his market value is EUR 50.0m, which sits at the top end of the stated range. That makes him a natural fit only within the higher spending band.
 
 **Strengths**
 
-- Clearances are at the 97th percentile and are similar to the Europe top-5 average, which supports a defender asked to absorb pressure and defend the box.
-- Tackles won are at the 69th percentile and are higher than the Europe top-5 average, which fits an aggressive duel-winning role.
-- Times dribbled past is at the 75th percentile and is higher than the Europe top-5 average, pointing to useful 1v1 resistance.
-- Clearances are also higher than the current starter, which is relevant for a team wanting more security in defensive phases.
+- Clearances are at the 97th percentile and are similar to the Europe top-5 average, which points to strong box defence and repeated first-contact work.
+- Tackles won are at the 69th percentile and are higher than the Europe top-5 average, supporting active defending in duels.
+- Times dribbled past is at the 75th percentile and is higher than the Europe top-5 average, suggesting he is relatively hard to beat off the dribble.
+- He logged 3085 minutes in 2025-26, giving reassurance of sustained top-flight exposure across the last full season.
 
 **Concerns**
 
-- Aerial win % is at the 69th percentile and lower than the Europe top-5 average, which is a concern for a side dealing with set-piece xG against.
-- Interceptions are at the 75th percentile but lower than the Europe top-5 average, so the read-and-step part of the game is not a clear plus at elite level.
-- The current starter comparison is not uniformly favourable, because aerial win % is lower and interceptions are lower than the benchmark profile for the role.
-- He had 7 Premier League injury gameweeks last year, so availability should be checked carefully before any short-term planning.
+- Aerial win % is at the 69th percentile but lower than the Europe top-5 average, so his aerial edge is not as strong as some elite role peers.
+- Interceptions are at the 75th percentile but lower than the Europe top-5 average, so his reading of danger is not quite at the top group level.
+- The club’s short-term need wants a player to step into a starter role, but his role score of 77.2 is below the Europe top-5 average benchmark of 79.1.
+- There are no listed risk factors here, but his Premier League injury gameweeks last year were 7, so availability should be checked in context.
 
 ## Must verify live
 
-- [ ] How does he handle the left side of a back four when asked to defend the near-post and far-post zones on crosses?
-- [ ] Does he maintain his level when asked to defend a higher line over a full match load, especially in transition-heavy games?
-- [ ] What do live scouts see in his aerial timing and body positioning in duels, given the lower aerial win %?
-- [ ] Is his availability reliable enough for a short-term succession plan after 7 injury gameweeks last year?
-- [ ] How quickly does he adapt to a new coaching structure, and is there any concern around communication or leadership demands in a new dressing room?
-- [ ] Can he repeat his 2025-26 defensive output when the team is under sustained pressure, not just in open-field defending?
+- [ ] Can he defend the left channel consistently in a back four, especially when the left-back steps high?
+- [ ] How reliable is his aerial defending in live viewing, given the below-average aerial win % relative to the Europe top-5 average?
+- [ ] Does he hold concentration when defending repeated box entries and set-piece phases?
+- [ ] What is his physical condition now, given 7 Premier League injury gameweeks last year?
+- [ ] How does he communicate and organise the line in live matches?
+- [ ] Can he repeat his defensive actions against stronger opposition over 90 minutes without drop-off?
 
 ## The numbers behind this report
 

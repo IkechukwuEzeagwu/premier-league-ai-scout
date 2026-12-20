@@ -1,20 +1,20 @@
 date,player,from,fee_eur_m,as_of,visible,why,position,role,score,stars_now,age,value_eur_m,budget,horizon,rank_in_horizon,of,rank_in_cell,cell_size,rank_on_score_only,of_role,in_grid_top3
 2021-07-16,Kjell Scherpen,Ajax,5.0,summer 2021,no,not in the top-5 leagues in 2020-21,,,,,,,,,,,,,,,
 2021-08-10,Kaoru Mitoma,Kawasaki Front.,3.0,summer 2021,no,not in the top-5 leagues in 2020-21,,,,,,,,,,,,,,,
-2021-08-31,Marc Cucurella,Getafe,18.0,summer 2021,yes,,LB,wingback,72.7,3.5,22.9,20.0,mid,medium_term,15.0,25.0,4.0,6.0,78.0,513.0,False
+2021-08-31,Marc Cucurella,Getafe,18.0,summer 2021,yes,,LB,wingback,72.7,3.5,22.9,20.0,mid,medium_term,13.0,25.0,4.0,6.0,78.0,513.0,False
 2021-08-31,Abdallah Sima,Slavia Praha,8.0,summer 2021,no,not in the top-5 leagues in 2020-21,,,,,,,,,,,,,,,
 2022-01-05,Kacper Kozlowski,Pogon Szczecin,11.0,summer 2021,no,not in the top-5 leagues in 2020-21,,,,,,,,,,,,,,,
 2022-01-30,Deniz Undav,Union SG,7.0,summer 2021,no,not in the top-5 leagues in 2020-21,,,,,,,,,,,,,,,
 2022-07-01,Julio Enciso,Libertad,11.6,summer 2022,no,not in the top-5 leagues in 2021-22,,,,,,,,,,,,,,,
 2022-07-01,Simon Adingra,Nordsjaelland,8.0,summer 2022,no,not in the top-5 leagues in 2021-22,,,,,,,,,,,,,,,
-2022-08-16,Pervis Estupiñán,Villarreal,17.8,summer 2022,yes,,LB,fullback,69.6,4.0,24.4,20.0,mid,short_term,18.0,108.0,3.0,11.0,11.0,492.0,True
+2022-08-16,Pervis Estupiñán,Villarreal,17.8,summer 2022,yes,,LB,fullback,69.6,4.0,24.4,20.0,mid,short_term,23.0,108.0,4.0,11.0,11.0,492.0,False
 2022-09-01,Billy Gilmour,Chelsea,8.3,summer 2022,yes,,CM,holding,42.3,2.0,21.1,12.0,low,none (below the level rules),,492.0,,380.0,347.0,492.0,False
 2023-01-01,Facundo Buonanotte,Rosario Central,6.0,summer 2022,no,not in the top-5 leagues in 2021-22,,,,,,,,,,,,,,,
 2023-01-26,Mark O'Mahony,Cork City,0.1,summer 2022,no,not in the top-5 leagues in 2021-22,,,,,,,,,,,,,,,
 2023-01-30,Yasin Ayari,AIK,4.0,summer 2022,no,not in the top-5 leagues in 2021-22,,,,,,,,,,,,,,,
 2023-07-01,João Pedro,Watford,34.2,summer 2023,no,not in the top-5 leagues in 2022-23,,,,,,,,,,,,,,,
 2023-07-03,Bart Verbruggen,RSC Anderlecht,20.0,summer 2023,no,not in the top-5 leagues in 2022-23,,,,,,,,,,,,,,,
-2023-07-26,Igor Julio,Fiorentina,16.5,summer 2023,yes,,CB,stopper,63.2,3.5,24.5,10.0,low,short_term,51.0,135.0,41.0,110.0,97.0,471.0,False
+2023-07-26,Igor Julio,Fiorentina,16.5,summer 2023,yes,,CB,stopper,63.2,3.5,24.5,10.0,low,short_term,54.0,135.0,44.0,110.0,97.0,471.0,False
 2023-08-29,Carlos Baleba,Lille,27.0,summer 2023,no,478 min in 2022-23 (under 900: below the minimum sample),,,,,,,,,,,,,,,
 2024-01-01,Adrian Mazilu,FCV Farul,3.0,summer 2023,no,not in the top-5 leagues in 2022-23,,,,,,,,,,,,,,,
 2024-01-20,Valentín Barco,Boca Juniors,9.2,summer 2023,no,not in the top-5 leagues in 2022-23,,,,,,,,,,,,,,,
@@ -32,5 +32,5 @@ date,player,from,fee_eur_m,as_of,visible,why,position,role,score,stars_now,age,v
 2025-07-01,Nils Ramming,E. Frankfurt II,0.8,summer 2025,no,not in the top-5 leagues in 2024-25,,,,,,,,,,,,,,,
 2025-07-01,Charalampos Kostoulas,Olympiacos,35.0,summer 2025,no,not in the top-5 leagues in 2024-25,,,,,,,,,,,,,,,
 2025-07-01,Tom Watson,Sunderland,12.0,summer 2025,no,not in the top-5 leagues in 2024-25,,,,,,,,,,,,,,,
-2025-07-01,Diego Coppola,Hellas Verona,11.0,summer 2025,yes,,CB,stopper,76.7,4.5,21.5,10.0,low,medium_term,1.0,26.0,1.0,19.0,7.0,378.0,True
+2025-07-01,Diego Coppola,Hellas Verona,11.0,summer 2025,yes,,CB,stopper,76.7,4.5,21.5,10.0,low,medium_term,2.0,26.0,1.0,19.0,7.0,378.0,True
 2025-07-05,Maxim De Cuyper,Club Brugge,20.0,summer 2025,no,not in the top-5 leagues in 2024-25,,,,,,,,,,,,,,,

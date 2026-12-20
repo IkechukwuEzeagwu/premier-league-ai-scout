@@ -4,39 +4,40 @@
 
 Inter · age 29 · LB/LM · market value €50m (Transfermarkt, June 2026) · contract until unknown · 2698 min in Serie A 2025-26
 
-> Federico Dimarco is a 29-year-old Inter left-back/left midfielder who offers elite final-ball output for the attacking wingback role.
+> Federico Dimarco is a 29-year-old attacking left-back who offers elite crossing and chance creation for the left side.
 
-**Why he fits the need.** He fits a short-term plan-succession need at LB because his 2025-26 output in chance creation and delivery is already at elite level, and he has 2698 minutes in a top-five league. His 83.6 role score and 4.0 stars now sit just below the current starter’s 84.1 and match the 4.0-star level needed for the short-term slot.
+**Why he fits the need.** He fits a short-term succession plan at LB because his chance creation is well above the role average, he already produced 2698 minutes in 2025-26, and his profile matches an attacking wingback in a 4-2-3-1 or 4-3-3.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3 he would play as the left-sided attacking wingback, providing width, early delivery and final-third passing from the flank rather than relying on repeated dribbles. He looks suited to a role that asks the full-back to progress play high up the pitch and supply chances from open play and crossing positions.
+**Role at United.** As an attacking wingback from LB in a 4-2-3-1 or 4-3-3, he would provide width, early service and sustained final-third occupation on the left, with the ball progression and crossing to support a higher-possession role.
 
-**Compared with the current starter.** Compared with Patrick Dorgu, Dimarco offers clearly stronger chance creation and crossing, but weaker dribbling and only a marginally lower overall role score, so he reads as a different-profile option rather than a direct step up.
+**Compared with the current starter.** Compared with Patrick Dorgu, Dimarco is stronger for chance creation, crossing and final-third passing, but weaker for dribbling; his role score is 83.6 versus Dorgu's 84.1.
 
-**Horizon.** The brief is short term, and Dimarco is 29 with a 4.0 stars potential estimate, so the case is about immediate performance rather than upside. His 2025-26 volume of 2698 minutes in Serie A supports readiness for an immediate role.
+**Horizon.** This is a short-term move: at 29, his estimate is 4.0 stars now and 4.0 stars potential, so the profile is about immediate level rather than development.
 
-**Budget.** The budget tier is high, and his market value is listed at 50.0m eur, which sits at the top end of the mid band and below the high band threshold. That makes him a feasible but expensive solution within a high-budget process.
+**Budget.** The budget fit is high, with a market value of 50.0 and a high budget tier of over 50, so he sits at the top end of the club's stated range for this need.
 
 **Strengths**
 
-- xA was at the 100th percentile, and his output was higher than the current starter and similar to the Europe top-5 average.
-- Accurate crosses were at the 100th percentile, with a higher return than both the current starter and the Europe top-5 average.
-- Final-third passes were at the 97th percentile, higher than the current starter and similar to the Europe top-5 average.
-- Big chances created were at the 100th percentile, higher than the current starter and similar to the Europe top-5 average.
+- xA: 100 percentile, with a similar mark against the Europe top-5 average and a higher mark than the current starter.
+- accurate crosses: 100 percentile, higher than both the current starter and the Europe top-5 average.
+- final-third passes: 97 percentile, higher than the current starter and similar to the Europe top-5 average.
+- big chances created: 100 percentile, higher than the current starter and similar to the Europe top-5 average.
 
 **Concerns**
 
-- Dribbles were at the 22nd percentile, lower than both the current starter and the Europe top-5 average.
-- He has no Premier League experience in 2025-26, which is a stated risk factor.
-- His 4.0 stars now and 83.6 role score are both slightly below the current starter’s 4.0 stars and 84.1 role score, so this is not a clear upgrade on current level.
+- Dribbles: 22 percentile, lower than both the current starter and the Europe top-5 average.
+- The only stated risk factor is no Premier League experience in 2025-26.
+- His style score is 44, which suggests a weaker stylistic fit than his performance score.
+- He is 29, so this is a short-term solution rather than a long runway move.
 
 ## Must verify live
 
-- [ ] How would he handle the physical and tactical demands of the Premier League left side over a full season?
-- [ ] Can he reproduce his 2025-26 crossing and chance-creation numbers in a faster, more physical league?
-- [ ] How well does he cope when asked to defend large spaces behind him in a more open left-back role?
-- [ ] Is he comfortable and effective in both a 4-2-3-1 and a 4-3-3 as an attacking wingback?
-- [ ] Does his role fit remain strong if he is asked to support buildup as well as final-third delivery?
-- [ ] What is the live view on his fitness reliability and day-to-day availability given the need for a short-term solution?
+- [ ] How well does he handle Premier League tempo, physical contact and transition speed, given the lack of Premier League experience in 2025-26?
+- [ ] Can he sustain the repeated high-intensity running demands of an attacking wingback over a full Premier League season?
+- [ ] Does he retain his crossing and final-third output when facing deeper blocks and stronger wide defenders?
+- [ ] How reliable is he defensively in open-field recovery and at the back post when United are under pressure?
+- [ ] What is the medical view on his durability and availability for a role that asks for heavy wide coverage?
+- [ ] Does he adapt cleanly to our left-sided build-up patterns in both 4-2-3-1 and 4-3-3?
 
 ## The numbers behind this report
 

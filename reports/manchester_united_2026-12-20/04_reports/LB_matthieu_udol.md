@@ -4,39 +4,40 @@
 
 RC Lens · age 30 · LB/LM · market value €8m (Transfermarkt, June 2026) · contract until June 2028 · 3002 min in Ligue 1 2025-26
 
-> Matthieu Udol is a 30-year-old LB/LM who offers elite chance creation and crossing from an attacking wingback role.
+> Matthieu Udol is a 30-year-old left-back/left-midfielder who offers elite chance creation and crossing from the left as a short-term attacking wing-back option.
 
-**Why he fits the need.** He fits a short-term succession plan at left-back because his 2025-26 output in chance creation and delivery is strong, while the budget profile is low at under 20 and the market value is 8.0 million euros. The need is driven by Patrick Dorgu’s 84 role score versus the PL top-5 average of 87, Dorgu being injured in 16 gameweeks last year, and Luke Shaw being 31 with a contract to June 2027.
+**Why he fits the need.** He fits the succession plan brief because his last season output in 2025-26 was strong in the attacking end for a left-sided full-back, while the price point and contract profile sit in the low budget tier. He also brings proven volume, with 3002 minutes in a top-five league last season, which is a reassurance for availability and readiness.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3 he would play as the attacking wingback at LB, providing width, early delivery and final actions from the left side rather than heavy ball-carrying. His profile suits a team that wants the full-back to create from wide areas and support progression without needing him to be the main dribbler.
+**Role at United.** In a 4-2-3-1 or 4-3-3 he would play as the advanced left-sided defender, providing width, early service and final-third delivery rather than drifting centrally. His best use is as an attacking wing-back who supports the winger, overlaps aggressively and delivers into the box, with the main value coming from crossing and chance creation.
 
-**Compared with the current starter.** Compared with Patrick Dorgu, he is stronger for delivery and final action creation, with xA, accurate crosses and big chances created all higher or similar to the Europe top-5 average, but he is lower in dribbles and final-third passes and his overall role score of 80.9 is below Dorgu’s 84.1.
+**Compared with the current starter.** Compared with Patrick Dorgu, he looks stronger for final delivery and chance creation, but weaker for dribbling and overall progression volume. His role score is below Dorgu’s 84.1, so he is not a clear upgrade on overall profile, but he does offer a different attacking emphasis.
 
-**Horizon.** This is a short-term option rather than a development signing. At 30, with 3002 minutes in 2025-26 and a profile that is already established, he is more relevant for immediate coverage and succession planning than for long-term upside.
+**Horizon.** This is a short-term solution rather than a long-term development play. The age profile and estimate of 4.0 stars potential suggest limited upside, but he is ready now and fits a need to cover the slot while Shaw is 31 and under contract to Jun 2027.
 
-**Budget.** The value profile is aligned to a low budget tier because his market value is 8.0 million euros and the budget band is under 20. The score breakdown also supports value, with 95 for value and 93 for market inefficiency.
+**Budget.** He sits in the low budget tier, with a market value of EUR 8.0m in June 2026 and a contract until June 2028. That aligns with a lower-cost succession move rather than a major outlay.
 
 **Strengths**
 
-- His xA was 99th percentile and was similar to the Europe top-5 average, which supports chance creation from LB.
-- His big chances created was 99th percentile and was similar to the Europe top-5 average, which is a clear attacking reassurance.
-- His accurate crosses were 92nd percentile and were similar to the Europe top-5 average, so he can deliver from wide areas at a high level.
+- His xA is at the 99th percentile and is marked similar to the Europe top-five average, which points to very strong chance creation from the left.
+- His big chances created is at the 99th percentile and is marked similar to the Europe top-five average, which is exactly the kind of end-product United need from the slot.
+- His accurate crosses are at the 92nd percentile and are marked similar to the Europe top-five average, giving him a clear attacking delivery strength from wide areas.
+- He has 3002 minutes in 2025-26, which supports the view that he is a proven top-five-league player rather than a short burst sample.
 
 **Concerns**
 
-- His dribbles were 48th percentile and were lower than the Europe top-5 average, so he is not a strong ball-carrier.
-- His final-third passes were 67th percentile and were lower than the Europe top-5 average, which limits his all-round progression volume.
-- He has no Premier League experience in 2025-26, so the step up to England would need verification.
-- He is 30, which means little resale value.
+- His dribbles are at the 48th percentile and are marked lower than the Europe top-five average, so he is not a standout ball-carrier for a modern attacking full-back.
+- His final-third passes are at the 67th percentile and are marked lower than the Europe top-five average, which suggests his progression through the last line is not elite for the role.
+- He is 30, so the 30+ age profile means little resale value.
+- He has no Premier League experience in 2025-26, so the step to England would need checking.
 
 ## Must verify live
 
-- [ ] Can he handle the pace and physical demands of the Premier League week to week, given there is no Premier League experience in 2025-26?
-- [ ] Is his defensive recovery work suitable for an attacking wingback at Manchester United level, especially when the team is exposed to big chances against?
-- [ ] Can he sustain the same crossing and chance-creation impact against stronger opposition and in higher-tempo matches?
-- [ ] Does he have the mobility to repeat wide runs and recover position in a 4-2-3-1 and a 4-3-3?
-- [ ] What is his physical condition and availability profile after a 3002-minute season?
-- [ ] Is he comfortable adapting to a role that may require both width and disciplined rest-defence positioning?
+- [ ] Can he sustain the same attacking output in a higher-intensity league and against stronger pressing than Ligue 1?
+- [ ] Does he have the pace and repeat sprint capacity to defend transition space behind him in the Premier League?
+- [ ] How reliable is he defensively in isolated wide duels and when protecting the back post?
+- [ ] Is he physically robust enough for a full Premier League load over a long season?
+- [ ] What is his attitude, communication and leadership like in a dressing room and on the pitch?
+- [ ] How well would he adapt to United's positional demands and coaching environment?
 
 ## The numbers behind this report
 

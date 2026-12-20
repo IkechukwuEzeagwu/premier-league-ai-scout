@@ -1,0 +1,17 @@
+horizon,as_of_year,sample,weighting,n,rho_future_score,ci_low,ci_high,rho_vs_price,objective,top20_regular,change_from_stage6
+short_term,2024,train,Stage 6,797,0.2812,0.1694,0.3832,0.1469,0.2141,0.6859,0.0
+short_term,2024,train,tuned,797,0.2797,0.1727,0.384,0.1856,0.2326,0.6603,0.1
+short_term,2024,train,best on 2024,797,0.2792,0.1819,0.3847,0.195,0.2371,0.6731,0.4
+short_term,2024,train,role score only,797,0.3064,0.1975,0.4061,0.1087,0.2076,0.6987,0.3
+short_term,2025,test,Stage 6,646,0.2289,0.1282,0.3078,0.0854,0.1572,0.8145,0.0
+short_term,2025,test,tuned,646,0.2426,0.1402,0.3271,0.153,0.1978,0.8065,0.1
+short_term,2025,test,best on 2024,646,0.275,0.1756,0.3652,0.183,0.229,0.7661,0.4
+short_term,2025,test,role score only,646,0.2761,0.1778,0.3557,0.0501,0.1631,0.8145,0.3
+medium_term,2024,train,Stage 6,160,0.2563,0.098,0.4229,0.1456,0.2009,0.7407,0.0
+medium_term,2024,train,tuned,160,0.4602,0.3149,0.5978,0.1766,0.3184,0.7778,0.6
+medium_term,2024,train,best on 2024,160,0.4929,0.3307,0.6333,0.1574,0.3251,0.7407,0.7
+medium_term,2024,train,role score only,160,0.5014,0.3332,0.6414,0.1413,0.3214,0.7037,0.9
+medium_term,2025,test,Stage 6,148,0.3222,0.1403,0.5062,0.2909,0.3065,0.84,0.0
+medium_term,2025,test,tuned,148,0.5245,0.376,0.6563,0.3213,0.4229,0.8,0.6
+medium_term,2025,test,best on 2024,148,0.5319,0.3717,0.6617,0.314,0.423,0.84,0.7
+medium_term,2025,test,role score only,148,0.5703,0.4191,0.6877,0.3201,0.4452,0.84,0.9

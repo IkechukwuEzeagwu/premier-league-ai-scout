@@ -4,40 +4,40 @@
 
 RC Lens · age 22 · GK · market value €30m (Transfermarkt, June 2026) · contract until June 2030 · 2970 min in Ligue 1 2025-26
 
-> Robin Risser is a 22-year-old ball-playing goalkeeper from RC Lens who offers strong distribution, solid shot-stopping and 2970 minutes of top-flight experience.
+> Robin Risser is a 22-year-old ball-playing keeper who offers strong distribution and shot-stopping depth for Manchester United.
 
-**Why he fits the need.** United need depth at goalkeeper, with the starter on 49 against a Premier League top-5 average of 60 and cover for Karl Darlow, who is 36. Risser’s 2025-26 profile gives a keeper with 4.5 stars now, a 5.0 potential estimate, and useful fit for a medium-term, mid-budget move.
+**Why he fits the need.** He fits the short-term depth need because his 75.4 role score sits well above the current starter’s 49.2, and his profile already shows useful passing output with 81 percentile pass % plus a strong 91 percentile for fewer errors leading to a shot. He also brings proven top-flight volume with 2970 minutes in 2025-26 and an estimate of 5.0 potential, which suits a medium-term horizon.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3 he would be used as a ball-playing keeper who can support build-up, pass safely under pressure and offer a reliable passing base behind the back line. The data suggests he is more comfortable with the ball at his feet than the current starter, while still offering strong goal prevention.
+**Role at United.** In a 4-2-3-1 or 4-3-3, he would project as the keeper who helps build from the back, keeps passing secure, and can be used as depth behind the current starter rather than as an immediate first-choice replacement.
 
-**Compared with the current starter.** Compared with Senne Lammens, Risser is stronger on pass %, long-ball % and errors leading to a shot, similar on goals prevented, and weaker on accurate long balls. His role score of 75.4 is well above Lammens’ 49.2.
+**Compared with the current starter.** Compared with Senne Lammens, he is stronger on pass %, long-ball % and errors leading to a shot, while goals prevented is similar and accurate long balls are lower.
 
-**Horizon.** The brief is medium term, and Risser is 22 with a 5.0 potential estimate. He already has 2970 minutes in Ligue 1, so the age and experience base fits a development path rather than an immediate emergency fix.
+**Horizon.** The medium-term horizon is supported by his age of 22 and the estimate of 5.0 potential, while his 2970 minutes in a top-5 league point to a player ready for squad use rather than a long development path.
 
-**Budget.** His market value was EUR 30.0m in June 2026, which sits in the mid budget tier of 20 to 50. That places him in range for the need level and the club’s stated budget band.
+**Budget.** With a market value of eur 30.0m and the budget tier set as mid, he fits the 20 to 50 range, although the contract until June 2030 suggests the move would need proper valuation discipline.
 
 **Strengths**
 
-- Goals prevented was 80th percentile, which is at the top end of the role profile.
-- Pass % was 81st percentile and is similar to the Europe top-5 average.
-- Long-ball % was 84th percentile and higher than the current starter.
-- Errors leading to a shot was 91st percentile and higher than the Europe top-5 average.
+- Pass % is 81 percentile and is similar to the Europe top-5 average, which supports a ball-playing role.
+- Errors leading to a shot are 91 percentile and higher than the Europe top-5 average, which is a reassuring return for a keeper facing structured build-up demands.
+- Goals prevented is 80 percentile, giving him a strong base in the main shot-stopping phase of the role.
+- He logged 2970 minutes in 2025-26, so the sample is substantial for a 22-year-old keeper.
 
 **Concerns**
 
-- Goals prevented was lower than the Europe top-5 average despite the strong percentile rank.
-- Long-ball % was lower than the Europe top-5 average, so the overall long passing picture is not elite.
-- Accurate long balls was 13th percentile and lower than both the current starter and the Europe top-5 average.
-- He had no Premier League experience in 2025-26.
+- Long-ball % is 84 percentile but lower than the Europe top-5 average, so his longer distribution is not yet benchmark level.
+- Accurate long balls are 13 percentile and lower than the Europe top-5 average, which is a clear weakness for direct progression.
+- He has no Premier League experience in 2025-26, so the adaptation risk for this league remains present.
+- Goals prevented is 80 percentile but still lower than the Europe top-5 average, so his shot-stopping is not yet at the top continental standard.
 
 ## Must verify live
 
-- [ ] How does he handle Premier League pace and physicality, given there was no Premier League experience in 2025-26?
-- [ ] How dependable is his long-range passing in live matches, given that accurate long balls was 13th percentile?
-- [ ] Can he consistently execute the ball-playing role under sustained pressure in a 4-2-3-1 or 4-3-3?
-- [ ] Does he cope with set-piece situations well, especially given the team weakness in set-piece xG against?
-- [ ] Is his fitness record compatible with the workload implied by 2970 minutes in 2025-26?
-- [ ] What do live scouts see on character, communication and adaptation to a new environment?
+- [ ] Can he handle repeated high balls and set-piece pressure, given the team weakness in set-piece xG against?
+- [ ] How does his distribution hold up under Premier League pressing and faster turnovers?
+- [ ] What does live scouting show about his decision-making when leaving his line and starting attacks?
+- [ ] Is there any durability concern behind the 2970 minutes in 2025-26, given the lack of Premier League injury data?
+- [ ] How does he respond after an error, and what do live scouts see in his communication and organisation?
+- [ ] Can he translate his 2025-26 level from Ligue 1 to the pace and physicality of the Premier League?
 
 ## The numbers behind this report
 

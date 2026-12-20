@@ -1,43 +1,43 @@
 # Jon Martin — RCB · Ball Playing Defender
 
-**Strong option** · ★★★★☆ now · ★★★★★ potential (estimate) · medium term · mid budget
+**Monitor** · ★★★★☆ now · ★★★★★ potential (estimate) · medium term · mid budget
 
 Real Sociedad · age 20 · CB · market value €25m (Transfermarkt, June 2026) · contract until June 2031 · 2250 min in La Liga 2025-26
 
-> Jon Martin is a 20-year-old left-sided centre-back who offers strong defensive control and secure passing for the RCB ball-playing role.
+> Jon Martin is a 20-year-old left-sided centre-back candidate for the RCB ball-playing defender role, bringing strong defensive actions and aerial work, with mixed build-up output.
 
-**Why he fits the need.** He fits a plan-succession brief because his role score of 70.8 is above Lisandro Martínez’s 66.4, and his profile is strong in defending and retention rather than pure progression. In 2025-26 he posted a pass % percentile of 86, interceptions at 78, aerial win % at 91 and times dribbled past at 98, which points to a reliable base for a ball-playing defender in a back line that needs to reduce xG against, set-piece xG against and big chances against.
+**Why he fits the need.** He fits a medium-term succession plan because his role score is 70.8, his stars now are 4.0, and his age is 20, while the current starter sits at 3.5 stars and 66.4. In 2025-26 he also showed clear strengths in interceptions, aerial win %, and times dribbled past, which suit a ball-playing defender in a back four.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3, he would operate as the right centre-back who steps into the first phase, keeps the ball moving with secure short-to-medium passing and protects the line through interceptions, aerial duels and 1v1 defending. His numbers suggest he would be used more for control and defensive stability than for expansive long distribution.
+**Role at United.** In a 4-2-3-1 or 4-3-3 he would play as the right centre-back, holding the line, defending duels, and supporting circulation from the back. The data suggests he can protect space and recover well, but he is less strong as a long-range distributor than the benchmark for the role.
 
-**Compared with the current starter.** Compared with Lisandro Martínez, he looks stronger in defensive actions and ball security, but weaker in long passing and buildup. He is also rated higher in the role score, at 70.8 against 66.4, while Martínez remains the more established Premier League reference point.
+**Compared with the current starter.** Compared with Lisandro Martínez, he is better in interceptions and times dribbled past, similar or better in aerial work and pass %, but weaker in accurate long balls and xG buildup. His stars now are 4.0 against Martínez’s 3.5, and his role score is 70.8 against 66.4.
 
-**Horizon.** The medium-term label fits because he is 20 and already has 2250 minutes in 2025-26, but the profile still needs time to prove itself in a more demanding league. The estimate of 5.0 stars for potential suggests clear growth room, but not an immediate same-level replacement for a starter with Premier League experience.
+**Horizon.** The need is a medium-term succession case, and his age of 20 plus 4.0 stars now with a 5.0 stars potential estimate support that timing rather than an immediate short-term solution.
 
-**Budget.** He sits in the mid budget tier at 25.0 million euros, which is inside the 20 to 50 range. The market value and the contract to June 2031 point to a likely premium, so the deal would need to be judged carefully against the need score of 0.33 and the club’s wider priorities.
+**Budget.** His market value is EUR 25.0m, which sits inside the 20 to 50 mid budget tier. That makes him a plausible fit for a mid-budget search, although the 4+ years on contract may lift the price.
 
 **Strengths**
 
-- His pass % percentile was 86, which is similar to the Europe top-five average and points to secure distribution.
-- His interceptions were at the 78th percentile, above the Europe top-five average, which supports his reading of play.
-- His aerial win % was at the 91st percentile, similar to the Europe top-five average, which helps with defending crosses and set pieces.
-- His times dribbled past figure was at the 98th percentile, above the Europe top-five average, which is a strong sign for 1v1 containment.
+- Interceptions were at the 78th percentile, and that was higher than the Europe top-5 average.
+- Aerial win % was at the 91st percentile, and that was similar to the Europe top-5 average.
+- Times dribbled past was at the 98th percentile, and that was higher than the Europe top-5 average.
+- Pass % was at the 86th percentile, and that was similar to the Europe top-5 average.
 
 **Concerns**
 
-- His accurate long balls percentile was 12, which is lower than the Europe top-five average and suggests limited long-range progression.
-- His xG buildup percentile was 75, which is lower than the Europe top-five average and below the current starter, so his forward contribution from deep is not a standout.
-- He has no Premier League experience in 2025-26, so translation to England remains untested.
-- His contract runs to June 2031, so the market position may carry a price premium.
+- Accurate long balls were at the 12th percentile, and that was lower than the Europe top-5 average.
+- xG buildup was at the 75th percentile, and that was lower than the Europe top-5 average.
+- He has no Premier League experience in 2025-26, which adds adaptation risk.
+- He has 4+ years on contract, which points to a price premium.
 
 ## Must verify live
 
-- [ ] Can he defend the right side of a higher line in the Premier League without losing timing on recovery runs and body shape?
-- [ ] How comfortable is he as the RCB when pressed onto his weaker side, and can he play through pressure reliably over repeated phases?
-- [ ] Does his low accurate long balls profile reflect role choice in 2025-26, or is it a true limitation in his range of passing?
-- [ ] How does he handle direct forwards, back-post defending and set-piece responsibility in match situations?
-- [ ] What is his physical reliability across a full season, including repeated high-intensity actions and load management?
-- [ ] How does he adapt to new tactical instructions and communication demands in a different league and dressing room?
+- [ ] How does he handle the pace and physicality of Premier League duels in live viewing?
+- [ ] Can he sustain his passing range and decision-making when pressed on the right side of a back four?
+- [ ] Does he keep his level when defending large spaces behind him in transition?
+- [ ] What is his availability pattern and how does he recover across a full league schedule?
+- [ ] How does he communicate and organise the line when playing the RCB role?
+- [ ] How quickly does he adapt to different defensive instructions and match plans?
 
 ## The numbers behind this report
 

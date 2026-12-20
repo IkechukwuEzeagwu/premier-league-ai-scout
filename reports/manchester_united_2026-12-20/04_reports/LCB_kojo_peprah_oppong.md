@@ -4,38 +4,39 @@
 
 Fenerbahçe · age 22 · CB · market value €10m (Transfermarkt, June 2026) · contract until June 2029 · 2425 min in Ligue 1 2025-26
 
-> Kojo Peprah Oppong is a 22-year-old left-sided centre-back who offers ball-winning, control in duels and medium-term succession value for the LCB slot.
+> Kojo Peprah Oppong is a 22-year-old centre-back who offers a medium-term, low-cost option at LCB with solid tackling and ball security but less aerial protection.
 
-**Why he fits the need.** He fits a plan-succession brief because he is already at 3.5 stars now, carries a 4.0 stars potential estimate, and has a 64.3 role score that sits close to the current starter’s 63.4. His profile is strongest in duel and containment actions, which is relevant to a LCB role in 4-2-3-1 and 4-3-3, and his market value of €10.0m sits in the low budget tier under 20.
+**Why he fits the need.** He fits a succession plan because his role score is 64.3, close to Harry Maguire’s 63.4, and his value profile sits in the low budget tier at €10.0m, with room to develop from a 3.5-star level towards an estimated 4.0-star ceiling.
 
-**Role at United.** As a left-sided centre-back in a back four, he would be expected to defend wide channels, step into tackles, and help stop carries into the box. In 4-2-3-1 or 4-3-3 he would also need to support build-up from the left, but the available data mainly points to a defender whose value comes from winning duels, limiting dribbles and providing reliable defensive actions rather than carrying the ball or dominating the air.
+**Role at United.** At LCB in a 4-2-3-1 or 4-3-3, he would play as the left-sided centre-back, holding the line, defending space in transition and helping United’s build-up from the left. His profile suits a defender who can step out to tackle and recover into position, rather than one relied on for dominant aerial defending.
 
-**Compared with the current starter.** Compared with Harry Maguire, he is similar overall in role score, is similar on clearances and times dribbled past, is higher on tackles won, but is lower on aerial win %.
+**Compared with the current starter.** Compared with Harry Maguire, he is at a similar overall level on the role score and looks stronger in tackling and dribble resistance, but he does not match Maguire’s aerial presence.
 
-**Horizon.** The brief is medium term, and his age of 22 plus a 4.0 stars potential estimate make him a development piece rather than a finished answer. He looks more like a succession option than an immediate step-up from the current starter.
+**Horizon.** The need is for medium term succession, and his age, role score and 3.5-star current level fit that timeline rather than an immediate upgrade profile.
 
-**Budget.** His market value of €10.0m and the low budget tier under 20 make him financially feasible for this need. The value profile is helped by a 93 market inefficiency score and an 82 value score.
+**Budget.** His €10.0m market value sits well inside the low budget tier of under 20, so he fits the club’s cost range for a planned depth-to-starter pathway.
 
 **Strengths**
 
-- He ranks in the 83rd percentile for times dribbled past, and that is higher than the Europe top-5 average.
-- He ranks in the 66th percentile for tackles won, which is higher than the Europe top-5 average.
-- His clearances are in the 66th percentile and are similar to the Europe top-5 average.
+- He is above the Europe top-5 average in tackles won, with a 66th percentile showing for his role.
+- He is in the 83rd percentile for times dribbled past, which is a strong indicator of control in one-on-one defending.
+- He is similar to the Europe top-5 average in clearances, at the 66th percentile for his role.
 
 **Concerns**
 
-- His aerial win % is in the 64th percentile, which is lower than the Europe top-5 average and matters for a centre-back.
-- His interceptions are in the 42nd percentile, which is lower than the Europe top-5 average.
-- He has no Premier League experience in 2025-26, so adaptation to the league level remains untested.
+- His aerial win % is below the Europe top-5 average, and that matters for a left-sided centre-back dealing with crosses and set pieces.
+- His interceptions are below the Europe top-5 average, at the 42nd percentile, so he is less disruptive than elite peers off the ball.
+- He has no Premier League experience in 2025-26, so the step to United would need adjustment in intensity and match demands.
+- The team’s current weaknesses in xG against, set-piece xG against and big chances against make his below-average aerial profile a live risk.
 
 ## Must verify live
 
-- [ ] Can he hold the LCB role in a Premier League back four, especially against stronger aerial forwards?
-- [ ] How does he defend the left channel when the team is exposed in transition?
-- [ ] Can he sustain his defensive level over a Premier League season, given the lack of Premier League experience in 2025-26?
-- [ ] What is his level of comfort receiving and circulating the ball under pressure from the left side?
-- [ ] How does he respond to coaching, tactical demands and competition for his place?
-- [ ] Are there any fitness or durability concerns that are not shown in the available data?
+- [ ] How does he handle instruction, concentration and game-to-game consistency under pressure?
+- [ ] What is his leadership level and how does he communicate with the back line?
+- [ ] How does he adapt to a higher-tempo, more physical league and to coaching changes?
+- [ ] What is his work rate off the ball across a full match, including recovery runs and repeated actions?
+- [ ] Are there any fitness or availability concerns that are not captured in the data?
+- [ ] How well does he cope with Premier League-level aerial duels, set-piece defending and penalty-box contact?
 
 ## The numbers behind this report
 

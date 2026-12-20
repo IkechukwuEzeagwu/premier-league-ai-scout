@@ -4,40 +4,40 @@
 
 Chelsea · age 21 · GK · market value €25m (Transfermarkt, June 2026) · contract until June 2032 · 2970 min in Ligue 1 2025-26
 
-> Mike Penders is a 21-year-old ball-playing goalkeeper who offers elite passing output and medium-term depth for Manchester United.
+> Mike Penders is a 21-year-old ball-playing goalkeeper who offers elite distribution and a medium-term depth option for Manchester United.
 
-**Why he fits the need.** He fits the depth brief because his role score is 65.7, he is already proven with 2970 minutes in a top-5 league, and his passing profile is strong for a ball-playing keeper. The main attraction is distribution: his pass % is 99th percentile and above the Europe top-5 average, while long-ball % is 92nd percentile and similar to the Europe top-5 average. The medium-term horizon also suits his estimated potential rating of 4.5 stars.
+**Why he fits the need.** The brief is to add depth behind a starter whose role score is 49 vs the Premier League top-5 average of 60, and Penders gives strong ball-playing traits for a 4-2-3-1 or 4-3-3. His 2025-26 profile combines a 99 percentile pass %, a 92 percentile long-ball %, and proven minutes in a top-five league, which suits the need for a goalkeeper who can contribute in possession. He is also in the mid budget tier and has a market value of EUR 25.0m.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3 he would be the first-pass goalkeeper, building short from the back and offering a reliable circulation option under pressure. He would be used to support possession-heavy build-up rather than as a pure shot-stopping specialist.
+**Role at United.** In a 4-2-3-1 or 4-3-3, he would play as a ball-playing keeper who helps build from the back, offers secure short distribution, and can vary his passing range when press resistance is needed. The current data points to a keeper whose main value is circulation and progression rather than shot-stopping dominance.
 
-**Compared with the current starter.** Compared with Senne Lammens, Penders is much stronger in pass % and long-ball % but lower in goals prevented, accurate long balls and errors leading to a shot. In role terms his 65.7 score is above Lammens’ 49.2, but the current starter is ahead on the core keeping metrics that matter most for immediate reliability.
+**Compared with the current starter.** Compared with Senne Lammens, Penders is stronger in pass % and long-ball %, but weaker in goals prevented, accurate long balls, and errors leading to a shot. He therefore looks more developed as a distributor than as an all-round current starter profile, while still offering a higher potential estimate.
 
-**Horizon.** The medium-term label fits because he is 21 and his estimated potential is 4.5 stars, so the profile is more about development and succession than an immediate No 1 solution. The 2970 minutes in a top-5 league are a meaningful reassurance for that horizon.
+**Horizon.** The horizon is medium term, which fits a 21-year-old keeper with a stars potential estimate of 4.5 and 2970 minutes in 2025-26. He looks more like a player who can develop into a higher-level option than an immediate first-choice solution.
 
-**Budget.** The market value of EUR 25.0m sits in the mid budget tier of 20 to 50, so the valuation is plausible for this category. The 4+ years on contract risk factor points to a possible premium, which is relevant even though the market value is still within the stated tier.
+**Budget.** The budget tier is mid, and his market value is EUR 25.0m, which sits within the EUR 20 to 50 bracket. The value indicators are strong, with a value score of 81 and market inefficiency score of 93, but the contract until June 2032 implies a price premium risk.
 
 **Strengths**
 
-- Pass % is 99th percentile and higher than the Europe top-5 average, which suits a ball-playing keeper role.
-- Long-ball % is 92nd percentile and similar to the Europe top-5 average, giving him range when United need to change the point of attack.
-- He has 2970 minutes in 2025-26, which is strong top-level exposure for a 21-year-old.
-- His role score of 65.7 and stars now of 4.0 suggest he already profiles above a typical starter benchmark for this role.
+- Pass % is in the 99 percentile and is higher than the Europe top-5 average, which points to very strong distribution accuracy.
+- Long-ball % is in the 92 percentile and is similar to the Europe top-5 average, so he can also vary his distribution at a high level.
+- He logged 2970 minutes in 2025-26, giving him a strong sample of top-five-league experience.
+- The role score of 65.7 is well above the Premier League top-5 average benchmark of 60.4, supporting his overall fit for this role.
 
 **Concerns**
 
-- Goals prevented is 58th percentile and lower than the Europe top-5 average, so the overall keeping output is not yet elite.
-- Accurate long balls are 15th percentile and lower than the Europe top-5 average, so the long passing execution is uneven despite the volume.
-- Errors leading to a shot are 8th percentile and lower than the Europe top-5 average, which is a clear risk for a goalkeeper.
-- He has no Premier League experience in 2025-26, and his contract until June 2032 may create a price premium.
+- Goals prevented is in the 58 percentile and is lower than the Europe top-5 average, so his shot-stopping impact does not stand out against elite peers.
+- Accurate long balls are in the 15 percentile and are lower than the Europe top-5 average, which raises a question about end-product on longer distribution despite the volume.
+- Errors leading to a shot are in the 8 percentile and are lower than the Europe top-5 average, so live scouting should test the security of his actions under pressure.
+- He has no Premier League experience in 2025-26, so the translation to United’s league environment remains unproven.
 
 ## Must verify live
 
-- [ ] Can he translate his 99th percentile pass % into consistent Premier League pressure situations?
-- [ ] How reliable is his shot-stopping in live viewing, given the 58th percentile goals prevented figure?
-- [ ] Are the 8th percentile errors leading to a shot a recurring technical issue or a small-sample problem?
-- [ ] Can he sustain the long-ball output while improving the accuracy of those long passes?
-- [ ] How does he handle set-piece traffic and second balls, given United’s weakness in set-piece xG against?
-- [ ] What do live scouts see regarding communication, composure and adaptation in a Premier League environment?
+- [ ] How calm is he when pressed centrally and when receiving back passes in live match conditions?
+- [ ] Can he handle Premier League crossing, set-piece traffic, and second-ball situations, especially given United’s issue with set-piece xG against?
+- [ ] Does his error profile hold up under higher tempo and more direct pressure than he faced in Ligue 1?
+- [ ] How consistent is his long distribution when asked to hit specific zones rather than simply complete passes?
+- [ ] How quickly does he adapt to instruction, game management, and communication demands from the goalkeeper position?
+- [ ] Is his physical durability and availability reliable over a full season, given the club need for dependable depth?
 
 ## The numbers behind this report
 

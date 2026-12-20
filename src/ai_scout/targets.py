@@ -33,10 +33,20 @@ from .scoring import percentile_against, to_stars
 TM_CACHE = DATA_PROCESSED / "crosswalk_bench_tm.csv"
 
 # ------------------------------------------------------------------ weights (README, Stage 6)
-HORIZON_WEIGHTS = {
+# Stage 6 weights, set by judgment before any backtest. Kept for the re-weight report.
+STAGE6_HORIZON_WEIGHTS = {
     "short_term":  {"performance": .45, "style": .20, "risk": .20, "value": .10, "potential": .05},
     "medium_term": {"performance": .30, "potential": .25, "style": .15, "value": .15, "risk": .10,
                     "market_ineff": .05},
+    "long_term":   {"potential": .40, "performance": .15, "market_ineff": .15, "value": .15, "style": .10,
+                    "risk": .05},
+}
+# Stage 10: short and medium term re-weighted by `reweight.tune` (tuned on summer 2024 rows,
+# checked on summer 2025; style and risk held fixed). Long term is unchanged: too few rows to test.
+HORIZON_WEIGHTS = {
+    "short_term":  {"performance": .40, "style": .20, "risk": .20, "value": .10, "potential": .05,
+                    "market_ineff": .05},
+    "medium_term": {"performance": .60, "potential": .10, "style": .15, "risk": .10, "market_ineff": .05},
     "long_term":   {"potential": .40, "performance": .15, "market_ineff": .15, "value": .15, "style": .10,
                     "risk": .05},
 }
@@ -305,10 +315,10 @@ def assign_horizon(c: pd.DataFrame, cfg: dict, min_stars_now: float) -> pd.Serie
     return out
 
 
-def total_score(c: pd.DataFrame, cfg: dict) -> pd.Series:
+def total_score(c: pd.DataFrame, cfg: dict, horizon_weights: dict | None = None) -> pd.Series:
     fam_w = cfg.get("role_familiarity_weight", 0.05)
     total = pd.Series(np.nan, index=c.index)
-    for h, weights in HORIZON_WEIGHTS.items():
+    for h, weights in (horizon_weights or HORIZON_WEIGHTS).items():
         rows = c["horizon"] == h
         if not rows.any():
             continue

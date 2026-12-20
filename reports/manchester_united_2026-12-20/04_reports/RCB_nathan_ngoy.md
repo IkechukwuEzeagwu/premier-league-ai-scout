@@ -1,42 +1,43 @@
 # Nathan Ngoy — RCB · Ball Playing Defender
 
-**Priority target** · ★★★★☆ now · ★★★★★ potential (estimate) · medium term · mid budget
+**Strong option** · ★★★★☆ now · ★★★★★ potential (estimate) · medium term · mid budget
 
 LOSC · age 23 · CB · market value €25m (Transfermarkt, June 2026) · contract until June 2029 · 2405 min in Ligue 1 2025-26
 
-> Nathan Ngoy is a 23-year-old ball-playing centre-back with strong passing and long-range distribution, suited to the right side of a back four or back three.
+> Nathan Ngoy is a 23-year-old ball-playing centre-back who offers strong passing, long-range distribution and useful defensive reading for the RCB slot.
 
-**Why he fits the need.** He fits a succession plan at RCB because his last-season profile is built around circulation, longer passing and progression, while his overall role score of 76.1 sits above the current starter’s 66.4. The profile is not a like-for-like defensive upgrade in every area, but it does offer a credible medium-term option for a possession-based role.
+**Why he fits the need.** He fits a succession-plan brief because his role score is 76.1, above the current starter’s 66.4, and he already profiles as a ball-playing defender with 90 percentile passing, 91 percentile accurate long balls and 86 percentile xG buildup in 2025-26. That gives United a younger option for the RCB role in 4-2-3-1 or 4-3-3, while the current starter Lisandro Martínez is already 66 in the role score benchmark and is contracted to June 2027.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3, he would play as the right-sided centre-back who steps into build-up, plays through pressure and switches play, rather than a purely conservative stopper. His profile suggests he can support possession and first/second-phase progression from the back line.
+**Role at United.** In a 4-2-3-1 or 4-3-3, he would play as the right-sided centre-back who helps start attacks from deep, finds longer passes into midfield or wide areas, and steps up to intercept when the line is set. His 90 percentile pass %, 91 percentile accurate long balls and 77 percentile interceptions support that job.
 
-**Compared with the current starter.** Compared with Lisandro Martínez, Ngoy grades higher in pass %, accurate long balls, xG buildup and interceptions, but lower in aerial win % and times dribbled past. He also has a higher role score, 76.1 against 66.4.
+**Compared with the current starter.** Compared with Lisandro Martínez, Ngoy projects as the better passer and long-range distributor, with higher pass % and accurate long balls, and he also brings stronger xG buildup and interceptions. Martínez still rates as the more established Premier League reference, while Ngoy’s weaker points are aerial win % and times dribbled past.
 
-**Horizon.** The medium-term label fits because he is 23, already has 2405 minutes in 2025-26, and his 5.0 potential estimate suggests further development rather than an immediate finished peak. That makes him more relevant as a succession option than an instant short-term fix.
+**Horizon.** The horizon is medium term because the player is 23, has a 5.0 potential estimate, and already produces strong 2025-26 outputs in the ball-playing parts of the role, but he still needs proof against Premier League pace and physicality. That makes him more of a structured succession option than an immediate like-for-like solution.
 
-**Budget.** His market value is €25m, which sits in the mid budget tier of 20 to 50. That makes the valuation compatible with a planned squad replacement route rather than a premium purchase, especially with his contract running to June 2029.
+**Budget.** His market value is EUR 25.0m from June 2026, which sits in the 20 to 50 mid budget tier. That places him inside the club’s stated budget range for this level of recruitment and below the high-tier threshold.
 
 **Strengths**
 
-- Pass completion is at the 90th percentile and is higher than both the current starter and the Europe top-5 average.
-- Accurate long balls are at the 91st percentile and are higher than both the current starter and the Europe top-5 average.
-- xG buildup is at the 86th percentile and is higher than the Europe top-5 average.
-- Interceptions are at the 77th percentile and are higher than the current starter and the Europe top-5 average.
+- Passing reliability is a clear strength: he is at the 90 percentile for pass % and is higher than the Europe top-5 average.
+- Long distribution stands out: he is at the 91 percentile for accurate long balls and is higher than the Europe top-5 average.
+- He contributes to build-up play: his xG buildup is at the 86 percentile and is higher than the Europe top-5 average.
+- He reads play well enough for the role: his interceptions are at the 77 percentile and are higher than the Europe top-5 average.
 
 **Concerns**
 
-- Aerial win % is at the 53rd percentile and is lower than the Europe top-5 average.
-- Times dribbled past is at the 51st percentile and is lower than the Europe top-5 average.
-- He has no Premier League experience in 2025-26, so translation to the league remains unproven.
+- Aerial dominance is not a clear plus: his aerial win % is only the 53 percentile and is lower than the Europe top-5 average.
+- He is not strong enough in avoiding being beaten off the dribble: times dribbled past is at the 51 percentile and is lower than the Europe top-5 average.
+- He has no Premier League experience in 2025-26, so the league-step adaptation remains untested.
+- His aerial win % sits well below the Europe top-5 average percentile of 93, which matters in a league where United have issues with set-piece xG against and big chances against.
 
 ## Must verify live
 
-- [ ] How does he handle Premier League-level tempo, physical duels and pressure when build-up is targeted on his side?
-- [ ] Does he consistently defend the far post and aerial space well enough for a right-sided centre-back in England?
-- [ ] How does he cope when isolated in wider defensive channels against quick dribblers?
-- [ ] What is his communication like in the back line, especially when organising the right side of defence?
-- [ ] Is there any fitness or durability concern that is not shown by the 2405 minutes in 2025-26?
-- [ ] How quickly can he adapt to a more demanding tactical structure and game management at a bigger club?
+- [ ] How does he handle Premier League-level duels, especially when defending the back post and set pieces?
+- [ ] Can he defend his channel reliably in a higher-intensity league than Ligue 1?
+- [ ] How does he cope when pressed on his right side and forced to play under immediate pressure?
+- [ ] What does live scouting say about his injury record, physical durability and availability across a full season?
+- [ ] What do coaches and analysts say about his communication, concentration and leadership in the back line?
+- [ ] How quickly does he adapt to new tactical instructions and a higher-tempo build-up structure?
 
 ## The numbers behind this report
 

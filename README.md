@@ -294,9 +294,12 @@ FUNCTION scout(need, universe, cfg):
             familiarity   = EA FC 27 FC IQ rating for this role (0-100; 0 if not listed for it)
         weights by horizon (then familiarity gets cfg.role_familiarity_weight = 0.05,
                             and the other weights are scaled by 0.95):
-            short_term:  perf .45, style .20, risk .20, value .10, potential .05
-            medium_term: perf .30, potential .25, style .15, value .15, risk .10, market_ineff .05
+            short_term:  perf .40, style .20, risk .20, value .10, potential .05, market_ineff .05
+            medium_term: perf .60, style .15, potential .10, risk .10, market_ineff .05
             long_term:   potential .40, perf .15, market_ineff .15, value .15, style .10, risk .05
+            (short and medium term re-tuned in Stage 10, below; the Stage 6 judgment weights were
+             short perf .45 / style .20 / risk .20 / value .10 / potential .05 and
+             medium perf .30 / potential .25 / style .15 / value .15 / risk .10 / market_ineff .05)
         c.total = Σ weights * components
 
     FUNCTION risk_score(c):           # Brighton: "decrease the probability of failure" (R7)
@@ -397,6 +400,7 @@ reports/manchester_united_{date}/        # as built (20 Dec 2026)
 │                            # first questions for scouts, budget picture, decisions, limits
 ├── 07_backtest.md           # backtest (as of summer 2024 and 2025) and Brighton check
 │                            # (+ 07_backtest_correlations.csv, 07_brighton_check.csv)
+├── 08_reweight.md           # short/medium term weights re-tuned on 2024, retested on 2025 (+ 08_reweight.csv)
 └── figures/                 # static PNGs, embedded in the markdown above
     ├── 01_squad_vs_benchmarks.png   # best XI: starter + cover score against each role's 3/4/5-star levels
     ├── 02_needs.png                 # every slot ranked by need; briefed needs highlighted
@@ -466,7 +470,7 @@ Brighton check: every Brighton signing with a fee (June 2021 - Sept 2025, Transf
     -> rank in his best-fitting role, horizon and budget cell; "in grid" = top 3 of the cell
 ```
 
-Results (see `07_backtest.md` for every number): the scout total ranks future role score better than chance in
+Results with the Stage 6 weights (commit 6b3cfc5; `07_backtest.md` now shows the Stage 10 weights): the scout total ranks future role score better than chance in
 every horizon with enough players (ρ 0.23-0.32), and its top 20% stayed regulars and reached 3.5★ more often
 than the rest. But **the past role score alone ranks future level better (ρ 0.35-0.58)**, and market value alone
 is close behind: as weighted now, the extra components dilute the signal. Potential is the one component that
@@ -474,7 +478,44 @@ also relates to later value growth; risk, without injury and contract data, adds
 market value changes. In the Brighton check only 6 of 35 paid signings were visible (900+ top-5 minutes the
 season before); 3 of the 6 would have been shortlisted (Estupiñán, Gruda, Coppola). Caicedo and most of the
 biggest fees came from leagues this data does not cover, so the clearest lesson is to widen the search, then
-re-weight. The weights in this run are unchanged; the report lists the suggested changes.
+re-weight.
+
+### Stage 10 as built (20 Dec 2026): re-weight and retest
+
+`src/ai_scout/reweight.py`, report `08_reweight.md` (+ `08_reweight.csv`), run as part of `python -m ai_scout backtest`.
+
+```
+rows = backtest rows (candidate x role, as of summer 2024 and summer 2025)
+FOR horizon IN [short_term, medium_term]:            # long term: < 30 rows per summer, left as is
+    hold style and risk at their Stage 6 weights      # style untestable; risk has no injury/contract data
+    FOR every weighting of performance, potential, value, market_ineff (steps of 0.05):
+        objective = mean(rho(total, 2025-26 role score), rho(total, role score relative to price))
+                    on the 2024 rows only
+    tuned = the weighting closest to Stage 6 among those within 0.01 of the best objective
+    retest Stage 6, tuned, best-on-2024 and role-score-only on the 2025 rows
+```
+
+Results (out of sample, summer 2025):
+
+| Horizon | Weights | ρ future score | ρ vs price | Top 20% regulars |
+|---|---|---|---|---|
+| Short term | Stage 6 | 0.23 | 0.09 | 81% |
+| Short term | Tuned: perf .40, style .20, risk .20, value .10, potential .05, market .05 | 0.24 | 0.15 | 81% |
+| Medium term | Stage 6 | 0.32 | 0.29 | 84% |
+| Medium term | Tuned: perf .60, style .15, potential .10, risk .10, market .05 | 0.52 | 0.32 | 80% |
+
+The medium term changed most: for 20-25 year olds the current role score carries most of the signal, and a low
+price relative to output was more often a warning than a bargain (value ρ −0.35 and −0.24 with future score), so
+value drops out and potential falls to 0.10. The short term barely moves: the rule keeps the smallest change near
+the best, which adds 0.05 market inefficiency. Holding risk fixed was decided after a first run that set it to 0;
+that run also printed the 2025 numbers, so the test year is not fully untouched. Two summers and wide intervals:
+treat this as a correction of the Stage 6 judgment, not a final answer.
+
+What changed in the outputs: 11 of 29 grid cells changed membership or order, mostly short-term cells where
+cheaper players with similar scores moved up. On the decision sheet two "ready now" picks changed: at LCB, Kike
+Salas (Sevilla, €14m) replaces Maxence Lacroix (€50m); at RCB, Moustapha Mbow (Paris FC, €9m) replaces Julian
+Chabot (€15m). In the Brighton check, Estupiñán drops out of his cell's top 3 (2 of 6 visible signings now
+shortlisted, was 3).
 
 ---
 
@@ -491,7 +532,8 @@ re-weight. The weights in this run are unchanged; the report lists the suggested
 | 7 | 3 × 3 target grid + shadow squad | Done: `reports/manchester_united_2026-12-20/03_targets.md` |
 | 8 | LLM reports + fact checker | Done: `reports/manchester_united_2026-12-20/04_reports.md` |
 | 9 | Backtest + write-up | Done: decision sheet (`06_decision_sheet.md`), backtest and Brighton check (`07_backtest.md`) |
-| 10 | *(Optional)* Streamlit app: choose a club, edit weights, regenerate | |
+| 10 | Re-weight from the backtest and retest | Done: `08_reweight.md` |
+| 11 | *(Optional)* Streamlit app: choose a club, edit weights, regenerate | |
 
 ### Running it
 
@@ -503,7 +545,7 @@ python -m ai_scout needs --config configs/man_utd.yaml   # 01 + 02_needs.md and 
 python -m ai_scout targets --config configs/man_utd.yaml # 01 + 02 + 03_targets.md, 03_targets.json
 python -m ai_scout reports --config configs/man_utd.yaml # 01-03 + 04_reports.md (needs OPENAI_API_KEY; --no-llm for templates)
 python -m ai_scout decision --config configs/man_utd.yaml # everything above + 06_decision_sheet.md
-python -m ai_scout backtest --config configs/man_utd.yaml # 07_backtest.md (about a minute once the caches exist)
+python -m ai_scout backtest --config configs/man_utd.yaml # 07_backtest.md + 08_reweight.md (about a minute once the caches exist)
                                                            # (every stage also redraws its figures/ PNGs)
 pytest
 ```

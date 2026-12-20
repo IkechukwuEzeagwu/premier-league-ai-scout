@@ -4,40 +4,40 @@
 
 FC Bayern München · age 23 · GK · market value €18m (Transfermarkt, June 2026) · contract until June 2029 · 1111 min in Bundesliga 2025-26
 
-> Jonas Urbig is a 23-year-old ball-playing goalkeeper who offers strong distribution and shot-stopping depth for the goalkeeper slot.
+> Jonas Urbig is a 23-year-old ball-playing goalkeeper who offers stronger distribution and shot prevention than the current starter, with room to grow further.
 
-**Why he fits the need.** He fits the brief to add depth in a medium-term, low-budget bracket: he is 23, carries a 5.0 stars now rating and a 5.0 stars potential estimate, and his role score of 87.1 is well above both the Europe top-5 average of 84.2 and the current starter benchmark of 49.2.
+**Why he fits the need.** He fits a depth need in goal because his last-season profile is above the Europe top-five average for the key ball-playing keeper actions United want, and his overall role score of 87.1 is well above the current starter’s 49.2. He also sits in a low budget tier, with a market value of EUR 18.0m and contract until June 2029.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3, he would operate as a ball-playing keeper who helps build from the back, plays longer when required, and supports circulation with a strong pass and long-ball profile while offering reliable shot prevention.
+**Role at United.** In a 4-2-3-1 or 4-3-3 he would act as the first passer from deep, supporting build-up with secure short distribution and the ability to hit longer passes when required. He would also be expected to make saves and manage the box while the team is in possession, rather than operating as a purely traditional line keeper.
 
-**Compared with the current starter.** Compared with Senne Lammens, he is higher for goals prevented, pass %, and long-ball %, similar for accurate long balls, and lower for errors leading to a shot.
+**Compared with the current starter.** He profiles as a stronger option than Senne Lammens for this role, especially in shot prevention, passing and long distribution, while the current starter is ahead only on error avoidance.
 
-**Horizon.** The medium-term horizon is reasonable because he is 23 and the estimates point to room to grow, while still offering usable level now.
+**Horizon.** The medium-term horizon fits his age of 23 and the fact that his last-season level already grades strongly in the role. The estimate of 5.0 stars potential reflects that he is still early in his career and can plausibly develop further.
 
-**Budget.** The market value of 18.0m euros sits under the low budget tier of under 20, so he is financially aligned with the brief.
+**Budget.** The low budget tier is consistent with a player listed at EUR 18.0m in June 2026, which sits under 20 and therefore fits the spend band for this slot.
 
 **Strengths**
 
-- Goals prevented is at the 93rd percentile, with a 'similar' mark against the Europe top-5 average.
-- Pass % is at the 90th percentile and is 'higher' than the Europe top-5 average.
-- Long-ball % is at the 96th percentile and is 'higher' than the Europe top-5 average.
-- Accurate long balls is 'similar' to the Europe top-5 average, which suggests a workable range of distribution rather than just volume.
+- His goals prevented percentile was 93, which is similar to the Europe top-five average and higher than the current starter.
+- His pass % percentile was 90, which is higher than the Europe top-five average and far above the current starter.
+- His long-ball % percentile was 96, which is higher than the Europe top-five average and far above the current starter.
+- His role score of 87.1 is well above the Europe top-five average benchmark of 84.2 and the current starter’s 49.2.
 
 **Concerns**
 
-- Errors leading to a shot is 'lower' than the Europe top-5 average, so there is a live risk element in his game.
-- He has a small sample in 2025-26, with fewer than 1800 minutes.
+- His errors leading to a shot percentile was 72, which is lower than the Europe top-five average and lower than the current starter.
+- He has a small sample in 2025-26, with only 1111 minutes.
 - He had no Premier League experience in 2025-26.
-- His style score is 24, so the fit is not supported by the style side even though the performance and value scores are strong.
+- His accurate long balls percentile was 55, which is only similar to the Europe top-five average rather than clearly above it.
 
 ## Must verify live
 
-- [ ] How does he handle the physical and tactical demands of the Premier League goalkeeper role over a full season?
-- [ ] Can he sustain the distribution level shown in 2025-26 when pressed aggressively and under higher pace of play?
-- [ ] What is the context behind the small sample of fewer than 1800 minutes in 2025-26?
-- [ ] How consistent is he in avoiding errors leading to a shot when asked to play through pressure?
-- [ ] How does he perform on set-piece defending actions, given the team weakness in set-piece xG against?
-- [ ] Is he comfortable and reliable as the immediate cover option behind the current starter rather than only in a longer-term pathway?
+- [ ] Is he ready to handle the tactical demands of a Premier League build-up game as the first passer under pressure?
+- [ ] How reliable is his decision-making when asked to play longer and switch play quickly?
+- [ ] What do live scouts see in his communication, authority and organisation of the back line?
+- [ ] Are there any fitness, durability or availability concerns that would affect his ability to provide depth over a full season?
+- [ ] How quickly does he adapt to higher tempo and more direct attacking pressure than he faced in 2025-26?
+- [ ] Does he cope well with set-piece defending responsibilities, given the team weakness in set-piece xG against?
 
 ## The numbers behind this report
 

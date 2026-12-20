@@ -4,40 +4,40 @@
 
 Juventus FC · age 28 · CB · market value €23m (Transfermarkt, June 2026) · contract until June 2029 · 2996 min in Serie A 2025-26
 
-> Lloyd Kelly is a 28-year-old ball-playing centre-back who offers strong long passing and ball security for the RCB slot.
+> Lloyd Kelly is a 28-year-old Juventus centre-back who offers strong long passing and ball security for the RCB slot in a ball-playing role.
 
-**Why he fits the need.** He fits a short-term succession plan because he is already established in a top-5 league, has 2996 minutes in 2025-26, and profiles as a ball-playing defender with useful progression from the back. His best fit is as a right-sided centre-back in a 4-2-3-1 or 4-3-3, where United need stability behind the ball and improved build-up from central defence.
+**Why he fits the need.** He is a proven 2025-26 starter with 2996 minutes in a top-five league, and his data fits a short-term succession plan for the right-sided centre-back role. He adds clear value in long distribution and resistance to pressure, while his overall role score of 70.6 sits above a typical Premier League starter benchmark of 51.0, though below the Premier League top-five average of 75.7 and the Europe top-five average of 82.1.
 
-**Role at United.** At RCB in a back four, he would sit on the right of the central pairing, help first-phase circulation, switch play with longer diagonals, and defend space behind the full-back. In possession he would be asked to connect short build-up and hit longer passes; out of possession he would need to hold the line and defend direct attacks rather than step out aggressively.
+**Role at United.** In a 4-2-3-1 or 4-3-3 he would be the right-sided centre-back tasked with first-phase build-up, longer diagonal passing, and defending space behind the line. He looks better suited to a possession-based defender who helps circulation from the back than to a pure ball-winning profile.
 
-**Compared with the current starter.** Compared with Lisandro Martínez, Kelly is stronger in accurate long balls and in resisting dribbles, similar in pass %, slightly weaker in xG buildup, and much weaker in interceptions. He looks like a stylistic fit for some of the role demands, but not a clear improvement in all defensive phases.
+**Compared with the current starter.** Compared with Lisandro Martínez, Kelly looks stronger in long passing and in avoiding being dribbled past, but weaker in interceptions and slightly lower on the role score at 70.6 versus 66.4 for the current starter.
 
-**Horizon.** This is a short-term option at age 28, so the estimate of 4.0 stars now and 4.0 potential fits a player who can cover the role immediately rather than develop into a higher-ceiling project.
+**Horizon.** This is a short-term fit rather than a long-term upside case. At 28, with a stars potential estimate of 4.0 and current stars also at 4.0, he looks closer to an established solution than a developmental one.
 
-**Budget.** His market value is EUR 23.0m and the budget tier is mid, set at 20 to 50. That places him inside the club’s working range for a succession move rather than a high-cost investment.
+**Budget.** His market value is EUR 23.0m, which sits in the club’s mid budget tier of 20 to 50. That makes him compatible with the stated budget band for a succession move.
 
 **Strengths**
 
-- Accurate long balls are a clear strength: 94th percentile and higher than the Europe top-5 average.
-- He is strong at avoiding being dribbled past: 94th percentile and higher than the Europe top-5 average.
-- His xG buildup is a usable output for the role at 82nd percentile and similar to the Europe top-5 average.
-- He has played 2996 minutes last season, which supports availability and repeat exposure at senior level.
+- Accurate long balls: 94th percentile, and higher than both the current starter and the Europe top-five average.
+- Times dribbled past: 94th percentile, and higher than both the current starter and the Europe top-five average.
+- xG buildup: 82nd percentile and similar to the Europe top-five average, which supports his role as a ball-playing defender.
+- He has 2996 minutes in 2025-26, which supports the reassurance of being proven in a top-five league.
 
 **Concerns**
 
-- Interceptions are a clear weakness: 2nd percentile and lower than the Europe top-5 average.
-- Aerial win % is below the Europe top-5 average despite being 76th percentile, so the profile is not dominant in this phase.
-- Pass % is lower than the Europe top-5 average, so his general passing efficiency is not elite for the role.
-- He has no Premier League experience in 2025-26, which is a transition risk for the Premier League environment.
+- Pass %: 69th percentile and lower than the Europe top-five average, so his general circulation is not at elite top-five level.
+- Interceptions: 2nd percentile and lower than the Europe top-five average, which raises concern about defensive reading and ball recovery in this role.
+- Aerial win %: 76th percentile and lower than the Europe top-five average, so he is not dominant by top-five standards in the air.
+- He has no Premier League experience in 2025-26, so there is a league-adaptation risk for this move.
 
 ## Must verify live
 
-- [ ] How does he handle Premier League pace and pressing intensity, given he had no Premier League experience in 2025-26?
-- [ ] Can he defend large spaces to his right when the full-back is high, especially in a back four?
-- [ ] Is he comfortable receiving under pressure and playing the first pass into midfield on the right side?
-- [ ] How reliable is he in defensive timing and anticipation in live matches, given the low interceptions output?
-- [ ] What is his physical condition across a full season load after 2996 minutes last season?
-- [ ] How quickly does he adapt to new tactical instructions and partner relationships in a back line?
+- [ ] How does he organise and communicate the back line during defensive transitions?
+- [ ] How does he cope with the pace and pressing intensity of the Premier League compared with Serie A?
+- [ ] Can he sustain the level of his long distribution and build-up actions when pressed on the right side of a back four?
+- [ ] Is he comfortable defending large spaces in behind as the RCB in a higher line?
+- [ ] What is his day-to-day work rate and training consistency according to club staff?
+- [ ] Are there any character, leadership or off-field issues that could affect adaptation at Manchester United?
 
 ## The numbers behind this report
 

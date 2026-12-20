@@ -4,39 +4,38 @@
 
 TSG Hoffenheim · age 25 · LB/CDM/CM/LM/LW · market value €9m (Transfermarkt, June 2026) · contract until June 2028 · 1308 min in Bundesliga 2025-26
 
-> Alexander Prass is a 25-year-old Hoffenheim left-sided option who offers dribbling, with enough versatility to cover the attacking wingback slot in Manchester United’s 4-2-3-1 or 4-3-3.
+> Alexander Prass is a 25-year-old Hoffenheim left-back/wingback who offers usable wide progression and final-third involvement at a low-cost level.
 
-**Why he fits the need.** He fits a succession-planning brief because he is already operating in multiple left-side roles, has a 2025-26 role score of 79.1, and comes at a market value of EUR 9.0m with a contract to June 2028, which aligns with a low-budget search. His output profile is not complete at top-five level, but he gives a usable blend of carry threat and some creation from wide areas.
+**Why he fits the need.** He fits the succession need because he is already a first-team age profile at 25, has 1308 minutes in 2025-26, carries a market value of EUR 9.0m, and his role score of 79.1 sits well below the current starter Patrick Dorgu’s 84.1, which makes him a depth-and-development option rather than an immediate like-for-like upgrade.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3, he would project as an attacking left-back/wingback who can advance from deep, support wide progression, and provide dribble-led penetration on the left. The numbers suggest a player who can help push the team up the pitch, but not one who yet matches elite top-five output in chance creation or final-third passing.
+**Role at United.** In a 4-2-3-1 or 4-3-3, he would be used as the left-sided attacking wingback/full-back who provides width, carries the ball forward, and supports the final third from deep areas rather than a pure defensive stopper.
 
-**Compared with the current starter.** Compared with Patrick Dorgu, Prass is below the current starter’s 84.1 role score and 4.0 stars now, but he does offer a dribble profile that is at least competitive and has room to grow, with a 4.0 stars potential estimate.
+**Compared with the current starter.** Compared with Patrick Dorgu, he is lower overall on role score and lower on xA and big chances created, but similar on accurate crosses and final-third passes, with higher dribbling.
 
-**Horizon.** The medium-term label fits because he is 25 and has a 4.0 stars potential estimate rather than an immediate top-end ceiling. His profile suggests he could develop into stronger cover or competition rather than arrive as a finished elite starter.
+**Horizon.** The medium-term label fits because his 2025-26 output is solid but not top-end for the role, and his profile looks more like a player who can develop into stronger Premier League cover rather than solve the position immediately.
 
-**Budget.** The budget case is straightforward: his June 2026 market value is EUR 9.0m, which sits comfortably in the low tier of under 20, and his contract to June 2028 gives a buying club a plausible market entry point.
+**Budget.** The low budget tier fits his June 2026 market value of EUR 9.0m and contract to June 2028, so he sits inside the under EUR 20m bracket.
 
 **Strengths**
 
-- Dribbles: 86th percentile, and higher than the current starter and similar to the Europe top-5 average, which points to ball-carrying threat from left-sided areas.
+- His dribbling is strong for the role, with an 86th percentile mark and a higher rating than the Europe top-5 average.
+- His final-third passing is usable, with a 70th percentile mark and a similar rating to the Europe top-5 average.
 
 **Concerns**
 
-- xA: 75th percentile, but lower than the Europe top-5 average, so his final-ball production is not yet at elite level.
-- Accurate crosses: 86th percentile, but lower than the Europe top-5 average, which raises doubt over sustained delivery quality against stronger opposition.
-- Final-third passes: 70th percentile, but lower than the Europe top-5 average, so his advanced combination play is behind the benchmark group.
-- Big chances created: 80th percentile, but lower than the Europe top-5 average and lower than the current starter, so his most decisive creation is a concern.
-- Small sample: he had 1308 minutes in 2025-26, which is below the level preferred for full certainty.
-- No Premier League experience in 2025-26, so translation to United’s league context remains unproven.
+- His xA is only 75th percentile and lower than the Europe top-5 average, so the main chance-creation output is still behind elite role standards.
+- His accurate crosses are at the 86th percentile but still lower than the Europe top-5 average, so the delivery level is not yet at top-tier benchmark level.
+- His big chances created is 80th percentile, but it is still lower than the Europe top-5 average and well behind the current starter benchmark.
+- He has a small sample in 2025-26, with fewer than 1800 minutes, and he had no Premier League experience in 2025-26.
 
 ## Must verify live
 
-- [ ] How would he handle the physical and tactical demands of Premier League wide defending over a full season?
-- [ ] Can he sustain his dribble threat against stronger, faster opponents in deep transition phases?
-- [ ] Does he offer enough final-ball consistency from advanced left-sided positions to justify the attacking wingback brief?
-- [ ] Is he comfortable defending large spaces behind him when United lose the ball in the opposition half?
-- [ ] What is his fitness record beyond the 1308 minutes in 2025-26, and can he handle a higher workload?
-- [ ] How does he respond to coaching, competition for the shirt, and the pressure of a top-club environment?
+- [ ] Can he handle the defensive load of Premier League wingback play, especially transitions and recovery runs, in a 4-2-3-1 or 4-3-3?
+- [ ] Is his end product repeatable against stronger opposition than he faced in 2025-26?
+- [ ] Does he stay fit and available across a heavier schedule than the 1308 minutes suggest?
+- [ ] How does he react when asked to defend deeper rather than receive early in advanced wide areas?
+- [ ] Is his left-sided positioning reliable enough for United’s back-line spacing and rest-defence demands?
+- [ ] What do live scouts see in his attitude, coachability, and adaptation to a new league and language environment?
 
 ## The numbers behind this report
 

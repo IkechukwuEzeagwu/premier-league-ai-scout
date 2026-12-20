@@ -4,39 +4,40 @@
 
 Liverpool · age 21 · CB · market value €55m (Transfermarkt, June 2026) · contract until June 2031 · 1671 min in Ligue 1 2025-26
 
-> Jérémy Jacquet is a 21-year-old centre-back who offers elite aerial presence and strong resistance to being beaten in his LCB cover role.
+> Jérémy Jacquet is a 21-year-old centre-back who offers elite aerial control and strong ball-security for the left side of defence.
 
-**Why he fits the need.** He fits the succession need because he is already at 3.5 stars now, carries an estimated 4.5-star potential, and his profile suits a medium-term plan behind Harry Maguire, whose role score is 63.4 against a Premier League top-5 average of 73.0 for the position.
+**Why he fits the need.** He suits a plan-succession LCB brief because his 3.5-star current level is already close to Harry Maguire’s 3.5-star level, while his estimated 4.5-star potential and 68 role score suggest room to grow into the slot. The profile also aligns with a side needing help against crosses and set plays, with aerial win % at the 99th percentile and times dribbled past at the 96th percentile in 2025-26.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3 he would play the left-sided centre-back role, defending space, competing strongly in the air, and protecting the channel when the back line is exposed.
+**Role at United.** In a 4-2-3-1 or 4-3-3 he would play as the left-sided centre-back, defending the box, attacking aerial deliveries, and helping build from the left channel. His numbers point to a defender who is hard to beat in isolation and useful when United are defending deeper phases.
 
-**Compared with the current starter.** Compared with Harry Maguire, he is similar in aerial win % and higher in interceptions and times dribbled past, but lower in clearances and tackles won.
+**Compared with the current starter.** Compared with Harry Maguire, he is similar on overall star level, better on aerial win %, better on times dribbled past, and weaker on clearances, interceptions and tackles won.
 
-**Horizon.** The medium-term horizon fits a 21-year-old with an estimated 4.5-star potential and a current level already at 3.5 stars, but the 2025-26 sample of 1671 minutes means the projection still needs confirmation.
+**Horizon.** The medium-term horizon fits because his current level is usable, but the 21-year-old profile and 4.5-star potential estimate suggest the bigger value may come after development rather than immediately.
 
-**Budget.** This is a high-budget case because his market value is EUR 55.0m in June 2026 and his contract runs to June 2031, so the price expectation is likely to sit above the club’s EUR 50m band.
+**Budget.** The budget fit is high rather than straightforward because his market value is EUR 55.0m, which sits in the high tier, and the long contract to June 2031 suggests a premium.
 
 **Strengths**
 
-- His aerial win % is at the 99th percentile and is higher than the Europe top-5 average, which supports defending crosses and set pieces.
-- He is at the 96th percentile for times dribbled past, and is higher than the Europe top-5 average, so he is difficult to beat directly.
-- His aerial win % is similar to the current starter, so he already matches the existing benchmark in one key LCB trait.
+- Aerial win % was at the 99th percentile and higher than the Europe top-5 average, which is a clear fit for dealing with direct play and set pieces.
+- Times dribbled past was at the 96th percentile and higher than the Europe top-5 average, showing strong resistance in one-v-one defending.
+- The role score of 66.6 is above a typical Premier League starter benchmark of 55.2, so he is already beyond basic starting-level output for the role.
+- His 3.5-star current level is similar to Harry Maguire’s 3.5 stars, so the immediate drop-off risk looks limited.
 
 **Concerns**
 
-- His clearances are at the 50th percentile and are lower than the Europe top-5 average, so his volume defensive output is not elite.
-- His interceptions are at the 44th percentile and are lower than the Europe top-5 average, which points to room for improvement in reading play.
-- His tackles won are at the 44th percentile and are lower than the Europe top-5 average, so his ball-winning output in duels is below the benchmark.
-- There is a small sample in 2025-26 with 1671 minutes, no Premier League experience in 2025-26, and a contract to June 2031, which creates price premium risk.
+- Clearances were at the 50th percentile and lower than the Europe top-5 average, so he does not stand out for volume box defending.
+- Interceptions were at the 44th percentile and lower than the Europe top-5 average, which points to average reading-and-picking-off output for this role.
+- Tackles won were at the 44th percentile and lower than the Europe top-5 average, so his tackle output is not yet a strength.
+- There is a small sample in 2025-26 with 1671 minutes, no Premier League experience in 2025-26, and a contract to June 2031, which raises price and adaptation risk.
 
 ## Must verify live
 
-- [ ] Does he communicate clearly enough to organise the back line in a Premier League defensive structure?
-- [ ] How does he handle repeated defending in wide areas when the left-back pushes high?
-- [ ] Can he sustain his duel level over a fuller season beyond the 1671 minutes seen in 2025-26?
-- [ ] How does he respond after mistakes or after being targeted by direct running?
-- [ ] What is the medical view on his availability and durability given the small sample in 2025-26?
-- [ ] How quickly can he adapt to the intensity, tempo and weekly demands of Premier League football?
+- [ ] Can he hold the left-sided centre-back role in a 4-2-3-1 or 4-3-3 against Premier League pace and pressure?
+- [ ] How does he cope with repeated defensive actions in a higher-volume box-defending game, given the 50th percentile for clearances?
+- [ ] Is his defensive anticipation reliable enough to raise the 44th percentile for interceptions at Premier League intensity?
+- [ ] Can he sustain his level across a full season load, given the small sample of 1671 minutes in 2025-26?
+- [ ] What is the view on his fitness availability and durability beyond the absence of a Premier League injury record in 2025-26?
+- [ ] What is the assessment of his off-field adaptation and character for a move into Manchester United's environment?
 
 ## The numbers behind this report
 

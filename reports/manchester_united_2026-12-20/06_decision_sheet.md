@@ -23,7 +23,7 @@ For each need: the lead to scout first, then alternatives that answer a differen
 - **Lead (Priority target):** [Luka Vušković](04_reports/LCB_luka_vuskovic.md) (Brighton, 19) ★★★★½ now · ★★★★★ pot · €60m · long term
   - Luka Vušković is a 19-year-old centre-back who offers elite aerial presence and strong ball-winning indicators for the left centre-back role.
 - **Cheaper option:** [Kacper Potulski](04_reports/LCB_kacper_potulski.md) (1. FSV Mainz 05, 19) ★★★½☆ now · ★★★★★ pot · €18m · long term
-- **Ready now:** [Maxence Lacroix](04_reports/LCB_maxence_lacroix.md) (Chelsea, 26) ★★★★½ now · ★★★★★ pot · €50m · short term
+- **Ready now:** [Kike Salas](04_reports/LCB_kike_salas.md) (Sevilla FC, 24) ★★★★½ now · ★★★★★ pot · €14m · short term
 - **Scouts must answer first:**
   - [ ] How does he cope with Premier League-level physical contact and tempo in live matches?
   - [ ] Can he repeat his aerial and clearance output when defending a higher line and more box entries?
@@ -71,7 +71,7 @@ For each need: the lead to scout first, then alternatives that answer a differen
 - **Lead (Priority target):** [Pau Cubarsí](04_reports/RCB_pau_cubarsi.md) (FC Barcelona, 19) ★★★★☆ now · ★★★★★ pot · €80m · long term
   - Pau Cubarsí is a 19-year-old ball-playing centre-back who offers elite passing security and progression from RCB.
 - **Cheaper option:** [Nathan Ngoy](04_reports/RCB_nathan_ngoy.md) (LOSC, 23) ★★★★☆ now · ★★★★★ pot · €25m · medium term
-- **Ready now:** [Julian Chabot](04_reports/RCB_julian_chabot.md) (VfB Stuttgart, 28) ★★★★★ now · ★★★★★ pot · €15m · short term
+- **Ready now:** [Moustapha Mbow](04_reports/RCB_moustapha_mbow.md) (Paris FC, 26) ★★★★½ now · ★★★★½ pot · €9m · short term
 - **Scouts must answer first:**
   - [ ] How does he handle the physical and tempo demands of Premier League central defending over a full season?
   - [ ] Can he sustain his passing security and buildup influence when pressed aggressively in a faster league?

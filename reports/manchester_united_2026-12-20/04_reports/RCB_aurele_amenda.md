@@ -1,44 +1,43 @@
 # Aurele Amenda — RCB · Ball Playing Defender
 
-**Monitor** · ★★★★☆ now · ★★★★☆ potential (estimate) · medium term · low budget
+**Strong option** · ★★★★☆ now · ★★★★☆ potential (estimate) · medium term · low budget
 
 Coventry City · age 23 · CB/RB · market value €10m (Transfermarkt, June 2026) · contract until June 2029 · 1678 min in Bundesliga 2025-26
 
-> Aurele Amenda is a 23-year-old right-sided centre-back who offers aerial strength and ball-winning for the ball-playing defender slot.
+> Aurele Amenda is a 23-year-old ball-playing centre-back who offers strong ball-winning and aerial ability for the RCB slot, with room to grow into the role.
 
-**Why he fits the need.** He fits a succession plan need because he is already playing senior minutes, profiles as a right-sided centre-back, and brings a clear defensive base with interceptions and aerial win rate standing out in 2025-26. His current role score is 70.0, above the current starter's 66.4, which suggests a credible medium-term option rather than a short-term stopgap.
+**Why he fits the need.** He is a medium-term option for succession planning at right centre-back. His profile suits a ball-playing defender in a back four: in 2025-26 he was at the 78th percentile for interceptions and the 91st percentile for aerial win %, both above the Europe top-5 average, while his role score of 70.0 sits well above a typical Premier League starter benchmark of 51.0 and close to the Premier League top-5 average benchmark of 75.7.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3 he would operate as the right-sided centre-back, stepping into build-up when needed while defending the right half-space, dealing with direct play, and supporting circulation with safer distribution rather than being a primary progressive passer.
+**Role at United.** In a 4-2-3-1 or 4-3-3 he would likely play as the right-sided centre-back, stepping into build-up while covering wide spaces and competing strongly in the air. The data points to a defender who can help the side resist pressure through interceptions and aerials, though his on-ball progression is not yet at the level of the current starter benchmark.
 
-**Compared with the current starter.** Compared with Lisandro Martínez, he rates higher in interceptions and aerial win %, but lower in pass %, accurate long balls, xG buildup and times dribbled past.
+**Compared with the current starter.** Compared with Lisandro Martínez, he is stronger in interceptions and aerial duels, but weaker in passing, long passing, build-up contribution and resistance to being dribbled past.
 
-**Horizon.** This is a medium-term profile rather than an immediate first-choice answer. The current starter is on contract to June 2027, so the timing points to planning ahead rather than replacing him straight away, and the player's 4.0 potential estimate suggests room to settle rather than a finished article.
+**Horizon.** The club need is for medium term succession, and the player is 23 with an estimated potential of 4.0 stars, which fits a development curve rather than an immediate elite replacement.
 
-**Budget.** The market value is EUR 10.0m, which sits comfortably in the low budget tier of under 20, so the fee level matches a succession-plan purchase rather than a premium signing.
+**Budget.** His market value is listed at Eur 10.0m in June 2026, and the budget tier is low, under 20, so he sits within the stated spending range.
 
 **Strengths**
 
-- Interceptions are at the 78th percentile and are higher than both the current starter and the Europe top-5 average.
-- Aerial win % is at the 91st percentile and is higher than the current starter and similar to the Europe top-5 average.
-- His overall role score of 70.0 sits above the current starter's 66.4, which supports the case for a competitive succession option.
+- Interceptions are at the 78th percentile, and the player is higher than the Europe top-5 average and the current starter on this metric.
+- Aerial win % is at the 91st percentile, with similar standing to the Europe top-5 average and higher than the current starter.
+- His role score of 70.0 is above the typical Premier League starter benchmark of 51.0 and close to the Premier League top-5 average benchmark of 75.7.
 
 **Concerns**
 
-- Pass % is at the 52nd percentile and is lower than both the current starter and the Europe top-5 average.
-- Accurate long balls are at the 70th percentile and are lower than both the current starter and the Europe top-5 average.
-- xG buildup is at the 67th percentile and is lower than both the current starter and the Europe top-5 average.
-- Times dribbled past is at the 68th percentile and is lower than both the current starter and the Europe top-5 average.
-- The sample is small, with 1678 minutes in 2025-26, so the data set is not fully robust.
-- He had no Premier League experience in 2025-26, so adaptation to the league would need checking.
+- Pass % is at the 52nd percentile, and the player is lower than the Europe top-5 average and the current starter on this metric.
+- Accurate long balls are at the 70th percentile, but he is still lower than the Europe top-5 average and the current starter.
+- xG buildup is at the 67th percentile, and he is lower than the Europe top-5 average and the current starter.
+- Times dribbled past is at the 68th percentile, and he is lower than the Europe top-5 average and the current starter on this metric.
+- He has a small sample in 2025-26 with 1678 minutes, and there was no Premier League experience in 2025-26.
 
 ## Must verify live
 
-- [ ] How does he handle Premier League tempo and physical duels in live matches, given no Premier League experience in 2025-26?
-- [ ] Does he consistently hold concentration and defensive shape when the game becomes unstable, especially on the right side of a back four?
-- [ ] How reliable is his passing range under pressure, particularly when asked to switch play or hit longer diagonals from the RCB slot?
-- [ ] Can he cope with repeated high-intensity matches and maintain availability across a full league campaign?
-- [ ] What do live scouts observe about his communication, authority and adaptation in a new dressing room?
-- [ ] Is there any fitness or durability issue that is not visible in the season data?
+- [ ] Can he sustain the same defensive level across a larger sample than 1678 minutes?
+- [ ] How does he cope with Premier League tempo and duels, given no Premier League experience in 2025-26?
+- [ ] Is his passing range and security under pressure reliable enough for a ball-playing defender in a 4-2-3-1 or 4-3-3?
+- [ ] Can he defend wide spaces consistently when the right-back advances?
+- [ ] How quickly does he adjust to instructions and partner changes in a live match setting?
+- [ ] Are there any fitness or availability concerns not captured in the season data?
 
 ## The numbers behind this report
 

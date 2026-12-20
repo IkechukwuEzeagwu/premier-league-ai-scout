@@ -4,38 +4,40 @@
 
 Newcastle Utd · age 22 · LB · market value €40m (Transfermarkt, June 2026) · contract until June 2029 · 2181 min in Premier League 2025-26
 
-> Lewis Hall is a 22-year-old left-back who offers ball-carrying and progression from the wingback slot, with a medium-term fit in Manchester United’s LB plan.
+> Lewis Hall is a 22-year-old Newcastle left-back who would add strong ball-carrying and progression from the left side, with some creation metrics below the current Manchester United starter.
 
-**Why he fits the need.** He fits the succession brief because he is 22, plays LB, and in 2025-26 he showed above-average ball progression for the role, especially in dribbles and final-third passes. His overall role score of 78.1 is below Patrick Dorgu’s 84.1, so the profile reads more as competition and succession cover than an immediate like-for-like replacement.
+**Why he fits the need.** The need is plan succession at LB, and Hall fits the age and horizon: he is 22, has 2181 minutes in 2025-26, and an estimated 4.0-star potential. His profile is strongest in ball progression and carrying, which suits an attacking wingback in 4-2-3-1 or 4-3-3. He is below Patrick Dorgu on overall role score, but the data show several attacking actions at or above the Europe top-5 average for the role.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3 he would operate as an attacking wingback from LB, providing width, carrying the ball into advanced areas, and helping to advance possession into the final third. The data suggest he would add more on-ball progression than final-ball creation, so he would suit a structure that asks the full-back to advance play and combine rather than be the main source of chance creation.
+**Role at United.** As an attacking wingback in a 4-2-3-1 or 4-3-3, he would be expected to advance on the left, carry the ball into advanced areas, connect with wide and central attackers, and help sustain pressure through final-third progression. The data suggest he would offer more dribbling and final-third passing than the current starter, but less end product in xA, accurate crosses and big chances created.
 
-**Compared with the current starter.** Compared with Patrick Dorgu, Hall offers more carrying and progression through dribbles and final-third passes, but his overall role score of 78.1 is below Dorgu’s 84.1 and his xA, accurate crosses and big chances created trail the current starter.
+**Compared with the current starter.** Compared with Patrick Dorgu, Hall is stronger in dribbles and final-third passes, but weaker in xA, accurate crosses and big chances created, and his overall role score is lower.
 
-**Horizon.** This is a medium-term fit rather than a short-term upgrade. At 22, with an estimated potential rating of 4.0, he has room to grow into the role, but the current output still sits below the present starter in the key creation areas.
+**Horizon.** Medium term fits the age and contract profile: he is 22 and under contract until June 2029, so he is not a short-term stopgap but a player who can be developed into the role over time. The data support succession planning rather than an urgent first-choice change.
 
-**Budget.** His market value of EUR 40.0m places him in the mid budget tier of 20 to 50, which is consistent with a recruitment case built around succession planning rather than a top-end spend.
+**Budget.** His market value is EUR 40.0m, which sits in the mid budget tier of 20 to 50. That places him within the stated budget band for this recruitment slot.
 
 **Strengths**
 
-- His dribbling is a major plus: 96th percentile, and higher than both the current starter and the Europe top-five average for the role.
-- His final-third passing is a strength: 91st percentile, higher than the current starter and similar to the Europe top-five average.
-- His attacking involvement is encouraging for the role, with 2181 minutes in 2025-26 and a profile that supports regular exposure at Premier League level.
+- Dribbles: 96 percentile, higher than the current starter and higher than the Europe top-5 average.
+- Final-third passes: 91 percentile, higher than the current starter and similar to the Europe top-5 average.
+- He played 2181 minutes in 2025-26, which gives a solid sample from the last full season.
+- His estimated 4.0-star potential and age of 22 support a medium-term succession plan.
 
 **Concerns**
 
-- His xA is only 59th percentile and lower than both the current starter and the Europe top-five average, so the end product metric is not elite.
-- His accurate crosses are 77th percentile and lower than both the current starter and the Europe top-five average, which is a concern for a wingback role.
-- His big chances created are 70th percentile and lower than both the current starter and the Europe top-five average, so he does not currently match the best creators in this slot.
+- xA: 59 percentile, lower than the current starter and lower than the Europe top-5 average.
+- Accurate crosses: 77 percentile, lower than the current starter and lower than the Europe top-5 average.
+- Big chances created: 70 percentile, lower than the current starter and lower than the Europe top-5 average.
+- His overall role score of 78.1 is below Patrick Dorgu’s 84.1, so he is not an immediate like-for-like upgrade on the starter in the data.
 
 ## Must verify live
 
-- [ ] How does he cope with repeated high-intensity transitions in a full season when asked to attack and recover as an attacking wingback?
-- [ ] Does he maintain his dribbling and final-third passing level against stronger pressing and deeper defensive blocks?
-- [ ] Is his crossing selection consistent enough for United’s chance creation patterns from LB?
-- [ ] Can he handle the physical load and availability demands of the role across a full season?
-- [ ] How does he respond to coaching detail on positioning, timing of overlaps and defensive recovery?
-- [ ] Are there any off-field, adaptation or dressing-room concerns that would affect a move into Manchester United’s environment?
+- [ ] How does he cope without the ball when defending the far side in a back four, especially against direct wide attacks?
+- [ ] Can he sustain the intensity of repeated forward runs across a full Premier League season without loss of defensive control?
+- [ ] How reliable is his final delivery in live match conditions when under pressure, especially from crossing zones?
+- [ ] Does he maintain concentration and positioning when the team is under sustained pressure, given the need area around big chances against?
+- [ ] How quickly does he adapt his spacing and timing alongside different left-sided teammates in a 4-2-3-1 and 4-3-3?
+- [ ] What do live scouts see on durability, training habits, professionalism and off-field fit, which are not covered in the data?
 
 ## The numbers behind this report
 

@@ -1,43 +1,44 @@
 # Jon Martin — LCB · Defender
 
-**Strong option** · ★★★★☆ now · ★★★★★ potential (estimate) · medium term · mid budget
+**Monitor** · ★★★★☆ now · ★★★★★ potential (estimate) · medium term · mid budget
 
 Real Sociedad · age 20 · CB · market value €25m (Transfermarkt, June 2026) · contract until June 2031 · 2250 min in La Liga 2025-26
 
-> Jon Martin is a 20-year-old left-sided centre-back who offers strong ball security and a high ceiling for the LCB succession plan.
+> Jon Martin is a 20-year-old left-sided centre-back with strong ball security and aerial presence, profile suited to medium-term succession planning.
 
-**Why he fits the need.** He fits a medium-term succession need at LCB because his role score is 72.9, above the current starter’s 63.4, and his estimated potential is 5.0 stars. In 2025-26 he produced strong defensive volume in the areas most relevant to the role, with 91 percentile aerial win %, 85 percentile clearances, 78 percentile interceptions and 98 percentile times dribbled past (fewer is better).
+**Why he fits the need.** He fits the succession brief because he is already a high-minute defender in a top league, with a 72.9 role score, 4.0 stars now and a 5.0 potential estimate. In 2025-26 he posted elite ball-retention and recovery indicators for the role, including a 98th percentile figure for times dribbled past, a 91st percentile aerial win %, and an 85th percentile clearance volume.
 
-**Role at United.** In a 4-2-3-1 or 4-3-3 he would play as the left-sided centre-back, stepping into the back line for defending the box, duels and build-up from the left. The profile points to a defender who can hold the line, deal with aerial threats and resist pressure, while his lower tackle-won output means the role would still need checking in a more aggressive Premier League context.
+**Role at United.** In a 4-2-3-1 or 4-3-3 he would play as the left-sided centre-back, holding a compact line, defending space behind the full-back, and helping United build through pressure with secure passing and duel control. His profile suggests a defender who can be trusted in deeper defending phases and in protecting the left channel.
 
-**Compared with the current starter.** Against Harry Maguire, Martin looks better in role score, clearances, interceptions and times dribbled past (fewer is better), but worse in aerial win % and tackles won. That makes him a younger succession option with some immediate defensive strengths, but not a clean like-for-like upgrade on every physical or duel metric.
+**Compared with the current starter.** Compared with Harry Maguire, Martin looks stronger in ball security and recovery actions, with a better profile for avoiding being dribbled past, but he is still lower on tackles won and does not yet match Maguire’s aerial benchmark.
 
-**Horizon.** The club need is plan succession, and his age of 20 plus estimated 5.0-star potential make him more of a medium-term piece than an immediate replacement. The data support a pathway to become a long-term LCB rather than a short-term fix.
+**Horizon.** The medium-term horizon fits his age of 20, his 5.0 potential estimate, and the fact that he is already producing starter-level minutes with room to grow into the role. He looks more like a succession option than an immediate upgrade over a 33-year-old starter.
 
-**Budget.** His June 2026 market value is 25.0, which places him in the mid budget tier of 20 to 50. That aligns with a medium-term recruitment bucket rather than an over-50 signing.
+**Budget.** The mid budget tier fits his listed market value of 25.0 and his contract situation. He sits in the 20 to 50 bracket, but the June 2031 contract and lack of Premier League experience suggest the club would need to account for both price and adaptation risk.
 
 **Strengths**
 
-- He is 91 percentile for aerial win %, which supports aerial defence at LCB.
-- He is 85 percentile for clearances, showing high box-defence volume.
-- He is 78 percentile for interceptions, which is strong reading of danger in the role.
-- He is 98 percentile for times dribbled past (fewer is better), which is a major ball-winning reassurance.
+- He was in the 91st percentile for aerial win % in 2025-26, with a similar comparison to the Europe top-five average.
+- He was in the 85th percentile for clearances in 2025-26, which is above the usual top-five standard.
+- He was in the 98th percentile for times dribbled past in 2025-26, and that is better than the Europe top-five average.
+- He was in the 78th percentile for interceptions in 2025-26, which is near top-five level, though not above it.
 
 **Concerns**
 
-- He is 13 percentile for tackles won, so his on-ball tackling output is a clear concern.
-- His clearances and interceptions are both lower than the Europe top-5 average, so the numbers do not show dominance across every defensive action.
-- He has no Premier League experience in 2025-26, which adds adaptation risk.
-- He has 4+ years on contract, so the price premium risk remains.
+- He was lower than the Europe top-five average for clearances despite the strong percentile ranking, so the event volume still needs context.
+- He was lower than the Europe top-five average for interceptions, so his reading of danger is not yet clearly elite by this benchmark.
+- He was lower than the Europe top-five average for tackles won, and that is a clear weakness in direct defensive duels.
+- He had no Premier League experience in 2025-26, so translation to the league must be checked in live viewing.
+- His contract runs to June 2031, so the purchase would likely sit at a price premium and require strong conviction.
 
 ## Must verify live
 
-- [ ] How does he cope with the pace and physicality of Premier League defending, especially in transition and box defending?
-- [ ] Can he hold his level when asked to defend the far post and the back post in set-piece situations?
-- [ ] How reliable is his tackling technique when stepping into duels at speed?
-- [ ] Can he play the left side of a back four in both a 4-2-3-1 and a 4-3-3 without losing balance in build-up?
-- [ ] What is his physical availability profile over a full domestic season, and has he handled heavy match loads well?
-- [ ] Does he show the temperament and communication required to organise the line at a higher-pressure club?
+- [ ] Does he consistently defend the left side of the back line in a 4-2-3-1 or 4-3-3, and how comfortable is he stepping across to cover wider spaces?
+- [ ] How does he cope with Premier League pace, direct running and repeated physical duels over 90 minutes?
+- [ ] Can he maintain his current ball security and aerial levels when pressed more aggressively than in La Liga?
+- [ ] What is his durability profile across a full season of heavy minutes, including any hidden fitness concerns?
+- [ ] How does he respond to coaching detail, pressure and a move away from Real Sociedad in day-to-day work?
+- [ ] Is there any off-field or adaptation issue that could affect a medium-term move to Manchester United?
 
 ## The numbers behind this report
 

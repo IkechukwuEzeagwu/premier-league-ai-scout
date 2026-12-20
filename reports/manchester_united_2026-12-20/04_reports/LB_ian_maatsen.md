@@ -4,40 +4,42 @@
 
 Aston Villa · age 24 · LB/LM · market value €30m (Transfermarkt, June 2026) · contract until June 2030 · 1605 min in Premier League 2025-26
 
-> Ian Maatsen is a 24-year-old attacking left-back who offers ball-carrying and some end-product from wide areas, with medium-term fit for the LB slot.
+> Ian Maatsen is a 24-year-old attacking left-back/wingback with strong dribbling output and enough production to fit a succession plan at LB.
 
-**Why he fits the need.** He suits a succession-planning brief at LB because he is an attack-minded wide defender, is 24, and already has 1605 minutes in the Premier League in 2025-26. His profile gives United a player who can support the left side in a 4-2-3-1 or 4-3-3 without being tied to a long adaptation window, though his output is not yet at the level of the Europe top-5 elite for this role.
+**Why he fits the need.** He fits the medium-term plan succession brief because he is 24, already has 1605 minutes in 2025-26, and carries a role score of 79.2, which is close enough to a starting-level option for a squad building behind Patrick Dorgu and Luke Shaw. The profile offers useful attacking carry through dribbles and acceptable value in the mid budget tier, with a market value of EUR 30.0m and a contract to June 2030.
 
-**Role at United.** As an attacking wingback in a 4-2-3-1 or 4-3-3, he would be asked to advance high on the left, carry the ball, help progression into the final third, and provide width around the winger. He can also operate from LB/LM, which gives flexibility if the wide-left lane is shared with a more advanced player.
+**Role at United.** In a 4-2-3-1 or 4-3-3 he would play as the left-back who pushes high, supports width, and joins the final third as an attacking wingback. He looks best as an outlet on the outside lane rather than as a pure defensive full-back, so his role would be to progress play, receive in advanced areas, and add threat from the left side.
 
-**Compared with the current starter.** Against Patrick Dorgu, he is a different attacking profile: he is better in dribbling, better in final-third passing, and behind the current starter in xA, accurate crosses and big chances created. On the overall role score he is below Dorgu's 84.1, so he reads more as a credible alternative than a direct upgrade.
+**Compared with the current starter.** Compared with Patrick Dorgu, he is below the current starter’s 84.1 role score and 4.0 stars now, but he offers a similar left-sided attacking profile with better dribbling output and a potentially useful medium-term fit.
 
-**Horizon.** The medium-term label fits because he is already 24 and has enough senior league minutes to be assessed as an option for the near future, while the estimate of 4.0 stars suggests further room to develop rather than being a finished product.
+**Horizon.** The medium-term horizon fits a 24-year-old who is not a short-term upgrade on the current starter but does provide a credible succession option while Luke Shaw is 31 and under contract to June 2027.
 
-**Budget.** The market value of EUR 30.0m places him in the mid budget tier of EUR 20 to 50m, which is compatible with a planned purchase for a role that needs succession depth rather than a top-end spend.
+**Budget.** The mid budget tier is aligned with his market value of EUR 30.0m and contract to June 2030, so he sits in the club’s stated financial band rather than the low or high tier.
 
 **Strengths**
 
-- His dribbling is at the 89th percentile and is similar to the Europe top-5 average for this role, which supports carrying the ball from LB.
-- His xA sits at the 80th percentile, giving him a usable attacking outlet from wide areas.
-- His big chances created are at the 82nd percentile, showing he can contribute to chance creation from the left side.
-- His final-third passes are at the 79th percentile and are higher than the current starter, which helps with progression into advanced areas.
+- Dribbles are at the 89th percentile and are similar to the Europe top-5 average, which supports his ability to carry play from the left flank.
+- xA is at the 80th percentile, giving him a baseline chance creation output from the role.
+- Big chances created are at the 82nd percentile, which shows he can contribute to higher-value attacking actions.
+- His 79.2 role score and 3.5 stars now place him above a typical Premier League starter benchmark of 56.2.
 
 **Concerns**
 
-- His accurate crosses are only at the 67th percentile and are lower than the Europe top-5 average, so the delivery level is not yet elite.
-- His xA is lower than the Europe top-5 average despite the strong percentile rank, so the creative output still trails the best players in this role.
-- His big chances created are lower than the Europe top-5 average, so the chance-creation volume is not at top-tier level.
-- He has a small sample in 2025-26, with fewer than 1800 minutes, which makes the read less secure.
+- xA is lower than the Europe top-5 average despite the 80th percentile placing it in the usable range.
+- Accurate crosses are at the 67th percentile and lower than the Europe top-5 average, so delivery quality is not yet elite for a specialist attacking wingback.
+- Final-third passes are at the 79th percentile and lower than the Europe top-5 average, which suggests his progression volume still trails the top end of the role.
+- Big chances created are lower than the Europe top-5 average, so his end product still sits below the best in this pool.
+- He has a small sample in 2025-26, with fewer than 1800 minutes, so the data comes with sample-size risk.
+- He had 3 Premier League injury gameweeks last year, which should be checked against the load the club would expect from a successor option.
 
 ## Must verify live
 
-- [ ] How does he handle the defensive side of the LB role over repeated transitions and when the team loses the ball high up the pitch?
-- [ ] Can he sustain the intensity and availability needed across a full Premier League season, given the small sample in 2025-26 and the 3 injury gameweeks last year?
-- [ ] How well does he adapt to United's left-sided build-up patterns in both a 4-2-3-1 and a 4-3-3?
-- [ ] Does he consistently deliver quality crossing and final-ball decisions when under pressure, not just in open field?
-- [ ] What do live scouts report on his concentration, communication and general fit within a high-demand dressing room?
-- [ ] How does he manage body positioning and recovery runs when asked to play as a higher wingback rather than a deeper full-back?
+- [ ] How does he handle repeated high-intensity running and recovery work over a full league season, given the small sample of fewer than 1800 minutes in 2025-26?
+- [ ] Can he maintain his attacking output against stronger opposition when used as a high left-back in a 4-2-3-1 or 4-3-3?
+- [ ] Does he defend the back post, the far side of switches, and transitions well enough for the club’s needs against big chances against?
+- [ ] Is his delivery from wide areas reliable enough under match pressure, beyond the 67th percentile cross figure?
+- [ ] Can he stay available across a heavier schedule than the 3 Premier League injury gameweeks recorded last year?
+- [ ] How does he respond tactically when asked to hold a deeper shape rather than push high as an attacking wingback?
 
 ## The numbers behind this report
 

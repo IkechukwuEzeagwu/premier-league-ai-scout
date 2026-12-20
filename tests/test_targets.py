@@ -46,7 +46,8 @@ def test_total_uses_horizon_weights_and_familiarity():
     t = total_score(c, CFG)
     assert t.tolist() == [95.0, 95.0]            # familiarity 0 costs its 5%
     c.loc[0, "performance"] = 0.0
-    assert total_score(c, CFG).iloc[0] == pytest.approx(95 - 0.95 * 45, abs=0.1)
+    perf_w = HORIZON_WEIGHTS["short_term"]["performance"] * 100
+    assert total_score(c, CFG).iloc[0] == pytest.approx(95 - 0.95 * perf_w, abs=0.1)
 
 
 def test_club_now_skips_ea_placeholders():

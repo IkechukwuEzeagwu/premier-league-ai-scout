@@ -40,6 +40,9 @@ def main(argv: list[str] | None = None) -> None:
         bt = run_backtest(u, cfg)
         backtest_figure(bt.stats, out_dir)
         print(f"wrote {write_backtest(bt, cfg, out_dir)}")
+        from .report import write_reweight
+        from .reweight import tune
+        print(f"wrote {write_reweight(tune(bt.rows), cfg, out_dir)}")
         return
     a = run_audit(u, cfg)
     print(f"wrote {write_audit(a, cfg, u.anchors, out_dir)}")

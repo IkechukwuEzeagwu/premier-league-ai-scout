@@ -1,43 +1,43 @@
 # Pedro Porro — RB · Wingback
 
-**Strong option** · ★★★★☆ now · ★★★★☆ potential (estimate) · short term · mid budget
+**Monitor** · ★★★★☆ now · ★★★★☆ potential (estimate) · short term · mid budget
 
 Spurs · age 27 · RB/RM · market value €35m (Transfermarkt, June 2026) · contract until June 2031 · 2796 min in Premier League 2025-26
 
-> Pedro Porro is a 27-year-old RB/RM who offers elite crossing, strong ball-winning and enough attacking output to upgrade the wingback slot in a 4-2-3-1 or 4-3-3.
+> Pedro Porro is a 27-year-old RB/RM wingback with strong crossing and tackling output, suited to a short-term upgrade at right-back.
 
-**Why he fits the need.** United need an upgrade starter at RB, and Porro’s 80.5 role score is well above Diogo Dalot’s 62.8. In 2025-26 he paired 98th-percentile accurate crosses with 90th-percentile tackles won, which fits a wingback role that must add both width and defensive action. His 4.0 stars now and 4.0 stars potential estimate also place him at a clear short-term level for the slot.
+**Why he fits the need.** United need a short-term upgrade at RB, and Porro’s role score of 80.5 is well above Diogo Dalot’s 62.8. He brings standout delivery from wide areas, with accurate crosses at the 98th percentile and tackles won at the 90th percentile in 2025-26, while also offering proven top-flight volume with 2796 minutes last season.
 
-**Role at United.** As a wingback in either a 4-2-3-1 or 4-3-3, he would be asked to provide the right-sided width, deliver early and accurate service, and still recover into defensive phases. His crossing volume and tackle success suggest he can play as an aggressive full-back who supports sustained pressure and then deals with transitions.
+**Role at United.** In a 4-2-3-1 or 4-3-3, he would play as the right-back who can advance high and provide width, cross early and often, and still contribute in defensive duels. His RB/RM profile suits a wingback role where the full-back is expected to support attacks and recover into the back line.
 
-**Compared with the current starter.** Compared with Diogo Dalot, Porro is higher in accurate crosses, xA, tackles won and recoveries, while dribbles are similar. His overall 80.5 role score is well above Dalot’s 62.8, so he projects as a clear upgrade in this slot.
+**Compared with the current starter.** Compared with Dalot, Porro grades higher overall on role score and is stronger in accurate crosses, xA, tackles won, and role fit for attacking output from right-back, while Dalot remains ahead in recoveries.
 
-**Horizon.** This is a short-term fit. At 27, with 2796 minutes in 2025-26 and a 4.0 stars now rating, he offers immediate level rather than a development bet. The 4.0 stars potential estimate suggests he is already close to his present ceiling, which suits the need for an upgrade starter.
+**Horizon.** This is a short-term fit rather than a long development project. At 27, with 2796 minutes in 2025-26 and a current 4.0-star rating, he is already at a ready-made stage for the role.
 
-**Budget.** The June 2026 market value is €35.0m, which sits in the mid budget tier of 20 to 50. That makes him financially aligned with the stated budget band, although the 4+ years on contract may still create a premium.
+**Budget.** His market value is EUR 35.0m, which sits inside the club’s mid budget tier of 20 to 50. The long contract until June 2031 may push the price up, but the listed value still places him within the relevant range.
 
 **Strengths**
 
-- Accurate crosses are at the 98th percentile, higher than the Europe top-5 average percentile of 86.
-- Tackles won are at the 90th percentile, higher than the Europe top-5 average percentile of 80.
-- xA is at the 75th percentile, which is higher than the current starter and gives usable attacking output from deep.
-- He played 2796 minutes in 2025-26, a proven volume at Premier League level.
+- Accurate crosses were at the 98th percentile and higher than the Europe top-5 average.
+- Tackles won were at the 90th percentile and higher than the Europe top-5 average.
+- He produced 2796 minutes in the Premier League last season, which is strong top-flight availability volume.
+- xA was at the 75th percentile and higher than the current starter, giving him useful final-ball threat from wide areas.
 
 **Concerns**
 
-- xA is lower than the Europe top-5 average percentile of 92, so his final-ball value is strong but not elite by this benchmark.
-- Dribbles are at the 64th percentile and lower than the Europe top-5 average percentile of 93, so he is not a standout ball-carrier for this role.
-- Recoveries are at the 68th percentile and lower than the Europe top-5 average percentile of 92, which raises a question over how much loose-ball work he adds.
-- The risk factor is 4+ years on contract, which points to a price premium.
+- xA was lower than the Europe top-5 average, so his chance creation is not top-tier by that benchmark.
+- Dribbles were lower than the Europe top-5 average, so he is not an elite ball-carrier for the role.
+- Recoveries were lower than both the current starter and the Europe top-5 average, which is a concern for rest-defence and transition protection.
+- The contract runs until June 2031, and the risk factor flags a price premium from a 4+ years on contract.
 
 ## Must verify live
 
-- [ ] Can he repeat the 2025-26 crossing level under United’s match demands and in different game states?
-- [ ] How reliable is his defensive positioning in transition, especially when the team loses the ball high up the pitch?
-- [ ] Does he have the fitness profile to handle a full season load after 7 Premier League injury gameweeks last year?
-- [ ] How well does he cope when pressed early and forced to defend the wide channel without cover?
-- [ ] Can he adapt cleanly to the exact full-back responsibilities in both a 4-2-3-1 and a 4-3-3?
-- [ ] What do live scouts see in his communication, concentration and response after mistakes?
+- [ ] How does he defend the back post and the far-side channel when the team is under sustained pressure?
+- [ ] Can he hold his attacking width and repeat sprints for a full season in a higher-possession team?
+- [ ] How reliable is his positioning when the right-sided centre-back steps out and the team must defend transitions?
+- [ ] What is his fitness record beyond the 7 Premier League injury gameweeks last year, and are there any recurring availability issues?
+- [ ] How well does he adapt to a more controlled build-up role if asked to stay deeper at times?
+- [ ] What do live scouts see in his communication and decision-making under pressure?
 
 ## The numbers behind this report
 
