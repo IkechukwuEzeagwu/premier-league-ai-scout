@@ -395,12 +395,15 @@ reports/manchester_united_{date}/        # as built (20 Dec 2026)
 ├── 04_reports/{slot}_{player}.md   # one report per grid player, with a must-verify checklist
 ├── 06_decision_sheet.md     # for the "coach": lead per need, cheaper / ready-now / later options,
 │                            # first questions for scouts, budget picture, decisions, limits
+├── 07_backtest.md           # backtest (as of summer 2024 and 2025) and Brighton check
+│                            # (+ 07_backtest_correlations.csv, 07_brighton_check.csv)
 └── figures/                 # static PNGs, embedded in the markdown above
     ├── 01_squad_vs_benchmarks.png   # best XI: starter + cover score against each role's 3/4/5-star levels
     ├── 02_needs.png                 # every slot ranked by need; briefed needs highlighted
     ├── 03_value_{slot}.png          # per need: role score vs market value (log), grid players highlighted,
     │                                # budget tiers and the current starter as reference lines
-    └── 04_profiles/{slot}_{player}.png  # per report: metric percentiles vs current starter vs Europe top-5 avg
+    ├── 04_profiles/{slot}_{player}.png  # per report: metric percentiles vs current starter vs Europe top-5 avg
+    └── 07_backtest_rho.png          # rank correlation of each ranking with what happened next
 ```
 
 The shadow squad lives in `03_targets.md` rather than a file of its own.
@@ -438,6 +441,41 @@ Example grid layout (for one need):
 | LLM faithfulness | Invented numbers caught by the fact checker (target: 0 in final output); a human rates usefulness from 1 to 5 |
 | Cost | Tokens and $ per full club dossier |
 
+
+### Stage 9 as built (20 Dec 2026): backtest and Brighton check
+
+`src/ai_scout/backtest.py`, report `07_backtest.md`, run with `python -m ai_scout backtest`.
+
+```
+FOR as_of IN [summer 2024, summer 2025]:
+    season  = the season that had just finished (2023-24, 2024-25)
+    stats   = FBref season table (configs/metric_map_fbref.yaml: closest FBref column per role metric;
+              proxies where FBref has no equivalent; no goalkeeping metrics -> GK roles left out)
+    value   = Transfermarkt market value on 1 July of as_of (player_valuations history)
+    rebuild Stage 2 + Stage 6 on that season: role scores, stars, potential, value, market index, risk
+        familiarity weight = 0 (EA ratings are 2026 data); style = role score (neutral);
+        risk without injuries or contracts; positions from FC 27 cards where found
+    FOR each outfield role of the formations, each horizon:
+        outcome = 2025-26 role score (production benchmark), still a regular, value change to June 2026
+        Spearman rho(total, outcome) with a player-resampling 95% interval
+        baselines: rho(past role score, outcome), rho(market value, outcome)
+    top 20% vs rest; rho of each component on its own
+
+Brighton check: every Brighton signing with a fee (June 2021 - Sept 2025, Transfermarkt transfers)
+    -> the season before the move -> visible if 900+ min in a top-5 league
+    -> rank in his best-fitting role, horizon and budget cell; "in grid" = top 3 of the cell
+```
+
+Results (see `07_backtest.md` for every number): the scout total ranks future role score better than chance in
+every horizon with enough players (ρ 0.23-0.32), and its top 20% stayed regulars and reached 3.5★ more often
+than the rest. But **the past role score alone ranks future level better (ρ 0.35-0.58)**, and market value alone
+is close behind: as weighted now, the extra components dilute the signal. Potential is the one component that
+also relates to later value growth; risk, without injury and contract data, adds nothing. No ranking forecasts
+market value changes. In the Brighton check only 6 of 35 paid signings were visible (900+ top-5 minutes the
+season before); 3 of the 6 would have been shortlisted (Estupiñán, Gruda, Coppola). Caicedo and most of the
+biggest fees came from leagues this data does not cover, so the clearest lesson is to widen the search, then
+re-weight. The weights in this run are unchanged; the report lists the suggested changes.
+
 ---
 
 ## 6. Build plan
@@ -452,7 +490,7 @@ Example grid layout (for one need):
 | 6 | Growth model (stars_potential), risk score, market-inefficiency index | v0 done (age-curve potential); learned growth model not yet |
 | 7 | 3 × 3 target grid + shadow squad | Done: `reports/manchester_united_2026-12-20/03_targets.md` |
 | 8 | LLM reports + fact checker | Done: `reports/manchester_united_2026-12-20/04_reports.md` |
-| 9 | Backtest + write-up | Decision sheet done (`06_decision_sheet.md`); backtest needs older seasons of advanced stats |
+| 9 | Backtest + write-up | Done: decision sheet (`06_decision_sheet.md`), backtest and Brighton check (`07_backtest.md`) |
 | 10 | *(Optional)* Streamlit app: choose a club, edit weights, regenerate | |
 
 ### Running it
@@ -465,6 +503,7 @@ python -m ai_scout needs --config configs/man_utd.yaml   # 01 + 02_needs.md and 
 python -m ai_scout targets --config configs/man_utd.yaml # 01 + 02 + 03_targets.md, 03_targets.json
 python -m ai_scout reports --config configs/man_utd.yaml # 01-03 + 04_reports.md (needs OPENAI_API_KEY; --no-llm for templates)
 python -m ai_scout decision --config configs/man_utd.yaml # everything above + 06_decision_sheet.md
+python -m ai_scout backtest --config configs/man_utd.yaml # 07_backtest.md (about a minute once the caches exist)
                                                            # (every stage also redraws its figures/ PNGs)
 pytest
 ```
@@ -480,6 +519,7 @@ Raw data stays in `data/raw/` and is never committed. The benchmark ↔ FC 27 li
 - No player from the club being scouted appears in its own target grid.
 - Every number in a final report appears in that report's payload.
 - Each figure writes a PNG at the file name the markdown links to (`tests/test_figures.py`, synthetic inputs).
+- Backtest helpers (`tests/test_backtest.py`): clubs are summed and rates recomputed, the price-adjusted outcome is a residual, signings are filtered and dated correctly.
 
 ## 8. Known limitations (stated in every report footer)
 

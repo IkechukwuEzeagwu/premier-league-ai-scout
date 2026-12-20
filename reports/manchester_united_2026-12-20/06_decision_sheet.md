@@ -128,4 +128,4 @@ Market values are Transfermarkt's from June 2026; fees are usually higher, more 
 
 - Star calibration (Premier League pool players, averaged over the 28 roles): 2% at 4.5-5★, 29% at 3.5-4★, 57% at 2-3★, 12% at 1-1.5★. The plan expected about 5% at the top, so the top of the scale is slightly strict, because 5★ is tied to the best five players in Europe.
 - Scouting reports: every number in the text is checked against the data. Of the 11 reports behind the names above: 11 fact-checked.
-- Not yet done: the backtest (run the scout as of 2024 and check who improved) and the Brighton check (would Caicedo have ranked highly in 2021?). Both need older seasons of the same advanced stats.
+- Backtest and Brighton check (the scout run as of summer 2024 and 2025, and as of the summer before each Brighton signing): `07_backtest.md`, built with `python -m ai_scout backtest`.

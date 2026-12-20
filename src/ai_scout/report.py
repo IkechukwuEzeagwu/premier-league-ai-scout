@@ -724,8 +724,8 @@ def render_decision(decisions: list, a, n, t, cfg: dict, calib: pd.DataFrame) ->
     L.append(f"- Scouting reports: every number in the text is checked against the data. Of the "
              f"{int(statuses.sum())} reports behind the names above: "
              f"{', '.join(f'{v} {k}' for k, v in statuses.items())}.")
-    L.append("- Not yet done: the backtest (run the scout as of 2024 and check who improved) and the Brighton check "
-             "(would Caicedo have ranked highly in 2021?). Both need older seasons of the same advanced stats.")
+    L.append("- Backtest and Brighton check (the scout run as of summer 2024 and 2025, and as of the summer before "
+             "each Brighton signing): `07_backtest.md`, built with `python -m ai_scout backtest`.")
     L.append("")
     return "\n".join(L)
 
@@ -738,4 +738,210 @@ def write_decision(decisions: list, a, n, t, cfg: dict, calib: pd.DataFrame, out
     out_dir.mkdir(parents=True, exist_ok=True)
     md = out_dir / "06_decision_sheet.md"
     md.write_text(render_decision(decisions, a, n, t, cfg, calib), encoding="utf-8")
+    return md
+
+
+# ================================================================== Stage 9: backtest
+HZ = {"short_term": "short term", "medium_term": "medium term", "long_term": "long term"}
+MIN_N = 30          # fewer players than this: the correlation is shown but not interpreted
+
+
+def _rho(r) -> str:
+    if pd.isna(r.rho):
+        return "–"
+    ci = f" ({r.lo:+.2f} to {r.hi:+.2f})" if pd.notna(r.lo) else ""
+    return f"{r.rho:+.2f}{ci}"
+
+
+def render_backtest(bt, cfg: dict) -> str:
+    from .backtest import OUTCOME_SEASON, OUTCOMES, PREDICTORS, season_label  # noqa: F401
+    st = bt.stats
+    L = ["# Backtest and Brighton check", ""]
+    L.append(f"Run on {pd.Timestamp(cfg['as_of_date']):%d %B %Y}. The question: if the scout had been run in an "
+             "earlier summer, with only the data available then, would the players it ranked highly have done "
+             "better afterwards than the players it ranked low?")
+    L.append("")
+    L.append("![Rank correlation between each ranking and what happened next, by as-of summer and horizon]"
+             "(figures/07_backtest_rho.png)")
+    L.append("")
+
+    # ---- findings, written from the numbers
+    L.append("## What it found")
+    L.append("")
+    big = st[st["n"] >= MIN_N]
+    sc = big[big["outcome"] == "out_score"].pivot_table(index=["as_of_year", "horizon"], columns="predictor",
+                                                         values="rho")
+    if not sc.empty:
+        beats = int((sc["total"] > sc["score"]).sum())
+        L.append(f"- **Future role score.** The scout total has a positive rank correlation with the {OUTCOME_SEASON} "
+                 f"role score in every horizon with at least {MIN_N} players (ρ {sc['total'].min():.2f} to "
+                 f"{sc['total'].max():.2f}). But the past role score on its own does better in "
+                 f"{len(sc) - beats} of {len(sc)} cases (ρ {sc['score'].min():.2f} to {sc['score'].max():.2f}). "
+                 "That is expected in part: the total deliberately trades some quality for age, price and risk. "
+                 "But it means that, as weighted now, the other components dilute the signal more than they add "
+                 "to it." + (f" Market value alone is close behind or level with the past score "
+                    f"(ρ {sc['log_value'].min():.2f} to {sc['log_value'].max():.2f}): prices already carry much "
+                    "of what the numbers know." if "log_value" in sc else ""))
+    pv = big[big["outcome"] == "out_score_vs_price"].pivot_table(index=["as_of_year", "horizon"],
+                                                                  columns="predictor", values="rho")
+    if not pv.empty:
+        L.append(f"- **Score relative to price** (did the player do better than his price suggested?). The total "
+                 f"ρ is {pv['total'].min():.2f} to {pv['total'].max():.2f}, the past score alone "
+                 f"{pv['score'].min():.2f} to {pv['score'].max():.2f}, the market value alone "
+                 f"{pv['log_value'].min():.2f} to {pv['log_value'].max():.2f}. The total is about as good as the "
+                 "score alone here, not better.")
+    vc = big[big["outcome"] == "out_value_change"].pivot_table(index=["as_of_year", "horizon"],
+                                                                columns="predictor", values="rho")
+    if not vc.empty:
+        L.append(f"- **Market value change.** Close to zero for every ranking (total ρ {vc['total'].min():.2f} to "
+                 f"{vc['total'].max():.2f}). None of them forecasts which players will rise in value.")
+    top = bt.top
+    t_short = top[(top["horizon"] == "short_term")].set_index(["as_of_year", "group"])
+    if len(t_short):
+        parts = []
+        for y in sorted(top["as_of_year"].unique()):
+            try:
+                a, b = t_short.loc[(y, "top 20%")], t_short.loc[(y, "rest")]
+            except KeyError:
+                continue
+            parts.append(f"as of {y}: {a.regular_2025_26:.0%} still top-5-league regulars vs {b.regular_2025_26:.0%}, "
+                         f"{a.share_3_5_stars_plus:.0%} at 3.5★ or better in {OUTCOME_SEASON} vs "
+                         f"{b.share_3_5_stars_plus:.0%}")
+        L.append("- **The top of the list does better.** Short-term targets in the top 20% of their role, against "
+                 "the rest: " + "; ".join(parts) + ".")
+    comp = bt.components
+    if not comp.empty:
+        m = comp.groupby("component")[["out_score", "out_score_vs_price", "out_value_change"]].mean()
+        L.append(f"- **Which parts of the total carry signal** (average over both as-of years): performance "
+                 f"ρ {m.at['performance', 'out_score']:.2f} with future score; potential (the age curve) "
+                 f"{m.at['potential', 'out_score']:.2f}, and the only component with some link to value growth "
+                 f"({m.at['potential', 'out_value_change']:.2f}); value {m.at['value', 'out_score']:.2f}; "
+                 f"market inefficiency {m.at['market_ineff', 'out_score']:.2f}; risk {m.at['risk', 'out_score']:.2f}. "
+                 "Value and market inefficiency only help against price, which is what they are for; risk, as "
+                 "built without injury and contract data, adds nothing.")
+    vis = bt.brighton[bt.brighton["visible"] == "yes"]
+    hidden_top = bt.brighton[(bt.brighton["visible"] != "yes")
+                             & bt.brighton["why"].str.startswith("not in the top-5", na=False)].nlargest(5, "fee_eur_m")
+    if len(bt.brighton):
+        in_grid = vis[vis["in_grid_top3"] == True]  # noqa: E712
+        L.append(f"- **Brighton check.** Of {len(bt.brighton)} Brighton signings with a fee (2021-2025 windows), "
+                 f"only {len(vis)} played 900+ minutes in a top-5 league the season before, so only they could be "
+                 f"ranked. {len(in_grid)} of those {len(vis)} would have been in the scout's top "
+                 f"{cfg.get('shortlist_per_cell', 3)} for their grid cell ("
+                 + (", ".join(in_grid["player"]) or "none") + ")."
+                 + (f" The biggest fees went to players the top-5-league data cannot see ("
+                    + ", ".join(f"{r.player} €{r.fee_eur_m:g}m" for r in hidden_top.itertuples())
+                    + "): extending the search to other leagues matters more than tuning the weights."
+                    if len(hidden_top) else ""))
+    L.append("")
+    L.append("**What to change, based on this.** Raise the weight of performance, and of potential in the "
+             "medium term, before trusting the composite over the raw role score; keep value and market "
+             "inefficiency for budget questions only; rebuild risk once injury and contract histories are linked; "
+             "and add data for the leagues Brighton buy from. These are suggestions for the next version: the "
+             "weights in this run are unchanged.")
+    L.append("")
+
+    # ---- how
+    L.append("## How it was run")
+    L.append("")
+    cov = bt.coverage
+    L.append("- **As-of runs.** " + "; ".join(
+        f"summer {y}: data from {c['season']}, {c['pool']} players with 900+ minutes, "
+        f"{c['candidate_rows']} player-role rows placed in a horizon" for y, c in cov.items()) + ".")
+    L.append(f"- **Roles.** The outfield roles of the club's formations: {', '.join(_title(r) for r in bt.roles)}. "
+             "Goalkeepers are left out: the older data has no goalkeeping metrics.")
+    L.append("- **Data then.** FBref season tables (Kaggle emrey3lmaz/top-5-league-football-player-stats-2017-2025, "
+             "CC0) and Transfermarkt market values on 1 July of the as-of year (player_valuations, CC0). FBref has "
+             "no Sofascore or Understat columns, so some metrics are proxies (" + ", ".join(bt.proxies)
+             + "; see `configs/metric_map_fbref.yaml`).")
+    L.append("- **Held neutral or removed.** EA's role ratings are 2026 data, so their weight is 0. Team style uses "
+             "the role score (no team weakness linked). Risk has no injury or contract history. Positions come "
+             "from the FC 27 cards (2026) where a player has one, otherwise from FBref's DF/MF/FW.")
+    L.append(f"- **Outcomes.** {OUTCOME_SEASON} role score in the same role, from the production benchmark (a different "
+             f"source: Sofascore and Understat); whether the player was still a top-5-league regular (900+ "
+             f"minutes); market value change to June 2026, log2(value then / value as of). Summer 2025 is only one "
+             "season before the outcome, summer 2024 two.")
+    L.append("- **Statistic.** Spearman's rank correlation within each horizon, with a 95% interval from "
+             "resampling players. A player can appear in several roles; the resampling keeps his rows together. "
+             f"Cells with fewer than {MIN_N} players are shown but not interpreted.")
+    L.append("")
+    L.append(_table(["As of", "Season", "Pool", "FC 27 position found", "Transfermarkt value found",
+                     "Outcome found", f"Regular in {OUTCOME_SEASON}"],
+                    [[str(y), c["season"], str(c["pool"]), f"{c['fc27_linked']:.0%}", f"{c['value_as_of']:.0%}",
+                      f"{c['outcome_found']:.0%}", f"{c['regular_2025_26']:.0%}"] for y, c in cov.items()]))
+    L.append("")
+    L.append("Players who left the top-5 leagues have no role score in the outcome season. The regular rate in "
+             "the table below shows how often that happened; the correlations use the players who stayed, "
+             "which favours rankings that prefer players who keep their place.")
+    L.append("")
+
+    # ---- full tables
+    L.append("## Rank correlations")
+    L.append("")
+    for oc, label in OUTCOMES.items():
+        L.append(f"### {label[0].upper() + label[1:]}")
+        L.append("")
+        d = st[st["outcome"] == oc]
+        rows = []
+        for (y, hz), g in d.groupby(["as_of_year", "horizon"], sort=True):
+            g = g.set_index("predictor")
+            n = int(g["n"].max())
+            rows.append([f"summer {y}", HZ[hz], str(n) + ("" if n >= MIN_N else " (too few)")]
+                        + [_rho(g.loc[p]) for p in PREDICTORS])
+        L.append(_table(["As of", "Horizon", "Players"] + list(PREDICTORS.values()), rows))
+        L.append("")
+    L.append("## Top 20% against the rest")
+    L.append("")
+    L.append(_table(["As of", "Horizon", "Group", "Players", f"Regular in {OUTCOME_SEASON}", "Mean role score",
+                     "3.5★ or better", "Median value change"],
+                    [[f"summer {r.as_of_year}", HZ[r.horizon], r.group, str(r.players), f"{r.regular_2025_26:.0%}",
+                      _fmt(r.mean_role_score_2025_26, 1), f"{r.share_3_5_stars_plus:.0%}",
+                      f"×{r.median_value_change_x:.2f}" if pd.notna(r.median_value_change_x) else "–"]
+                     for r in bt.top.itertuples()]))
+    L.append("")
+    L.append("## Each component on its own")
+    L.append("")
+    L.append(_table(["As of", "Component"] + list(OUTCOMES.values()),
+                    [[f"summer {r.as_of_year}", r.component] + [f"{getattr(r, oc):+.2f}" for oc in OUTCOMES]
+                     for r in bt.components.itertuples()]))
+    L.append("")
+
+    # ---- Brighton
+    L.append("## Brighton check")
+    L.append("")
+    L.append("Each Brighton signing with a transfer fee, scored as of the summer before he joined, in the role "
+             "that suits his position best (the most favourable role, so these ranks flatter the model a little). "
+             "*Rank in horizon* is among all players placed in the same horizon for that role; *rank in cell* is "
+             "within his budget tier as well; the grid keeps the top "
+             f"{cfg.get('shortlist_per_cell', 3)} of each cell.")
+    L.append("")
+    if len(vis):
+        L.append(_table(["Signed", "Player", "From", "Fee", "Role", "Age", "Stars then", "Value then", "Horizon",
+                         "Rank in horizon", "Rank in cell", "In grid", "Rank on score alone"],
+                        [[str(r.date), r.player, r["from"], f"€{r.fee_eur_m:g}m", _title(r.role), f"{r.age:.0f}",
+                          star_label(r.stars_now), f"€{r.value_eur_m:g}m" if pd.notna(r.value_eur_m) else "–",
+                          HZ.get(r.horizon, r.horizon),
+                          f"{int(r.rank_in_horizon)}/{int(r.of)}" if pd.notna(r.rank_in_horizon) else "–",
+                          f"{int(r.rank_in_cell)}/{int(r.cell_size)}" if pd.notna(r.rank_in_cell) else "–",
+                          "yes" if r.in_grid_top3 else "no", f"{int(r.rank_on_score_only)}/{int(r.of_role)}"]
+                         for _, r in vis.iterrows()]))
+        L.append("")
+    hidden = bt.brighton[bt.brighton["visible"] != "yes"]
+    if len(hidden):
+        L.append(f"Not visible to the model ({len(hidden)}): " + "; ".join(
+            f"{r.player} ({r['from']}, €{r.fee_eur_m:g}m: {r.why})" for _, r in hidden.iterrows()) + ".")
+        L.append("")
+    L.append("Caicedo joined from Independiente del Valle in February 2021, so he cannot be ranked from top-5-league "
+             "data at all. The plan asked whether the scout would have found him; the honest answer is that this "
+             "version could not have.")
+    L.append("")
+    return "\n".join(L)
+
+
+def write_backtest(bt, cfg: dict, out_dir: Path) -> Path:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    md = out_dir / "07_backtest.md"
+    md.write_text(render_backtest(bt, cfg), encoding="utf-8")
+    bt.stats.round(4).to_csv(out_dir / "07_backtest_correlations.csv", index=False)
+    bt.brighton.to_csv(out_dir / "07_brighton_check.csv", index=False)
     return md

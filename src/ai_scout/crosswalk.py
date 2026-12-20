@@ -117,7 +117,8 @@ def link_bench_to_fc27(bench: pd.DataFrame, fc: pd.DataFrame) -> pd.DataFrame:
         if not query or pd.isna(year):
             eaids.append(pd.NA); scores.append(np.nan); notes.append("no name or birth year")
             continue
-        cands = pd.concat([by_year[y] for y in (int(year) - 1, int(year), int(year) + 1) if y in by_year])
+        near = [by_year[y] for y in (int(year) - 1, int(year), int(year) + 1) if y in by_year]
+        cands = pd.concat(near) if near else pd.DataFrame()
         if cands.empty:
             eaids.append(pd.NA); scores.append(np.nan); notes.append("no candidate")
             continue

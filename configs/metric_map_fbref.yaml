@@ -1,0 +1,47 @@
+# Metric map for the BACKTEST only (src/ai_scout/backtest.py).
+#
+# Source: Kaggle emrey3lmaz/top-5-league-football-player-stats-2017-2025 (CC0),
+# FBref season tables for the top-5 leagues, 2017-18 to 2024-25, collected with soccerdata.
+#
+# The production benchmark (configs/metric_map.yaml) uses Sofascore and Understat
+# columns that this file does not have. Each role metric is mapped here to the
+# closest FBref column. Where FBref has no direct equivalent the mapping is a proxy,
+# marked "proxy" below; the backtest report lists them. Columns starting with "_"
+# are derived in backtest.load_history_season (rates recomputed after summing a
+# player's clubs).
+#
+# Goalkeeping metrics (goals prevented, saves, claims, runs out) are not in this
+# file, so goalkeeper roles are left out of the backtest.
+
+source_minutes:
+  fbref: "Playing Time_Min"
+
+metrics:
+  npxg:                     {col: Expected_npxG,        source: fbref, type: count}
+  xa:                       {col: Expected_xA,          source: fbref, type: count}
+  xg_chain:                 {col: SCA_SCA,              source: fbref, type: count}   # proxy: shot-creating actions
+  xg_buildup:               {col: Progression_PrgP,     source: fbref, type: count}   # proxy: progressive passes
+  key_passes:               {col: KP_,                  source: fbref, type: count}
+  big_chances_created:      {col: PPA_,                 source: fbref, type: count}   # proxy: passes into the penalty area
+  final_third_passes:       {col: "1/3_",               source: fbref, type: count}
+  long_balls_acc:           {col: Long_Cmp,             source: fbref, type: count}
+  long_ball_pct:            {col: _long_ball_pct,       source: fbref, type: pct}
+  pass_pct:                 {col: _pass_pct,            source: fbref, type: pct}
+  crosses_acc:              {col: CrsPA_,               source: fbref, type: count}   # proxy: crosses into the penalty area
+  dribbles:                 {col: Take-Ons_Succ,        source: fbref, type: count}
+  touches:                  {col: Touches_Touches,      source: fbref, type: count}
+  possession_lost:          {col: _possession_lost,     source: fbref, type: count}   # miscontrols + dispossessed
+  tackles_won:              {col: Tackles_TklW,         source: fbref, type: count}
+  interceptions:            {col: Int_,                 source: fbref, type: count}
+  recoveries:               {col: Performance_Recov,    source: fbref, type: count}
+  possession_won_att_third: {col: Tackles_Att 3rd,      source: fbref, type: count}   # proxy: tackles in the attacking third
+  clearances:               {col: Clr_,                 source: fbref, type: count}
+  blocks:                   {col: Blocks_Blocks,        source: fbref, type: count}
+  aerial_won:               {col: Aerial Duels_Won,     source: fbref, type: count}
+  aerial_win_pct:           {col: _aerial_win_pct,      source: fbref, type: pct}
+  ground_duels_won:         {col: Challenges_Tkl,       source: fbref, type: count}   # proxy: dribblers tackled
+  dribbled_past:            {col: Challenges_Lost,      source: fbref, type: count}
+  errors_to_shot:           {col: Err_,                 source: fbref, type: count}
+
+proxies: [xg_chain, xg_buildup, big_chances_created, crosses_acc, possession_lost, possession_won_att_third,
+          ground_duels_won]

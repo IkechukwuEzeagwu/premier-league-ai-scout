@@ -222,3 +222,20 @@ Checked 20 Dec 2026; files downloaded and inspected.
 - **Snapshot dates:** the squads are as of September-October 2026. Check moves since then against FPL Core `team_history` (Premier League) and the 2026-27 Kaggle file (other leagues).
 - **Licence and IP:** player names, ratings and roles belong to Electronic Arts. The uploaders describe their data as non-commercial and educational. This project uses it the same way and never commits the raw files.
 - **It is game data.** EA ratings are expert opinion built for a video game. The AI Scout uses them only for positions and role familiarity, never as performance evidence.
+
+---
+
+## 9. Backtest data (added 20 Dec 2026, files downloaded and inspected)
+
+Used only by the AI Scout backtest (`src/ai_scout/backtest.py`). Raw files stay in `data/raw/` and are never committed.
+
+| Dataset | Use | What the files actually contain |
+|---|---|---|
+| **emrey3lmaz/top-5-league-football-player-stats-2017-2025** (CC0; updated 18 Apr 2026) | Player stats "as of" summer 2024 (2023-24 season) and 2025 (2024-25), and the season before each Brighton signing | One semicolon-separated file, `Top5_League_Players_2017to2024_dataset.csv`: 22,929 rows × 178 columns, one row per player and club, seasons 2017-18 to 2024-25 (`season` = "2324" etc.) despite the file name. Collected from FBref with `soccerdata`. FBref standard, shooting, passing, pass types, GCA/SCA, defence, possession, playing time and misc tables (xG, npxG, xA, progressive passes and carries, long passes, take-ons, tackles, interceptions, recoveries, aerials, errors). **No goalkeeping tables and no Sofascore or Understat columns.** 2017-18 Serie A has 511 duplicated rows (dropped). All columns used are 100% filled for players with 900+ minutes in every season. |
+| **davidcariboo/player-scores**, `player_valuations.csv` (CC0) | Market value on the as-of date and in June 2026 | 656,301 valuations (player_id, date, value, club); nothing after 12 Jun 2026 |
+| **davidcariboo/player-scores**, `transfers.csv` (CC0) | Brighton signings and fees | 175,165 transfers (date, season, from/to club, fee, market value). Loans and loan returns appear with fee 0, so the Brighton check keeps moves with a fee only |
+
+Also checked and not used: hubertsidorowicz/football-players-stats-2024-2025 (FBref 2024-25 with the advanced columns that its 2025-26 version lost; covered by the file above) and abrarhossainhimself/understat-data-for-teams-players-2014-present (Premier League only).
+
+**Caveat:** FBref's metrics differ from the Sofascore/Understat metrics of the production benchmark, so the as-of role scores use proxies for seven metrics (listed in `configs/metric_map_fbref.yaml`). Outcomes are measured with the production metrics, which makes the test harder, not easier: any ranking has to survive a change of data source.
+

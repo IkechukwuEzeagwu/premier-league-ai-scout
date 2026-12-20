@@ -1,4 +1,4 @@
-"""Command line: python -m ai_scout {download,audit,needs,targets,reports,decision} --config configs/man_utd.yaml"""
+"""Command line: python -m ai_scout {download,audit,needs,targets,reports,decision,backtest} --config configs/man_utd.yaml"""
 
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ from .config import REPORTS, load_config
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(prog="ai_scout")
-    parser.add_argument("command", choices=["download", "audit", "needs", "targets", "reports", "decision"])
+    parser.add_argument("command", choices=["download", "audit", "needs", "targets", "reports", "decision", "backtest"])
     parser.add_argument("--config", default="configs/man_utd.yaml")
     parser.add_argument("--refresh-crosswalk", action="store_true",
                         help="rebuild the benchmark <-> FC 27 player links instead of using the cache")
@@ -31,9 +31,17 @@ def main(argv: list[str] | None = None) -> None:
 
     cfg = load_config(args.config)
     u = build_universe(cfg, refresh_crosswalk=args.refresh_crosswalk)
-    a = run_audit(u, cfg)
     slug = re.sub(r"[^a-z0-9]+", "_", cfg["club"].lower()).strip("_")
     out_dir = REPORTS / f"{slug}_{cfg['as_of_date']}"
+    if args.command == "backtest":
+        from .backtest import run_backtest
+        from .figures import backtest_figure
+        from .report import write_backtest
+        bt = run_backtest(u, cfg)
+        backtest_figure(bt.stats, out_dir)
+        print(f"wrote {write_backtest(bt, cfg, out_dir)}")
+        return
+    a = run_audit(u, cfg)
     print(f"wrote {write_audit(a, cfg, u.anchors, out_dir)}")
     from . import figures as figs
     figs.write_audit_figures(a, u.anchors, cfg, out_dir)

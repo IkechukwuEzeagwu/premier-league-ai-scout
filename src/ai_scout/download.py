@@ -27,12 +27,17 @@ KAGGLE_DATASETS = {
     "current_2026_27": "hubertsidorowicz/football-players-stats-2026-2027",
     "fc27_roles": "dahipoomjj/ea-fc-27-player-ratings-and-detailed-in-game-stats",
     "fc27_players": "mikedpad/ea-sports-fc27-player-ratings",
+    # FBref top-5-league seasons 2017-18 to 2024-25 (CC0), used only by the backtest
+    "history_2017_2025": "emrey3lmaz/top-5-league-football-player-stats-2017-2025",
 }
 
 # single files from Kaggle datasets: key -> (dataset ref, file name)
 KAGGLE_FILES = {
     # Transfermarkt (CC0). Snapshot current to early July 2026: contracts and market values.
     "transfermarkt": ("davidcariboo/player-scores", "players.csv"),
+    # market value history and transfers, used only by the backtest
+    "transfermarkt_valuations": ("davidcariboo/player-scores", "player_valuations.csv"),
+    "transfermarkt_transfers": ("davidcariboo/player-scores", "transfers.csv"),
 }
 
 FPL_CORE_BASE = "https://raw.githubusercontent.com/olbauday/FPL-Core-Insights/main/data"

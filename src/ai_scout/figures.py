@@ -318,3 +318,54 @@ def starter_scores(a, cfg: dict) -> dict:
     """slot -> current starter's role score in the main formation."""
     main = max(cfg["formations"], key=lambda f: cfg["formations"][f]["weight"])
     return dict(zip(a.lineups[main]["slot"], a.lineups[main]["starter_score"]))
+
+
+# ---------------------------------------------------------------- 07 backtest
+AQUA = "#00b894"                                # categorical slot 3
+
+
+def backtest_figure(stats: pd.DataFrame, out_dir: Path, min_n: int = 30) -> Path:
+    """Spearman rho with 95% intervals: scout total vs the two baselines, one panel per outcome."""
+    from .backtest import OUTCOMES, PREDICTORS
+    hz_label = {"short_term": "short term", "medium_term": "medium term", "long_term": "long term"}
+    keep = stats.groupby(["as_of_year", "horizon"])["n"].transform("max") >= min_n
+    d = stats[keep]
+    cells = d[["as_of_year", "horizon"]].drop_duplicates().sort_values(
+        ["as_of_year", "horizon"], key=lambda s: s.map({"short_term": 0, "medium_term": 1, "long_term": 2})
+        if s.name == "horizon" else s)
+    cells = list(cells.itertuples(index=False))
+    colours = {"total": BLUE, "score": ORANGE, "log_value": AQUA}
+    offs = {"total": 0.22, "score": 0.0, "log_value": -0.22}
+    fig, axes = plt.subplots(1, len(OUTCOMES), figsize=(10, 0.62 * len(cells) + 2.0), sharey=True)
+    fig.subplots_adjust(left=0.2, right=0.98, top=1 - 1.25 / fig.get_figheight(),
+                        bottom=0.75 / fig.get_figheight(), wspace=0.12)
+    for ax, (oc, label) in zip(axes, OUTCOMES.items()):
+        for k, cell in enumerate(cells):
+            y = len(cells) - 1 - k
+            g = d[(d["outcome"] == oc) & (d["as_of_year"] == cell.as_of_year) & (d["horizon"] == cell.horizon)]
+            for pr in PREDICTORS:
+                r = g[g["predictor"] == pr]
+                if r.empty or pd.isna(r["rho"].iloc[0]):
+                    continue
+                yy = y + offs[pr]
+                ax.plot([r["lo"].iloc[0], r["hi"].iloc[0]], [yy, yy], color=colours[pr], linewidth=2,
+                        alpha=0.45, solid_capstyle="round", zorder=2)
+                ax.scatter(r["rho"].iloc[0], yy, s=40, color=colours[pr], edgecolors=SURFACE, linewidths=1.2,
+                           zorder=3)
+        ax.axvline(0, color=INK2, linewidth=1.5, linestyle=(0, (6, 4)), zorder=1)
+        ax.set_xlim(-0.5, 0.9)
+        ax.set_xticks([-0.4, 0, 0.4, 0.8])
+        ax.set_ylim(-0.6, len(cells) - 0.4)
+        ax.set_title(label[0].upper() + label[1:], fontsize=9, color=INK, loc="left", pad=6)
+        ax.set_xlabel("Spearman ρ")
+        _clean(ax)
+    axes[0].set_yticks(range(len(cells)))
+    axes[0].set_yticklabels([f"summer {c.as_of_year} · {hz_label[c.horizon]}" for c in cells[::-1]])
+    axes[0].legend(handles=[Line2D([], [], marker="o", linestyle="", markersize=7, color=colours[p], label=lab)
+                            for p, lab in PREDICTORS.items()],
+                   loc="lower left", bbox_to_anchor=(-0.45, 1.09), ncol=3, frameon=False, fontsize=8,
+                   handletextpad=0.3, columnspacing=1.2)
+    _header(fig, "Backtest: did the scout's ranking predict what happened next?",
+            f"Rank correlation, 95% interval as a line. 0 = no better than chance. Horizons with fewer than "
+            f"{min_n} players are left out (long term).")
+    return _save(fig, out_dir / FIG_DIR / "07_backtest_rho.png")
