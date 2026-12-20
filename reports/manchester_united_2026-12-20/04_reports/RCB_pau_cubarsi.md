@@ -40,6 +40,8 @@ FC Barcelona · age 19 · CB · market value €80m (Transfermarkt, June 2026) �
 
 ## The numbers behind this report
 
+![Pau Cubarsí: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_pau_cubarsi.png)
+
 | Metric | Weight | Pau Cubarsí | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 99 | 67 | 83 |

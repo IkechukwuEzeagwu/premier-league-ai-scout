@@ -41,6 +41,8 @@ Borussia Dortmund · age 29 · RB/LB/RM/LM · market value €25m (Transfermarkt
 
 ## The numbers behind this report
 
+![Julian Ryerson: percentile on each role metric against Diogo Dalot and the Europe top-5 average](../figures/04_profiles/RB_julian_ryerson.png)
+
 | Metric | Weight | Julian Ryerson | Diogo Dalot | Europe top-5 avg |
 |---|---|---|---|---|
 | accurate crosses | 25% | 99 | 62 | 86 |

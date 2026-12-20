@@ -41,6 +41,8 @@ Aston Villa · age 24 · LB/LM · market value €30m (Transfermarkt, June 2026)
 
 ## The numbers behind this report
 
+![Ian Maatsen: percentile on each role metric against Patrick Dorgu and the Europe top-5 average](../figures/04_profiles/LB_ian_maatsen.png)
+
 | Metric | Weight | Ian Maatsen | Patrick Dorgu | Europe top-5 avg |
 |---|---|---|---|---|
 | xA | 25% | 80 | 93 | 98 |

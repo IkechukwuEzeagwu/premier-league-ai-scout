@@ -39,6 +39,8 @@ Fulham · age 25 · CB · market value €20m (Transfermarkt, June 2026) · cont
 
 ## The numbers behind this report
 
+![David Affengruber: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_david_affengruber.png)
+
 | Metric | Weight | David Affengruber | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 68 | 98 | 94 |

@@ -41,6 +41,8 @@ Real Sociedad · age 20 · CB · market value €25m (Transfermarkt, June 2026) 
 
 ## The numbers behind this report
 
+![Jon Martin: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_jon_martin.png)
+
 | Metric | Weight | Jon Martin | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 91 | 98 | 94 |

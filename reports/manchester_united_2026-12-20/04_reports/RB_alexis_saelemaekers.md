@@ -41,6 +41,8 @@ Milan · age 27 · RB/RM · market value €20m (Transfermarkt, June 2026) · co
 
 ## The numbers behind this report
 
+![Alexis Saelemaekers: percentile on each role metric against Diogo Dalot and the Europe top-5 average](../figures/04_profiles/RB_alexis_saelemaekers.png)
+
 | Metric | Weight | Alexis Saelemaekers | Diogo Dalot | Europe top-5 avg |
 |---|---|---|---|---|
 | accurate crosses | 25% | 69 | 62 | 86 |

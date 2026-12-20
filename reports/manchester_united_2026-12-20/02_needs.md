@@ -14,6 +14,8 @@ Brighton's recruitment starts from a positional need agreed with the coach, not 
 
 ## Scouting briefs (top needs)
 
+![All slots ranked by need score; the briefed needs are highlighted](figures/02_needs.png)
+
 1. **LCB · Defender** — ⏳ plan succession (need 0.44; 4-2-3-1, 4-3-3). Current starter: Harry Maguire ★★★½☆. Search horizons: long term, medium term; minimum target level ★★★½☆. Why: starter 63 vs PL top-5 average 73; starter Harry Maguire: age 33, contract to Jun 2027. Team-style reasons: xG against, set-piece xG against, big chances against.
 2. **GK · Ball Playing Keeper** — ➕ add depth (need 0.34; 4-2-3-1, 4-3-3). Current starter: Senne Lammens ★★★½☆. Search horizons: medium term, short term; minimum target level ★★★☆☆. Why: starter 49 vs PL top-5 average 60; cover Karl Darlow: age 36. Team-style reasons: set-piece xG against.
 3. **RB · Wingback** — ⬆️ upgrade starter (need 0.34; 4-2-3-1, 4-3-3). Current starter: Diogo Dalot ★★★☆☆. Search horizons: short term, medium term; minimum target level ★★★½☆. Why: starter 63 vs PL top-5 average 84. Team-style reasons: big chances against.

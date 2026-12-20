@@ -40,6 +40,8 @@ VfB Stuttgart · age 29 · LB/LM · market value €18m (Transfermarkt, June 202
 
 ## The numbers behind this report
 
+![Maximilian Mittelstädt: percentile on each role metric against Patrick Dorgu and the Europe top-5 average](../figures/04_profiles/LB_maximilian_mittelstadt.png)
+
 | Metric | Weight | Maximilian Mittelstädt | Patrick Dorgu | Europe top-5 avg |
 |---|---|---|---|---|
 | xA | 25% | 94 | 93 | 98 |

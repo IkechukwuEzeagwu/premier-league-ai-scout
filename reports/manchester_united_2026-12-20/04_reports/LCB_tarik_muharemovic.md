@@ -41,6 +41,8 @@ Leeds United · age 23 · CB · market value €25m (Transfermarkt, June 2026) �
 
 ## The numbers behind this report
 
+![Tarik Muharemovic: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_tarik_muharemovic.png)
+
 | Metric | Weight | Tarik Muharemovic | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 83 | 98 | 94 |

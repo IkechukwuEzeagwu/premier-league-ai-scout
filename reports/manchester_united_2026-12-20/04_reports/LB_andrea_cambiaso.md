@@ -40,6 +40,8 @@ Juventus FC · age 26 · LB/RB/RM/LM · market value €20m (Transfermarkt, June
 
 ## The numbers behind this report
 
+![Andrea Cambiaso: percentile on each role metric against Patrick Dorgu and the Europe top-5 average](../figures/04_profiles/LB_andrea_cambiaso.png)
+
 | Metric | Weight | Andrea Cambiaso | Patrick Dorgu | Europe top-5 avg |
 |---|---|---|---|---|
 | xA | 25% | 94 | 93 | 98 |

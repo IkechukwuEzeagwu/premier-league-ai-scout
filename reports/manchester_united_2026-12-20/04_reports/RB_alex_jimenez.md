@@ -41,6 +41,8 @@ ACF Fiorentina · age 21 · RB/RM · market value €22m (Transfermarkt, June 20
 
 ## The numbers behind this report
 
+![Álex Jiménez: percentile on each role metric against Diogo Dalot and the Europe top-5 average](../figures/04_profiles/RB_alex_jimenez.png)
+
 | Metric | Weight | Álex Jiménez | Diogo Dalot | Europe top-5 avg |
 |---|---|---|---|---|
 | accurate crosses | 25% | 47 | 62 | 86 |

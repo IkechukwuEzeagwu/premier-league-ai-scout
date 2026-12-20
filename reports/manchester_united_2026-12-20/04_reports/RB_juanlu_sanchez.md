@@ -39,6 +39,8 @@ AFC Bournemouth · age 23 · RB/RM/RW · market value €10m (Transfermarkt, Jun
 
 ## The numbers behind this report
 
+![Juanlu Sánchez: percentile on each role metric against Diogo Dalot and the Europe top-5 average](../figures/04_profiles/RB_juanlu_sanchez.png)
+
 | Metric | Weight | Juanlu Sánchez | Diogo Dalot | Europe top-5 avg |
 |---|---|---|---|---|
 | accurate crosses | 25% | 79 | 62 | 86 |

@@ -39,6 +39,8 @@ Rayo Vallecano · age 28 · RB/RM/RW · market value €18m (Transfermarkt, June
 
 ## The numbers behind this report
 
+![Andrei Ratiu: percentile on each role metric against Diogo Dalot and the Europe top-5 average](../figures/04_profiles/RB_andrei_ratiu.png)
+
 | Metric | Weight | Andrei Ratiu | Diogo Dalot | Europe top-5 avg |
 |---|---|---|---|---|
 | accurate crosses | 25% | 77 | 62 | 86 |

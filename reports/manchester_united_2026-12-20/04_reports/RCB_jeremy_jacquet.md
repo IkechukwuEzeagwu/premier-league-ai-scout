@@ -42,6 +42,8 @@ Liverpool · age 21 · CB · market value €55m (Transfermarkt, June 2026) · c
 
 ## The numbers behind this report
 
+![Jérémy Jacquet: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_jeremy_jacquet.png)
+
 | Metric | Weight | Jérémy Jacquet | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 76 | 67 | 83 |

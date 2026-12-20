@@ -40,6 +40,8 @@ RC Lens · age 30 · LB/LM · market value €8m (Transfermarkt, June 2026) · c
 
 ## The numbers behind this report
 
+![Matthieu Udol: percentile on each role metric against Patrick Dorgu and the Europe top-5 average](../figures/04_profiles/LB_matthieu_udol.png)
+
 | Metric | Weight | Matthieu Udol | Patrick Dorgu | Europe top-5 avg |
 |---|---|---|---|---|
 | xA | 25% | 99 | 93 | 98 |

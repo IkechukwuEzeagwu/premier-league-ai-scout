@@ -41,6 +41,8 @@ Chelsea · age 21 · GK · market value €25m (Transfermarkt, June 2026) · con
 
 ## The numbers behind this report
 
+![Mike Penders: percentile on each role metric against Senne Lammens and the Europe top-5 average](../figures/04_profiles/GK_mike_penders.png)
+
 | Metric | Weight | Mike Penders | Senne Lammens | Europe top-5 avg |
 |---|---|---|---|---|
 | goals prevented | 35% | 58 | 79 | 90 |

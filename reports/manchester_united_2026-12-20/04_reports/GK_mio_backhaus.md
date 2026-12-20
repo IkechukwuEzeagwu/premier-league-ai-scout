@@ -40,6 +40,8 @@ SC Freiburg · age 22 · GK · market value €15m (Transfermarkt, June 2026) ·
 
 ## The numbers behind this report
 
+![Mio Backhaus: percentile on each role metric against Senne Lammens and the Europe top-5 average](../figures/04_profiles/GK_mio_backhaus.png)
+
 | Metric | Weight | Mio Backhaus | Senne Lammens | Europe top-5 avg |
 |---|---|---|---|---|
 | goals prevented | 35% | 66 | 79 | 90 |

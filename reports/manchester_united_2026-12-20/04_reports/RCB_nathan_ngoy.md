@@ -40,6 +40,8 @@ LOSC · age 23 · CB · market value €25m (Transfermarkt, June 2026) · contra
 
 ## The numbers behind this report
 
+![Nathan Ngoy: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_nathan_ngoy.png)
+
 | Metric | Weight | Nathan Ngoy | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 90 | 67 | 83 |

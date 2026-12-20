@@ -41,6 +41,8 @@ Beşiktaş · age 30 · GK · market value €12m (Transfermarkt, June 2026) · 
 
 ## The numbers behind this report
 
+![Alexander Nübel: percentile on each role metric against Senne Lammens and the Europe top-5 average](../figures/04_profiles/GK_alexander_nubel.png)
+
 | Metric | Weight | Alexander Nübel | Senne Lammens | Europe top-5 avg |
 |---|---|---|---|---|
 | goals prevented | 35% | 98 | 79 | 90 |

@@ -41,6 +41,8 @@ Juventus FC · age 29 · CB · market value €35m (Transfermarkt, June 2026) ·
 
 ## The numbers behind this report
 
+![Gleison Bremer: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_gleison_bremer.png)
+
 | Metric | Weight | Gleison Bremer | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 72 | 67 | 83 |

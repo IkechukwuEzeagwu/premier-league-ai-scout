@@ -42,6 +42,8 @@ Coventry City · age 23 · CB/RB · market value €10m (Transfermarkt, June 202
 
 ## The numbers behind this report
 
+![Aurele Amenda: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_aurele_amenda.png)
+
 | Metric | Weight | Aurele Amenda | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 52 | 67 | 83 |

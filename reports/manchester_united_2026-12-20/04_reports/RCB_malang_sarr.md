@@ -41,6 +41,8 @@ Neom SC · age 27 · CB · market value €20m (Transfermarkt, June 2026) · con
 
 ## The numbers behind this report
 
+![Malang Sarr: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_malang_sarr.png)
+
 | Metric | Weight | Malang Sarr | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 64 | 67 | 83 |

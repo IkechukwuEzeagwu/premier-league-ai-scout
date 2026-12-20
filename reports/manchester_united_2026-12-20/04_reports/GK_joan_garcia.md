@@ -41,6 +41,8 @@ FC Barcelona · age 25 · GK · market value €45m (Transfermarkt, June 2026) �
 
 ## The numbers behind this report
 
+![Joan García: percentile on each role metric against Senne Lammens and the Europe top-5 average](../figures/04_profiles/GK_joan_garcia.png)
+
 | Metric | Weight | Joan García | Senne Lammens | Europe top-5 avg |
 |---|---|---|---|---|
 | goals prevented | 35% | 97 | 79 | 90 |

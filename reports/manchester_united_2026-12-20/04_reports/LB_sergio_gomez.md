@@ -40,6 +40,8 @@ Real Sociedad · age 26 · LB/CM/LM · market value €15m (Transfermarkt, June 
 
 ## The numbers behind this report
 
+![Sergio Gómez: percentile on each role metric against Patrick Dorgu and the Europe top-5 average](../figures/04_profiles/LB_sergio_gomez.png)
+
 | Metric | Weight | Sergio Gómez | Patrick Dorgu | Europe top-5 avg |
 |---|---|---|---|---|
 | xA | 25% | 96 | 93 | 98 |

@@ -41,6 +41,8 @@ OL · age 30 · CB · market value €15m (Transfermarkt, June 2026) · contract
 
 ## The numbers behind this report
 
+![Moussa Niakhate: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_moussa_niakhate.png)
+
 | Metric | Weight | Moussa Niakhate | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 78 | 67 | 83 |

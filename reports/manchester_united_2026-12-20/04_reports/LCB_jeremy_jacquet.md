@@ -40,6 +40,8 @@ Liverpool · age 21 · CB · market value €55m (Transfermarkt, June 2026) · c
 
 ## The numbers behind this report
 
+![Jérémy Jacquet: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_jeremy_jacquet.png)
+
 | Metric | Weight | Jérémy Jacquet | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 99 | 98 | 94 |

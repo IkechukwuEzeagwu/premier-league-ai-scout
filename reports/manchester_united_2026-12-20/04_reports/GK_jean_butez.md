@@ -41,6 +41,8 @@ Como 1907 · age 31 · GK · market value €8m (Transfermarkt, June 2026) · co
 
 ## The numbers behind this report
 
+![Jean Butez: percentile on each role metric against Senne Lammens and the Europe top-5 average](../figures/04_profiles/GK_jean_butez.png)
+
 | Metric | Weight | Jean Butez | Senne Lammens | Europe top-5 avg |
 |---|---|---|---|---|
 | goals prevented | 35% | 69 | 79 | 90 |

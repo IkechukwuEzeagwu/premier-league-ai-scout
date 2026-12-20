@@ -40,6 +40,8 @@ AFC Bournemouth · age 24 · CB/RB · market value €23m (Transfermarkt, June 2
 
 ## The numbers behind this report
 
+![James Hill: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_james_hill.png)
+
 | Metric | Weight | James Hill | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 84 | 98 | 94 |

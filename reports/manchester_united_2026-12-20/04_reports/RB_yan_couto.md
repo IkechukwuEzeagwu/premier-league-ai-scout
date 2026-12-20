@@ -41,6 +41,8 @@ Como 1907 · age 24 · RB/RM/RW · market value €17m (Transfermarkt, June 2026
 
 ## The numbers behind this report
 
+![Yan Couto: percentile on each role metric against Diogo Dalot and the Europe top-5 average](../figures/04_profiles/RB_yan_couto.png)
+
 | Metric | Weight | Yan Couto | Diogo Dalot | Europe top-5 avg |
 |---|---|---|---|---|
 | accurate crosses | 25% | 87 | 62 | 86 |

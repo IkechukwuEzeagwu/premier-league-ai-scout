@@ -41,6 +41,8 @@ M'gladbach · age 29 · GK · market value €8m (Transfermarkt, June 2026) · c
 
 ## The numbers behind this report
 
+![Moritz Nicolas: percentile on each role metric against Senne Lammens and the Europe top-5 average](../figures/04_profiles/GK_moritz_nicolas.png)
+
 | Metric | Weight | Moritz Nicolas | Senne Lammens | Europe top-5 avg |
 |---|---|---|---|---|
 | goals prevented | 35% | 95 | 79 | 90 |

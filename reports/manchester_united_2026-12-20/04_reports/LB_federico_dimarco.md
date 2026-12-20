@@ -40,6 +40,8 @@ Inter · age 29 · LB/LM · market value €50m (Transfermarkt, June 2026) · co
 
 ## The numbers behind this report
 
+![Federico Dimarco: percentile on each role metric against Patrick Dorgu and the Europe top-5 average](../figures/04_profiles/LB_federico_dimarco.png)
+
 | Metric | Weight | Federico Dimarco | Patrick Dorgu | Europe top-5 avg |
 |---|---|---|---|---|
 | xA | 25% | 100 | 93 | 98 |

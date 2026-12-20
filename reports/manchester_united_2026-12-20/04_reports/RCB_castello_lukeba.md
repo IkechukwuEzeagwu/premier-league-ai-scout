@@ -40,6 +40,8 @@ RB Leipzig · age 24 · CB/LB · market value €50m (Transfermarkt, June 2026) 
 
 ## The numbers behind this report
 
+![Castello Lukeba: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_castello_lukeba.png)
+
 | Metric | Weight | Castello Lukeba | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 78 | 67 | 83 |

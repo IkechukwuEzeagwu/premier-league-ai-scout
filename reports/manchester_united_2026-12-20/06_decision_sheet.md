@@ -8,6 +8,8 @@ Best XI in the 4-2-3-1: 2 🟢 slots at Premier League top-5 level with cover, 9
 
 Team numbers this season point at the defence: xG against ranked 19th of 20, set-piece xG against ranked 18th of 20, big chances against ranked 20th of 20.
 
+![Best 4-2-3-1 XI against the role benchmarks](figures/01_squad_vs_benchmarks.png)
+
 Details: `01_squad_audit.md`, `02_needs.md`.
 
 ## 2. Needs and leads
@@ -29,6 +31,8 @@ For each need: the lead to scout first, then alternatives that answer a differen
 - **Risk flags on the lead:** no Premier League experience in 2025-26.
 - Full grid (18 shortlisted for this need): `03_targets.md`.
 
+![LCB: role score against market value, target grid highlighted](figures/03_value_LCB.png)
+
 ### 2. GK · Ball Playing Keeper — add depth
 
 *Why:* starter 49 vs PL top-5 average 60; cover Karl Darlow: age 36. Team weaknesses linked to this role: set-piece xG against.
@@ -43,6 +47,8 @@ For each need: the lead to scout first, then alternatives that answer a differen
 - **Risk flags on the lead:** no Premier League experience in 2025-26; 4+ years on contract (price premium).
 - Full grid (10 shortlisted for this need): `03_targets.md`.
 
+![GK: role score against market value, target grid highlighted](figures/03_value_GK.png)
+
 ### 3. RB · Wingback — upgrade starter
 
 *Why:* starter 63 vs PL top-5 average 84. Team weaknesses linked to this role: big chances against.
@@ -55,6 +61,8 @@ For each need: the lead to scout first, then alternatives that answer a differen
   - [ ] Is his crossing volume and accuracy reliable enough in a higher-tempo team than Rayo Vallecano?
 - **Risk flags on the lead:** no Premier League experience in 2025-26.
 - Full grid (9 shortlisted for this need): `03_targets.md`.
+
+![RB: role score against market value, target grid highlighted](figures/03_value_RB.png)
 
 ### 4. RCB · Ball Playing Defender — plan succession
 
@@ -71,6 +79,8 @@ For each need: the lead to scout first, then alternatives that answer a differen
 - **Risk flags on the lead:** no Premier League experience in 2025-26.
 - Full grid (18 shortlisted for this need): `03_targets.md`.
 
+![RCB: role score against market value, target grid highlighted](figures/03_value_RCB.png)
+
 ### 5. LB · Attacking Wingback — plan succession
 
 *Why:* starter 84 vs PL top-5 average 87; starter Patrick Dorgu: injured in 16 gameweeks of the last year; cover Luke Shaw: age 31, contract to Jun 2027. Team weaknesses linked to this role: big chances against.
@@ -84,6 +94,8 @@ For each need: the lead to scout first, then alternatives that answer a differen
   - [ ] Can he repeat his dribbling threat against stronger wide defenders and more aggressive pressing?
 - **Risk flags on the lead:** no Premier League experience in 2025-26.
 - Full grid (13 shortlisted for this need): `03_targets.md`.
+
+![LB: role score against market value, target grid highlighted](figures/03_value_LB.png)
 
 ## 3. Budget picture
 

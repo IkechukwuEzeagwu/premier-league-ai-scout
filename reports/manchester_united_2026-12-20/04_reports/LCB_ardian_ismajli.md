@@ -40,6 +40,8 @@ Torino FC · age 30 · CB · market value €5m (Transfermarkt, June 2026) · co
 
 ## The numbers behind this report
 
+![Ardian Ismajli: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_ardian_ismajli.png)
+
 | Metric | Weight | Ardian Ismajli | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 96 | 98 | 94 |

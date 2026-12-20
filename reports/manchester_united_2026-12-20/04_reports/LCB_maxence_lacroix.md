@@ -41,6 +41,8 @@ Chelsea · age 26 · CB · market value €50m (Transfermarkt, June 2026) · con
 
 ## The numbers behind this report
 
+![Maxence Lacroix: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_maxence_lacroix.png)
+
 | Metric | Weight | Maxence Lacroix | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 69 | 98 | 94 |

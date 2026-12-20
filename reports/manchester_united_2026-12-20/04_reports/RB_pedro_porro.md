@@ -41,6 +41,8 @@ Spurs · age 27 · RB/RM · market value €35m (Transfermarkt, June 2026) · co
 
 ## The numbers behind this report
 
+![Pedro Porro: percentile on each role metric against Diogo Dalot and the Europe top-5 average](../figures/04_profiles/RB_pedro_porro.png)
+
 | Metric | Weight | Pedro Porro | Diogo Dalot | Europe top-5 avg |
 |---|---|---|---|---|
 | accurate crosses | 25% | 98 | 62 | 86 |

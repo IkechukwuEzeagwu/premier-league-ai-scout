@@ -41,6 +41,8 @@ Real Madrid · age 21 · CB · market value €60m (Transfermarkt, June 2026) ·
 
 ## The numbers behind this report
 
+![Dean Huijsen: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_dean_huijsen.png)
+
 | Metric | Weight | Dean Huijsen | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 74 | 67 | 83 |

@@ -41,6 +41,8 @@ Paris FC · age 26 · CB · market value €9m (Transfermarkt, June 2026) · con
 
 ## The numbers behind this report
 
+![Moustapha Mbow: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_moustapha_mbow.png)
+
 | Metric | Weight | Moustapha Mbow | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 92 | 67 | 83 |

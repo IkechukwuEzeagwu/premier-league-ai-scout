@@ -41,6 +41,8 @@ FC Bayern München · age 23 · GK · market value €18m (Transfermarkt, June 2
 
 ## The numbers behind this report
 
+![Jonas Urbig: percentile on each role metric against Senne Lammens and the Europe top-5 average](../figures/04_profiles/GK_jonas_urbig.png)
+
 | Metric | Weight | Jonas Urbig | Senne Lammens | Europe top-5 avg |
 |---|---|---|---|---|
 | goals prevented | 35% | 93 | 79 | 90 |

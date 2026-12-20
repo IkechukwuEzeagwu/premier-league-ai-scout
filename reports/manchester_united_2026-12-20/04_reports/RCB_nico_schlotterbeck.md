@@ -41,6 +41,8 @@ Borussia Dortmund · age 27 · CB · market value €55m (Transfermarkt, June 20
 
 ## The numbers behind this report
 
+![Nico Schlotterbeck: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_nico_schlotterbeck.png)
+
 | Metric | Weight | Nico Schlotterbeck | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 60 | 67 | 83 |

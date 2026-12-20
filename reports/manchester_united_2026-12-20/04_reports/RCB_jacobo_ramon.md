@@ -40,6 +40,8 @@ Como 1907 · age 21 · CB · market value €30m (Transfermarkt, June 2026) · c
 
 ## The numbers behind this report
 
+![Jacobo Ramón: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_jacobo_ramon.png)
+
 | Metric | Weight | Jacobo Ramón | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 91 | 67 | 83 |

@@ -40,6 +40,8 @@ Brighton · age 19 · CB · market value €60m (Transfermarkt, June 2026) · co
 
 ## The numbers behind this report
 
+![Luka Vušković: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_luka_vuskovic.png)
+
 | Metric | Weight | Luka Vušković | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 99 | 98 | 94 |

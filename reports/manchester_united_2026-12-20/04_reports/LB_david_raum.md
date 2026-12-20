@@ -41,6 +41,8 @@ RB Leipzig · age 28 · LB/LM/LW · market value €25m (Transfermarkt, June 202
 
 ## The numbers behind this report
 
+![David Raum: percentile on each role metric against Patrick Dorgu and the Europe top-5 average](../figures/04_profiles/LB_david_raum.png)
+
 | Metric | Weight | David Raum | Patrick Dorgu | Europe top-5 avg |
 |---|---|---|---|---|
 | xA | 25% | 99 | 93 | 98 |

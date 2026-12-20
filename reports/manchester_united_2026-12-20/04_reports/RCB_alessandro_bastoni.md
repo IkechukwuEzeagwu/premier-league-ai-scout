@@ -42,6 +42,8 @@ Inter · age 27 · CB · market value €65m (Transfermarkt, June 2026) · contr
 
 ## The numbers behind this report
 
+![Alessandro Bastoni: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_alessandro_bastoni.png)
+
 | Metric | Weight | Alessandro Bastoni | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 52 | 67 | 83 |

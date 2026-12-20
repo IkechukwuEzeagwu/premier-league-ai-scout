@@ -8,6 +8,8 @@ These ratings measure output in one role, from event data. They do not cover fit
 
 ## Summary: best XI per formation
 
+![Best XI: each starter's and best cover's role score against the 3, 4 and 5 star benchmarks of the role](figures/01_squad_vs_benchmarks.png)
+
 🔴 starter below a typical PL starter · 🟠 below PL top-5 level, no 3★ cover, or starter rated on a low sample · 🟢 PL top-5 level with cover. \* = under 900 minutes in 2025-26 (low sample). A player fills one slot per XI; cover is the best squad player outside that XI; slots are matched to FC 27 positions (a right-back slot needs RB/RWB).
 
 ### 4-2-3-1

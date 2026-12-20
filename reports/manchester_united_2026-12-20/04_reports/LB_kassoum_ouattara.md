@@ -41,6 +41,8 @@ Beşiktaş · age 22 · LB/LM/LW · market value €12m (Transfermarkt, June 202
 
 ## The numbers behind this report
 
+![Kassoum Ouattara: percentile on each role metric against Patrick Dorgu and the Europe top-5 average](../figures/04_profiles/LB_kassoum_ouattara.png)
+
 | Metric | Weight | Kassoum Ouattara | Patrick Dorgu | Europe top-5 avg |
 |---|---|---|---|---|
 | xA | 25% | 91 | 93 | 98 |

@@ -40,6 +40,8 @@ VfB Stuttgart · age 28 · CB · market value €15m (Transfermarkt, June 2026) 
 
 ## The numbers behind this report
 
+![Julian Chabot: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_julian_chabot.png)
+
 | Metric | Weight | Julian Chabot | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 65 | 67 | 83 |

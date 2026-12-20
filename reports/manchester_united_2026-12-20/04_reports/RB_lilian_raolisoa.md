@@ -42,6 +42,8 @@ Angers SCO · age 26 · RB/RM · market value €4m (Transfermarkt, June 2026) �
 
 ## The numbers behind this report
 
+![Lilian Raolisoa: percentile on each role metric against Diogo Dalot and the Europe top-5 average](../figures/04_profiles/RB_lilian_raolisoa.png)
+
 | Metric | Weight | Lilian Raolisoa | Diogo Dalot | Europe top-5 avg |
 |---|---|---|---|---|
 | accurate crosses | 25% | 76 | 62 | 86 |

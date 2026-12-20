@@ -40,6 +40,8 @@ Chelsea · age 27 · RB/CDM/CM · market value €60m (Transfermarkt, June 2026)
 
 ## The numbers behind this report
 
+![Reece James: percentile on each role metric against Diogo Dalot and the Europe top-5 average](../figures/04_profiles/RB_reece_james.png)
+
 | Metric | Weight | Reece James | Diogo Dalot | Europe top-5 avg |
 |---|---|---|---|---|
 | accurate crosses | 25% | 91 | 62 | 86 |

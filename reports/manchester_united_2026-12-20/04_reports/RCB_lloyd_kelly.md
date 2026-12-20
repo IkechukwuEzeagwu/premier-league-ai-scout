@@ -41,6 +41,8 @@ Juventus FC · age 28 · CB · market value €23m (Transfermarkt, June 2026) ·
 
 ## The numbers behind this report
 
+![Lloyd Kelly: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_lloyd_kelly.png)
+
 | Metric | Weight | Lloyd Kelly | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 69 | 67 | 83 |

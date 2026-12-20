@@ -41,6 +41,8 @@ Celta · age 22 · CB · market value €4.5m (Transfermarkt, June 2026) · cont
 
 ## The numbers behind this report
 
+![Abdoulaye Faye: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_abdoulaye_faye.png)
+
 | Metric | Weight | Abdoulaye Faye | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 37 | 98 | 94 |

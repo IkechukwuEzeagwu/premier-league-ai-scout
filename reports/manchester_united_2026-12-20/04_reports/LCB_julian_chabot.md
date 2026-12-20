@@ -40,6 +40,8 @@ VfB Stuttgart · age 28 · CB · market value €15m (Transfermarkt, June 2026) 
 
 ## The numbers behind this report
 
+![Julian Chabot: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_julian_chabot.png)
+
 | Metric | Weight | Julian Chabot | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 95 | 98 | 94 |

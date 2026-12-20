@@ -35,21 +35,26 @@ def main(argv: list[str] | None = None) -> None:
     slug = re.sub(r"[^a-z0-9]+", "_", cfg["club"].lower()).strip("_")
     out_dir = REPORTS / f"{slug}_{cfg['as_of_date']}"
     print(f"wrote {write_audit(a, cfg, u.anchors, out_dir)}")
+    from . import figures as figs
+    figs.write_audit_figures(a, u.anchors, cfg, out_dir)
     if args.command in ("needs", "targets", "reports", "decision"):
         from .needs import run_needs
         from .report import write_needs
         n = run_needs(a, cfg, u.anchors)
         print(f"wrote {write_needs(n, cfg, out_dir)}")
+        figs.write_needs_figures(n, cfg, out_dir)
         if args.command in ("targets", "reports", "decision"):
             from .report import write_targets
             from .targets import run_targets
             t = run_targets(u, cfg, n)
             print(f"wrote {write_targets(t, cfg, out_dir)}")
+            figs.write_target_figures(t, figs.starter_scores(a, cfg), out_dir)
             if args.command in ("reports", "decision"):
                 from .report import write_scout_reports
                 from .scout_reports import run_reports
                 reps = run_reports(u, t, cfg, a, use_llm=not args.no_llm, limit=args.limit)
                 print(f"wrote {write_scout_reports(reps, cfg, out_dir)}")
+                print(f"drew {len(figs.write_profile_figures(reps, out_dir))} report profiles in {out_dir / figs.FIG_DIR}")
                 if reps and reps[0].llm_error:
                     print(f"LLM not used: {reps[0].llm_error}")
                 if args.command == "decision":

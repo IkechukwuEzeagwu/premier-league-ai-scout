@@ -41,6 +41,8 @@ AS Roma · age 23 · LB/RB/RM/LM · market value €40m (Transfermarkt, June 202
 
 ## The numbers behind this report
 
+![Wesley: percentile on each role metric against Patrick Dorgu and the Europe top-5 average](../figures/04_profiles/LB_wesley.png)
+
 | Metric | Weight | Wesley | Patrick Dorgu | Europe top-5 avg |
 |---|---|---|---|---|
 | xA | 25% | 90 | 93 | 98 |

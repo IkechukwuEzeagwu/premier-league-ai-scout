@@ -39,6 +39,8 @@ Newcastle Utd · age 22 · LB · market value €40m (Transfermarkt, June 2026) 
 
 ## The numbers behind this report
 
+![Lewis Hall: percentile on each role metric against Patrick Dorgu and the Europe top-5 average](../figures/04_profiles/LB_lewis_hall.png)
+
 | Metric | Weight | Lewis Hall | Patrick Dorgu | Europe top-5 avg |
 |---|---|---|---|---|
 | xA | 25% | 59 | 93 | 98 |

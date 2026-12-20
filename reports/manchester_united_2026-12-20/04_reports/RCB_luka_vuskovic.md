@@ -40,6 +40,8 @@ Brighton · age 19 · CB · market value €60m (Transfermarkt, June 2026) · co
 
 ## The numbers behind this report
 
+![Luka Vušković: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_luka_vuskovic.png)
+
 | Metric | Weight | Luka Vušković | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 21 | 67 | 83 |

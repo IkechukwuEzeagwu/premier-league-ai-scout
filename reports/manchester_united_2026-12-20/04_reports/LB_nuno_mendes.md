@@ -41,6 +41,8 @@ PSG · age 24 · LB/LM · market value €80m (Transfermarkt, June 2026) · cont
 
 ## The numbers behind this report
 
+![Nuno Mendes: percentile on each role metric against Patrick Dorgu and the Europe top-5 average](../figures/04_profiles/LB_nuno_mendes.png)
+
 | Metric | Weight | Nuno Mendes | Patrick Dorgu | Europe top-5 avg |
 |---|---|---|---|---|
 | xA | 25% | 98 | 93 | 98 |

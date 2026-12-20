@@ -41,6 +41,8 @@ FC Lorient · age 22 · LB/LM · market value €15m (Transfermarkt, June 2026) 
 
 ## The numbers behind this report
 
+![Arsène Kouassi: percentile on each role metric against Patrick Dorgu and the Europe top-5 average](../figures/04_profiles/LB_arsene_kouassi.png)
+
 | Metric | Weight | Arsène Kouassi | Patrick Dorgu | Europe top-5 avg |
 |---|---|---|---|---|
 | xA | 25% | 86 | 93 | 98 |

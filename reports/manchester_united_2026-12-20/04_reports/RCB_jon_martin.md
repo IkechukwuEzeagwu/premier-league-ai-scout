@@ -41,6 +41,8 @@ Real Sociedad · age 20 · CB · market value €25m (Transfermarkt, June 2026) 
 
 ## The numbers behind this report
 
+![Jon Martin: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_jon_martin.png)
+
 | Metric | Weight | Jon Martin | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 86 | 67 | 83 |

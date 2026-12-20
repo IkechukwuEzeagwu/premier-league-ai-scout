@@ -40,6 +40,8 @@ AJ Auxerre · age 23 · CB · market value €4m (Transfermarkt, June 2026) · c
 
 ## The numbers behind this report
 
+![Bryan Okoh: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_bryan_okoh.png)
+
 | Metric | Weight | Bryan Okoh | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 78 | 98 | 94 |

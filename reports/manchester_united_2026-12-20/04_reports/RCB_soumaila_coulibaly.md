@@ -40,6 +40,8 @@ Watford · age 23 · CB · market value €6m (Transfermarkt, June 2026) · cont
 
 ## The numbers behind this report
 
+![Soumaïla Coulibaly: percentile on each role metric against Lisandro Martínez and the Europe top-5 average](../figures/04_profiles/RCB_soumaila_coulibaly.png)
+
 | Metric | Weight | Soumaïla Coulibaly | Lisandro Martínez | Europe top-5 avg |
 |---|---|---|---|---|
 | pass % | 20% | 70 | 67 | 83 |

@@ -41,6 +41,8 @@ Atlético de Madrid · age 23 · CB/RB · market value €35m (Transfermarkt, Ju
 
 ## The numbers behind this report
 
+![Marc Pubill: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_marc_pubill.png)
+
 | Metric | Weight | Marc Pubill | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 99 | 98 | 94 |

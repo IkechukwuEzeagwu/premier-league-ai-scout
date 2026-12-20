@@ -7,6 +7,7 @@ from pathlib import Path
 import pandas as pd
 
 from .audit import Audit
+from .figures import profile_name
 from .scoring import star_label
 
 FLAG = {"red": "🔴", "amber": "🟠", "green": "🟢"}
@@ -75,6 +76,9 @@ def render_audit(a: Audit, cfg: dict, u_anchors: dict) -> str:
 
     # ---- summary per formation
     L.append("## Summary: best XI per formation")
+    L.append("")
+    L.append("![Best XI: each starter's and best cover's role score against the 3, 4 and 5 star benchmarks of "
+             "the role](figures/01_squad_vs_benchmarks.png)")
     L.append("")
     L.append("🔴 starter below a typical PL starter · 🟠 below PL top-5 level, no 3★ cover, or starter rated on a low sample · 🟢 PL top-5 level with cover. "
              "\\* = under 900 minutes in 2025-26 (low sample). A player fills one slot per XI; cover is the best squad player outside that XI; slots are matched to "
@@ -228,6 +232,8 @@ def render_needs(n, cfg: dict) -> str:
 
     # ---- briefs
     L.append("## Scouting briefs (top needs)")
+    L.append("")
+    L.append("![All slots ranked by need score; the briefed needs are highlighted](figures/02_needs.png)")
     L.append("")
     for i, b in enumerate(n.briefs, 1):
         stars = star_label(b["current_starter_stars"]) if b["current_starter_stars"] is not None else "n/a"
@@ -392,6 +398,9 @@ def render_targets(t, cfg: dict) -> str:
                  f"Minimum level for short-term targets: {star_label(b['target_minimum_stars'])}. "
                  f"Preferred horizons for this need: {', '.join(h.replace('_', ' ') for h in b['horizons'])}. "
                  f"Candidates scored: {len(c)}.")
+        L.append("")
+        L.append(f"![{b['slot']}: role score against market value for every candidate, target grid highlighted]"
+                 f"(figures/03_value_{b['slot']}.png)")
         if c.attrs.get("style_metrics"):
             L.append(f"Style-fit metrics: {', '.join(_m(m) for m in c.attrs['style_metrics'])}.")
         L.append("")
@@ -522,6 +531,9 @@ def render_scout_report(r) -> str:
     L += ["## Must verify live", ""] + [f"- [ ] {x}" for x in rep["must_verify"]] + [""]
     L.append("## The numbers behind this report")
     L.append("")
+    L.append(f"![{pl['name']}: percentile on each role metric against {p['current_starter']['name']} and the Europe "
+             f"top-5 average](../figures/04_profiles/{profile_name(p['slot'], pl['name'])})")
+    L.append("")
     rows = [[m["metric"], f"{m['weight_in_role']:.0%}", _fmt(m["player_percentile"]),
              _fmt(m["current_starter_percentile"]), _fmt(m["europe_top5_average_percentile"])]
             for m in p["role_metrics_percentiles"]]
@@ -618,6 +630,8 @@ def render_decision(decisions: list, a, n, t, cfg: dict, calib: pd.DataFrame) ->
         L.append("Team numbers this season point at the defence: " + ", ".join(
             f"{r.label} ranked {int(r['rank'])}th of 20" for _, r in weak.iterrows()) + ".")
     L.append("")
+    L.append(f"![Best {main} XI against the role benchmarks](figures/01_squad_vs_benchmarks.png)")
+    L.append("")
     L.append("Details: `01_squad_audit.md`, `02_needs.md`.")
     L.append("")
 
@@ -657,6 +671,9 @@ def render_decision(decisions: list, a, n, t, cfg: dict, calib: pd.DataFrame) ->
         if risks:
             L.append(f"- **Risk flags on the lead:** {'; '.join(risks)}.")
         L.append(f"- Full grid ({d.pool_size} shortlisted for this need): `03_targets.md`.")
+        L.append("")
+        L.append(f"![{b['slot']}: role score against market value, target grid highlighted]"
+                 f"(figures/03_value_{b['slot']}.png)")
         L.append("")
 
     # ---- budget picture

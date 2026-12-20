@@ -39,6 +39,8 @@
 
 ## The numbers behind this report
 
+![Kacper Potulski: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_kacper_potulski.png)
+
 | Metric | Weight | Kacper Potulski | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 53 | 98 | 94 |

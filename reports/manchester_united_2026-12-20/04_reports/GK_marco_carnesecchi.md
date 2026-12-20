@@ -41,6 +41,8 @@ Atalanta · age 26 · GK · market value €30m (Transfermarkt, June 2026) · co
 
 ## The numbers behind this report
 
+![Marco Carnesecchi: percentile on each role metric against Senne Lammens and the Europe top-5 average](../figures/04_profiles/GK_marco_carnesecchi.png)
+
 | Metric | Weight | Marco Carnesecchi | Senne Lammens | Europe top-5 avg |
 |---|---|---|---|---|
 | goals prevented | 35% | 91 | 79 | 90 |

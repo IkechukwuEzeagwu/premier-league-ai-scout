@@ -41,6 +41,8 @@ West Ham · age 29 · CB · market value €18m (Transfermarkt, June 2026) · co
 
 ## The numbers behind this report
 
+![Konstantinos Mavropanos: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_konstantinos_mavropanos.png)
+
 | Metric | Weight | Konstantinos Mavropanos | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 93 | 98 | 94 |

@@ -40,6 +40,8 @@ TSG Hoffenheim · age 25 · LB/CDM/CM/LM/LW · market value €9m (Transfermarkt
 
 ## The numbers behind this report
 
+![Alexander Prass: percentile on each role metric against Patrick Dorgu and the Europe top-5 average](../figures/04_profiles/LB_alexander_prass.png)
+
 | Metric | Weight | Alexander Prass | Patrick Dorgu | Europe top-5 avg |
 |---|---|---|---|---|
 | xA | 25% | 75 | 93 | 98 |

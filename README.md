@@ -205,7 +205,7 @@ FUNCTION squad_audit(club, universe, cfg):
             }
     OUTPUT:
       table per slot: United players vs PL top 5 vs Europe top 5 (score, rank, stars)
-      radar chart per slot: United's best player overlaid on the EU top-5 average
+      chart per slot: United's starter and cover against the role's star benchmarks (built as a dot plot, not a radar: see Stage 8)
 ```
 
 ### Stage 4: Needs analysis
@@ -393,11 +393,27 @@ reports/manchester_united_{date}/        # as built (20 Dec 2026)
 ├── 03_targets.json          # grid payload read by Stage 7; 03_candidates.csv = every scored candidate
 ├── 04_reports.md            # index of the LLM scouting reports
 ├── 04_reports/{slot}_{player}.md   # one report per grid player, with a must-verify checklist
-└── 06_decision_sheet.md     # for the "coach": lead per need, cheaper / ready-now / later options,
-                             # first questions for scouts, budget picture, decisions, limits
+├── 06_decision_sheet.md     # for the "coach": lead per need, cheaper / ready-now / later options,
+│                            # first questions for scouts, budget picture, decisions, limits
+└── figures/                 # static PNGs, embedded in the markdown above
+    ├── 01_squad_vs_benchmarks.png   # best XI: starter + cover score against each role's 3/4/5-star levels
+    ├── 02_needs.png                 # every slot ranked by need; briefed needs highlighted
+    ├── 03_value_{slot}.png          # per need: role score vs market value (log), grid players highlighted,
+    │                                # budget tiers and the current starter as reference lines
+    └── 04_profiles/{slot}_{player}.png  # per report: metric percentiles vs current starter vs Europe top-5 avg
 ```
 
-The shadow squad lives in `03_targets.md` rather than a file of its own. Figures (radars, value-vs-score scatter) are not built yet.
+The shadow squad lives in `03_targets.md` rather than a file of its own.
+
+**Figures** (`src/ai_scout/figures.py`, drawn at each stage of the CLI). Profiles are dot-and-line
+("dumbbell") charts rather than radars: a radar's area depends on the order of its axes and is hard to
+read across more than two players, while a dumbbell shows the gap on each metric on one straight scale.
+One accent colour (blue) marks the subject, orange the current starter, grey everything else; benchmarks
+are tick marks or dashed lines in grey ink. PNGs are saved with a 128-colour palette to keep the repo small.
+
+![Best XI against the role benchmarks](reports/manchester_united_2026-12-20/figures/01_squad_vs_benchmarks.png)
+
+![LCB: role score against market value](reports/manchester_united_2026-12-20/figures/03_value_LCB.png)
 
 **Decision sheet rules** (`src/ai_scout/decision.py`): the lead for each need is the best total among players in the need's preferred horizons (verdict breaks ties); the alternatives are the best in a lower budget tier, the best short-term option and the best long-term option, with no player repeated. The sheet only reorganises what earlier stages computed. Run it with `python -m ai_scout decision`.
 
@@ -449,6 +465,7 @@ python -m ai_scout needs --config configs/man_utd.yaml   # 01 + 02_needs.md and 
 python -m ai_scout targets --config configs/man_utd.yaml # 01 + 02 + 03_targets.md, 03_targets.json
 python -m ai_scout reports --config configs/man_utd.yaml # 01-03 + 04_reports.md (needs OPENAI_API_KEY; --no-llm for templates)
 python -m ai_scout decision --config configs/man_utd.yaml # everything above + 06_decision_sheet.md
+                                                           # (every stage also redraws its figures/ PNGs)
 pytest
 ```
 
@@ -462,6 +479,7 @@ Raw data stays in `data/raw/` and is never committed. The benchmark ↔ FC 27 li
 - No ranked player has fewer minutes than `min_minutes`.
 - No player from the club being scouted appears in its own target grid.
 - Every number in a final report appears in that report's payload.
+- Each figure writes a PNG at the file name the markdown links to (`tests/test_figures.py`, synthetic inputs).
 
 ## 8. Known limitations (stated in every report footer)
 

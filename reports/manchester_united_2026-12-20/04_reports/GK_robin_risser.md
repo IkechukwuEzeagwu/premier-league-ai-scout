@@ -41,6 +41,8 @@ RC Lens · age 22 · GK · market value €30m (Transfermarkt, June 2026) · con
 
 ## The numbers behind this report
 
+![Robin Risser: percentile on each role metric against Senne Lammens and the Europe top-5 average](../figures/04_profiles/GK_robin_risser.png)
+
 | Metric | Weight | Robin Risser | Senne Lammens | Europe top-5 avg |
 |---|---|---|---|---|
 | goals prevented | 35% | 80 | 79 | 90 |

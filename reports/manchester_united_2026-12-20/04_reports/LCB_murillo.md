@@ -41,6 +41,8 @@ Nott'm Forest · age 24 · CB · market value €50m (Transfermarkt, June 2026) 
 
 ## The numbers behind this report
 
+![Murillo: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_murillo.png)
+
 | Metric | Weight | Murillo | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 27 | 98 | 94 |

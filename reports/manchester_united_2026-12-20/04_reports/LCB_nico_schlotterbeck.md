@@ -41,6 +41,8 @@ Borussia Dortmund · age 27 · CB · market value €55m (Transfermarkt, June 20
 
 ## The numbers behind this report
 
+![Nico Schlotterbeck: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_nico_schlotterbeck.png)
+
 | Metric | Weight | Nico Schlotterbeck | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 74 | 98 | 94 |

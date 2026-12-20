@@ -41,6 +41,8 @@ Chelsea · age 26 · CB · market value €28m (Transfermarkt, June 2026) · con
 
 ## The numbers behind this report
 
+![Wesley Fofana: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_wesley_fofana.png)
+
 | Metric | Weight | Wesley Fofana | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 86 | 98 | 94 |

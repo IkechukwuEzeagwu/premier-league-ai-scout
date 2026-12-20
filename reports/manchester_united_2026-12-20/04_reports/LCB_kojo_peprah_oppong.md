@@ -39,6 +39,8 @@ Fenerbahçe · age 22 · CB · market value €10m (Transfermarkt, June 2026) ·
 
 ## The numbers behind this report
 
+![Kojo Peprah Oppong: percentile on each role metric against Harry Maguire and the Europe top-5 average](../figures/04_profiles/LCB_kojo_peprah_oppong.png)
+
 | Metric | Weight | Kojo Peprah Oppong | Harry Maguire | Europe top-5 avg |
 |---|---|---|---|---|
 | aerial win % | 20% | 64 | 98 | 94 |
