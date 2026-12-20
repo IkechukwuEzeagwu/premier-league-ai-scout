@@ -386,15 +386,20 @@ The call uses the OpenAI Responses API with strict JSON-schema output, and the k
 ### Stage 8: Outputs
 
 ```
-reports/man_utd_{date}/
-├── 01_squad_audit.md        # per slot: United players vs PL top 5 vs Europe top 5, stars, gaps
-├── 02_needs.md              # ranked needs with evidence
-├── 03_target_grid.md        # per need: 3x3 grid (horizon x budget), stars, totals
-├── 04_shadow_squad.md       # successor per starter per horizon
-├── 05_reports/{player}.md   # LLM reports with a must-verify checklist
-├── 06_decision_sheet.md     # for the "coach": top pick per need, alternatives, open questions
-└── figures/                 # radars, star tables, value vs score scatter
+reports/manchester_united_{date}/        # as built (20 Dec 2026)
+├── 01_squad_audit.md        # per slot: United players vs PL top 5 vs Europe top 5, stars, gaps (+ _slots.csv)
+├── 02_needs.md              # ranked needs with evidence (+ 02_needs.csv, 02_briefs.json)
+├── 03_targets.md            # per need: 3x3 grid (horizon x budget) + shadow squad + league price index
+├── 03_targets.json          # grid payload read by Stage 7; 03_candidates.csv = every scored candidate
+├── 04_reports.md            # index of the LLM scouting reports
+├── 04_reports/{slot}_{player}.md   # one report per grid player, with a must-verify checklist
+└── 06_decision_sheet.md     # for the "coach": lead per need, cheaper / ready-now / later options,
+                             # first questions for scouts, budget picture, decisions, limits
 ```
+
+The shadow squad lives in `03_targets.md` rather than a file of its own. Figures (radars, value-vs-score scatter) are not built yet.
+
+**Decision sheet rules** (`src/ai_scout/decision.py`): the lead for each need is the best total among players in the need's preferred horizons (verdict breaks ties); the alternatives are the best in a lower budget tier, the best short-term option and the best long-term option, with no player repeated. The sheet only reorganises what earlier stages computed. Run it with `python -m ai_scout decision`.
 
 Example grid layout (for one need):
 
@@ -431,7 +436,7 @@ Example grid layout (for one need):
 | 6 | Growth model (stars_potential), risk score, market-inefficiency index | v0 done (age-curve potential); learned growth model not yet |
 | 7 | 3 × 3 target grid + shadow squad | Done: `reports/manchester_united_2026-12-20/03_targets.md` |
 | 8 | LLM reports + fact checker | Done: `reports/manchester_united_2026-12-20/04_reports.md` |
-| 9 | Backtest + write-up | |
+| 9 | Backtest + write-up | Decision sheet done (`06_decision_sheet.md`); backtest needs older seasons of advanced stats |
 | 10 | *(Optional)* Streamlit app: choose a club, edit weights, regenerate | |
 
 ### Running it
@@ -443,6 +448,7 @@ python -m ai_scout audit --config configs/man_utd.yaml   # 01_squad_audit.md
 python -m ai_scout needs --config configs/man_utd.yaml   # 01 + 02_needs.md and 02_briefs.json
 python -m ai_scout targets --config configs/man_utd.yaml # 01 + 02 + 03_targets.md, 03_targets.json
 python -m ai_scout reports --config configs/man_utd.yaml # 01-03 + 04_reports.md (needs OPENAI_API_KEY; --no-llm for templates)
+python -m ai_scout decision --config configs/man_utd.yaml # everything above + 06_decision_sheet.md
 pytest
 ```
 

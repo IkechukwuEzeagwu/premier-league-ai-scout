@@ -579,3 +579,146 @@ def write_scout_reports(reports: list, cfg: dict, out_dir: Path) -> Path:
     index = out_dir / "04_reports.md"
     index.write_text("\n".join(L), encoding="utf-8")
     return index
+
+
+# ------------------------------------------------------------------ Stage 8: decision sheet
+def _who(r, link: bool = True) -> str:
+    if r is None:
+        return "–"
+    p = r.payload["player"]
+    name = f"[{r.player}](04_reports/{r.slot}_{_slug(r.player)}.md)" if link else r.player
+    return (f"{name} ({p['club_now']}, {p['age']}) {star_label(r.payload['rating']['stars_now'])} now · "
+            f"{star_label(r.payload['rating']['stars_potential_estimate'])} pot · €{p['market_value_eur_m']:g}m · "
+            f"{r.payload['horizon']}")
+
+
+def render_decision(decisions: list, a, n, t, cfg: dict, calib: pd.DataFrame) -> str:
+    L: list[str] = []
+    L.append(f"# {cfg['club']}: decision sheet")
+    L.append("")
+    L.append(f"As of {pd.Timestamp(cfg['as_of_date']):%d %B %Y}. For the head coach and the recruitment meeting. "
+             "Brighton's rule: data finds the candidates, scouts verify them live, and the coach makes the final "
+             "choice. This sheet is the agenda for that choice, not the choice itself.")
+    L.append("")
+
+    # ---- squad snapshot
+    main = max(cfg["formations"], key=lambda f: cfg["formations"][f]["weight"])
+    lu = a.lineups[main]
+    flags = lu["flag"].value_counts().to_dict()
+    L.append("## 1. Where the squad stands")
+    L.append("")
+    L.append(f"Best XI in the {main}: {flags.get('green', 0)} 🟢 slots at Premier League top-5 level with cover, "
+             f"{flags.get('amber', 0)} 🟠, {flags.get('red', 0)} 🔴. Strongest: " +
+             ", ".join(f"{r.starter.rstrip('*')} ({r.slot}, {star_label(r.starter_stars)}"
+                       f"{', low sample' if r.starter.endswith('*') else ''})"
+                       for r in lu.sort_values("starter_stars", ascending=False).head(3).itertuples()) + ".")
+    weak = n.style[n.style.get("weakness", False) == True] if not n.style.empty else pd.DataFrame()  # noqa: E712
+    if not weak.empty:
+        L.append("")
+        L.append("Team numbers this season point at the defence: " + ", ".join(
+            f"{r.label} ranked {int(r['rank'])}th of 20" for _, r in weak.iterrows()) + ".")
+    L.append("")
+    L.append("Details: `01_squad_audit.md`, `02_needs.md`.")
+    L.append("")
+
+    # ---- decisions per need
+    L.append("## 2. Needs and leads")
+    L.append("")
+    L.append("For each need: the lead to scout first, then alternatives that answer a different question. Links go "
+             "to the scouting reports.")
+    L.append("")
+    for i, d in enumerate(decisions, 1):
+        b = d.brief
+        L.append(f"### {i}. {b['slot']} · {_title(b['role'])} — {b['need_type']}")
+        L.append("")
+        why = "; ".join(b.get("reasons", [])) or "see 02_needs.md"
+        L.append(f"*Why:* {why}." + (f" Team weaknesses linked to this role: "
+                                       f"{', '.join(_style_label(s) for s in b['style_reasons'])}."
+                                       if b.get("style_reasons") else ""))
+        L.append("")
+        if d.lead is None:
+            L.append("No candidate in the grid. Widen the search (other leagues, lower minutes) before deciding.")
+            L.append("")
+            continue
+        L.append(f"- **Lead ({d.lead.verdict}):** {_who(d.lead)}")
+        if d.lead.report.get("headline"):
+            L.append(f"  - {d.lead.report['headline']}")
+        if d.cheaper:
+            L.append(f"- **Cheaper option:** {_who(d.cheaper)}")
+        if d.ready_now:
+            L.append(f"- **Ready now:** {_who(d.ready_now)}")
+        if d.for_later:
+            L.append(f"- **One for later:** {_who(d.for_later)}")
+        mv = d.lead.report.get("must_verify", [])[:3]
+        if mv:
+            L.append("- **Scouts must answer first:**")
+            L += [f"  - [ ] {q}" for q in mv]
+        risks = d.lead.payload.get("risk_factors", [])
+        if risks:
+            L.append(f"- **Risk flags on the lead:** {'; '.join(risks)}.")
+        L.append(f"- Full grid ({d.pool_size} shortlisted for this need): `03_targets.md`.")
+        L.append("")
+
+    # ---- budget picture
+    L.append("## 3. Budget picture")
+    L.append("")
+    def total(rs):
+        vals = [r.payload["player"]["market_value_eur_m"] for r in rs if r is not None]
+        return sum(v for v in vals if v is not None)
+    leads = [d.lead for d in decisions]
+    value = [(d.cheaper or d.lead) if d.lead is not None and d.lead.payload["budget_tier"] != "low" else d.lead
+             for d in decisions]
+    rows = [[f"{d.brief['slot']}", d.lead.player if d.lead else "–", f"€{d.lead.payload['player']['market_value_eur_m']:g}m" if d.lead else "–",
+             v.player if v else "–", f"€{v.payload['player']['market_value_eur_m']:g}m" if v else "–"]
+            for d, v in zip(decisions, value)]
+    rows.append(["**Total**", "", f"**€{total(leads):g}m**", "", f"**€{total(value):g}m**"])
+    L.append(_table(["Need", "Leads", "Market value", "Value route", "Market value"], rows))
+    L.append("")
+    L.append("Market values are Transfermarkt's from June 2026; fees are usually higher, more so for players with "
+             "4+ years left on their contracts and for clubs that do not need to sell. Two centre-back leads in one "
+             "window is unlikely: treat the left and right centre-back needs as one decision with two profiles.")
+    L.append("")
+
+    # ---- what the coach is asked to decide
+    L.append("## 4. Decisions for this meeting")
+    L.append("")
+    L.append("- [ ] Agree the order of the needs (or change it).")
+    L.append("- [ ] For each need, choose the route: lead, cheaper option, ready now, or one for later.")
+    L.append("- [ ] Assign live scouting for the chosen names, using the must-verify lists.")
+    L.append("- [ ] Confirm the slot roles in `configs/man_utd.yaml` still match how the team plays.")
+    L.append("")
+
+    # ---- what the data cannot tell you
+    L.append("## 5. What this analysis cannot tell you")
+    L.append("")
+    L.append("- Whether a club will sell, the real fee, wages, or the player's interest in moving.")
+    L.append("- Character, adaptation, injuries outside the Premier League, and medical details.")
+    L.append("- Players outside Europe's top five leagues (Brighton's usual markets) and players under 900 minutes.")
+    L.append("- Potential is an age-based estimate; the stats are from one season (2025-26).")
+    L.append("")
+    L.append("## 6. Checks on the method")
+    L.append("")
+    c = calib[["4.5-5", "3.5-4", "2-3", "1-1.5"]].mean()
+    L.append(f"- Star calibration (Premier League pool players, averaged over the {len(calib)} roles): "
+             f"{c['4.5-5']:.0%} at 4.5-5★, {c['3.5-4']:.0%} at 3.5-4★, {c['2-3']:.0%} at 2-3★, "
+             f"{c['1-1.5']:.0%} at 1-1.5★. The plan expected about 5% at the top, so the top of the scale is "
+             "slightly strict, because 5★ is tied to the best five players in Europe.")
+    statuses = pd.Series([r.status for r in t_reports(decisions)]).value_counts()
+    L.append(f"- Scouting reports: every number in the text is checked against the data. Of the "
+             f"{int(statuses.sum())} reports behind the names above: "
+             f"{', '.join(f'{v} {k}' for k, v in statuses.items())}.")
+    L.append("- Not yet done: the backtest (run the scout as of 2024 and check who improved) and the Brighton check "
+             "(would Caicedo have ranked highly in 2021?). Both need older seasons of the same advanced stats.")
+    L.append("")
+    return "\n".join(L)
+
+
+def t_reports(decisions: list) -> list:
+    return [r for d in decisions for r in (d.lead, d.cheaper, d.ready_now, d.for_later) if r is not None]
+
+
+def write_decision(decisions: list, a, n, t, cfg: dict, calib: pd.DataFrame, out_dir: Path) -> Path:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    md = out_dir / "06_decision_sheet.md"
+    md.write_text(render_decision(decisions, a, n, t, cfg, calib), encoding="utf-8")
+    return md
