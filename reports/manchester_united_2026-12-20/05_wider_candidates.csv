@@ -1,0 +1,38 @@
+brief,role_used,horizon_table,player_id,tm_id,name,club_now,league_2025_26,age,value_eur,main_position,position_source,minutes_played,est_score,est_low,est_high,stars_low,stars_now,stars_high,est_potential,stars_potential,meets_bar,budget
+LCB:defender,stopper,long_term,2115909,1094885,Otavio,CF Estrela Amadora,Liga Portugal,21.07,1500000.0,CB,Transfermarkt,1090,67.79,59.52,76.05,3.5,3.5,4.0,76.79,4.5,no,low
+LCB:defender,stopper,long_term,1648759,928592,Marvin Young,Sparta Rotterdam,Eredivisie,21.22,5000000.0,CB,FC 27,2610,61.32,53.06,69.59,3.0,3.5,4.0,70.32,4.0,no,low
+LCB:defender,stopper,long_term,1459627,1083239,Henrique Silva,CD Santa Clara,Liga Portugal,21.17,500000.0,CB,Transfermarkt,1031,55.76,47.5,64.03,3.0,3.5,3.5,64.76,3.5,no,low
+LCB:defender,stopper,long_term,1405973,955253,Bastien Meupiyou,FC Alverca,Liga Portugal,20.76,7000000.0,CB,Transfermarkt,2351,52.97,44.7,61.23,2.5,3.0,3.5,63.97,3.5,no,low
+LCB:defender,stopper,long_term,1482435,1074496,Juan Rodríguez,Cagliari Calcio,Liga Portugal,20.73,1000000.0,CB,FC 27,1535,50.05,41.78,58.32,2.0,3.0,3.5,61.05,3.5,no,low
+LCB:defender,stopper,medium_term,1481134,985825,Chibuike Nwaiwu,Trabzonspor,Süper Lig,23.41,10000000.0,CB,FC 27,1040,71.97,63.71,80.24,3.5,4.0,5.0,76.97,4.5,yes,low
+LCB:defender,stopper,medium_term,1167068,964591,Kaiky Naves,Sociedade Esportiva Palmeiras,Liga Portugal,24.62,4000000.0,CB,Transfermarkt,2476,70.3,62.03,78.56,3.5,4.0,5.0,73.3,4.0,no,low
+LCB:defender,stopper,medium_term,1112474,879236,Ze Vitor,CD Nacional,Liga Portugal,25.86,2500000.0,CB,Transfermarkt,2403,70.01,61.74,78.27,3.5,4.0,4.5,72.01,4.0,no,low
+LCB:defender,stopper,medium_term,2115909,1094885,Otavio,CF Estrela Amadora,Liga Portugal,21.07,1500000.0,CB,Transfermarkt,1090,67.79,59.52,76.05,3.5,3.5,4.0,76.79,4.5,yes,low
+LCB:defender,stopper,medium_term,1112604,678641,Justin Hubner,Fortuna Sittardia Combinatie,Eredivisie,23.27,1000000.0,CB,Transfermarkt,1176,63.83,55.57,72.1,3.0,3.5,4.0,68.83,3.5,within error,low
+RB:wingback,wingback,short_term,1166952,546186,Giorgos Vagiannidis,Sporting CP,Liga Portugal,25.27,8000000.0,RB,FC 27,1053,71.36,60.55,82.16,3.0,3.5,4.0,73.36,3.5,yes,low
+RB:wingback,wingback,short_term,946506,547499,Bart van Rooij,FC Twente,Eredivisie,25.57,10000000.0,RB,FC 27,2568,70.76,59.95,81.56,3.0,3.5,4.0,72.76,3.5,yes,low
+RB:wingback,wingback,short_term,1016393,703720,Mithat Pala,Caykur Rizespor,Süper Lig,26.35,3000000.0,RB,Transfermarkt,1593,67.56,56.75,78.36,3.0,3.5,4.0,68.56,3.5,yes,low
+RB:wingback,wingback,short_term,1117723,611855,Sidny Lopes Cabral,Trabzonspor,Liga Portugal,24.25,4000000.0,RB,FC 27,1680,67.39,56.58,78.19,3.0,3.5,4.0,70.39,3.5,yes,low
+RB:wingback,wingback,short_term,906021,361104,Sergiño Dest,PSV,Eredivisie,26.13,18000000.0,RB,FC 27,2019,65.64,54.84,76.44,3.0,3.0,3.5,66.64,3.5,within error,low
+RB:wingback,wingback,medium_term,1166952,546186,Giorgos Vagiannidis,Sporting CP,Liga Portugal,25.27,8000000.0,RB,FC 27,1053,71.36,60.55,82.16,3.0,3.5,4.0,73.36,3.5,no,low
+RB:wingback,wingback,medium_term,946506,547499,Bart van Rooij,FC Twente,Eredivisie,25.57,10000000.0,RB,FC 27,2568,70.76,59.95,81.56,3.0,3.5,4.0,72.76,3.5,no,low
+RB:wingback,wingback,medium_term,1160957,877139,Alberto Costa,FC Porto,Liga Portugal,23.23,18000000.0,RB,Transfermarkt,1891,68.27,57.47,79.08,3.0,3.5,4.0,73.27,3.5,within error,low
+RB:wingback,wingback,medium_term,1117723,611855,Sidny Lopes Cabral,Trabzonspor,Liga Portugal,24.25,4000000.0,RB,FC 27,1680,67.39,56.58,78.19,3.0,3.5,4.0,70.39,3.5,no,low
+RB:wingback,wingback,medium_term,1014222,548348,Kiliann Sildillia,PSV,Eredivisie,24.6,7000000.0,RB,FC 27,949,64.59,53.79,75.39,2.5,3.0,3.5,67.59,3.5,no,low
+RCB:ball_playing_defender,stopper,long_term,2115909,1094885,Otavio,CF Estrela Amadora,Liga Portugal,21.07,1500000.0,CB,Transfermarkt,1090,67.79,59.52,76.05,3.5,3.5,4.0,76.79,4.5,no,low
+RCB:ball_playing_defender,stopper,long_term,1648759,928592,Marvin Young,Sparta Rotterdam,Eredivisie,21.22,5000000.0,CB,FC 27,2610,61.32,53.06,69.59,3.0,3.5,4.0,70.32,4.0,no,low
+RCB:ball_playing_defender,stopper,long_term,1459627,1083239,Henrique Silva,CD Santa Clara,Liga Portugal,21.17,500000.0,CB,Transfermarkt,1031,55.76,47.5,64.03,3.0,3.5,3.5,64.76,3.5,no,low
+RCB:ball_playing_defender,stopper,long_term,1405973,955253,Bastien Meupiyou,FC Alverca,Liga Portugal,20.76,7000000.0,CB,Transfermarkt,2351,52.97,44.7,61.23,2.5,3.0,3.5,63.97,3.5,no,low
+RCB:ball_playing_defender,stopper,long_term,1482435,1074496,Juan Rodríguez,Cagliari Calcio,Liga Portugal,20.73,1000000.0,CB,FC 27,1535,50.05,41.78,58.32,2.0,3.0,3.5,61.05,3.5,no,low
+RCB:ball_playing_defender,stopper,medium_term,1481134,985825,Chibuike Nwaiwu,Trabzonspor,Süper Lig,23.41,10000000.0,CB,FC 27,1040,71.97,63.71,80.24,3.5,4.0,5.0,76.97,4.5,yes,low
+RCB:ball_playing_defender,stopper,medium_term,1167068,964591,Kaiky Naves,Sociedade Esportiva Palmeiras,Liga Portugal,24.62,4000000.0,CB,Transfermarkt,2476,70.3,62.03,78.56,3.5,4.0,5.0,73.3,4.0,no,low
+RCB:ball_playing_defender,stopper,medium_term,1112474,879236,Ze Vitor,CD Nacional,Liga Portugal,25.86,2500000.0,CB,Transfermarkt,2403,70.01,61.74,78.27,3.5,4.0,4.5,72.01,4.0,no,low
+RCB:ball_playing_defender,stopper,medium_term,2115909,1094885,Otavio,CF Estrela Amadora,Liga Portugal,21.07,1500000.0,CB,Transfermarkt,1090,67.79,59.52,76.05,3.5,3.5,4.0,76.79,4.5,yes,low
+RCB:ball_playing_defender,stopper,medium_term,1112604,678641,Justin Hubner,Fortuna Sittardia Combinatie,Eredivisie,23.27,1000000.0,CB,Transfermarkt,1176,63.83,55.57,72.1,3.0,3.5,4.0,68.83,3.5,within error,low
+LB:attacking_wingback,attacking_wingback,long_term,1387012,983677,Mats Rots,TSG Hoffenheim,Eredivisie,20.78,12000000.0,LB,FC 27,2596,57.92,47.37,68.46,2.5,3.0,3.5,68.92,3.5,no,low
+LB:attacking_wingback,attacking_wingback,long_term,1158067,898721,Francisco Chissumba,FC Alverca,Liga Portugal,21.56,5000000.0,LB,FC 27,1523,25.33,14.78,35.88,1.5,1.5,2.0,34.33,2.0,no,low
+LB:attacking_wingback,attacking_wingback,medium_term,1144138,855731,Jordan Bos,Feyenoord,Eredivisie,24.14,12000000.0,LB,FC 27,1725,73.5,62.96,84.05,3.0,3.5,4.0,76.5,3.5,no,low
+LB:attacking_wingback,attacking_wingback,medium_term,993101,605396,Samuel Dahl,SL Benfica,Liga Portugal,23.8,13000000.0,LB,FC 27,2502,63.02,52.48,73.57,3.0,3.0,3.5,68.02,3.5,no,low
+LB:attacking_wingback,attacking_wingback,medium_term,1009738,581329,Archie Brown,Fenerbahce,Süper Lig,24.56,12000000.0,LB,Transfermarkt,1363,62.93,52.38,73.48,3.0,3.0,3.5,65.93,3.5,no,low
+LB:attacking_wingback,attacking_wingback,medium_term,1133233,656132,Aske Adelgaard,Go Ahead Eagles,Eredivisie,23.11,1000000.0,LB,Transfermarkt,1293,59.44,48.89,69.99,2.5,3.0,3.5,64.44,3.5,no,low
+LB:attacking_wingback,attacking_wingback,medium_term,1387012,983677,Mats Rots,TSG Hoffenheim,Eredivisie,20.78,12000000.0,LB,FC 27,2596,57.92,47.37,68.46,2.5,3.0,3.5,68.92,3.5,no,low

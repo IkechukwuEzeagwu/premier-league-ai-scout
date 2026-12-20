@@ -1,4 +1,4 @@
-"""Command line: python -m ai_scout {download,audit,needs,targets,reports,decision,backtest} --config configs/man_utd.yaml"""
+"""Command line: python -m ai_scout {download,audit,needs,targets,reports,decision,backtest,wider} --config configs/man_utd.yaml"""
 
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ from .config import REPORTS, load_config
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(prog="ai_scout")
-    parser.add_argument("command", choices=["download", "audit", "needs", "targets", "reports", "decision", "backtest"])
+    parser.add_argument("command", choices=["download", "audit", "needs", "targets", "reports", "decision", "backtest", "wider"])
     parser.add_argument("--config", default="configs/man_utd.yaml")
     parser.add_argument("--refresh-crosswalk", action="store_true",
                         help="rebuild the benchmark <-> FC 27 player links instead of using the cache")
@@ -48,12 +48,19 @@ def main(argv: list[str] | None = None) -> None:
     print(f"wrote {write_audit(a, cfg, u.anchors, out_dir)}")
     from . import figures as figs
     figs.write_audit_figures(a, u.anchors, cfg, out_dir)
-    if args.command in ("needs", "targets", "reports", "decision"):
+    if args.command in ("needs", "targets", "reports", "decision", "wider"):
         from .needs import run_needs
         from .report import write_needs
         n = run_needs(a, cfg, u.anchors)
         print(f"wrote {write_needs(n, cfg, out_dir)}")
         figs.write_needs_figures(n, cfg, out_dir)
+        if args.command == "wider":
+            from .report import write_wider
+            from .wider import run_wider
+            w = run_wider(u, cfg, n.briefs)
+            figs.wider_figure(w, u, out_dir)
+            print(f"wrote {write_wider(w, cfg, out_dir)}")
+            return
         if args.command in ("targets", "reports", "decision"):
             from .report import write_targets
             from .targets import run_targets

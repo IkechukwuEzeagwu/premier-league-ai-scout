@@ -1,0 +1,10 @@
+league_id,league,pairs,seasons,factor,low,high
+TR1,Süper Lig,58,2012-2025,0.81,0.724,0.925
+PO1,Liga Portugal,84,2012-2025,0.746,0.676,0.832
+BE1,Belgian Pro League,96,2012-2025,0.715,0.639,0.801
+UKR1,Ukrainian Premier League,24,2012-2025,0.673,0.581,0.777
+RU1,Russian Premier League,25,2012-2023,0.667,0.549,0.837
+NL1,Eredivisie,86,2012-2025,0.643,0.573,0.711
+SC1,Scottish Premiership,17,2012-2025,0.64,0.514,0.751
+DK1,Danish Superliga,26,2012-2025,0.606,0.523,0.714
+GR1,Greek Super League,20,2012-2025,0.571,0.441,0.744

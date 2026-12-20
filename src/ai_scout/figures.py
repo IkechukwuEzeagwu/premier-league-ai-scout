@@ -375,3 +375,66 @@ def backtest_figure(stats: pd.DataFrame, out_dir: Path, min_n: int = 30) -> Path
             f"Rank correlation, 95% interval as a line. 0 = no better than chance. Horizons with fewer than "
             f"{min_n} players are left out (long term).")
     return _save(fig, out_dir / FIG_DIR / "07_backtest_rho.png")
+
+
+# ---------------------------------------------------------------- 05 wider search
+def wider_figure(w, u, out_dir: Path, per_panel: int = 8) -> Path:
+    """Estimated role score with its error range for the best wider-search players,
+    one panel per role searched; star levels of the role as dashed lines."""
+    league_colour = {"Eredivisie": BLUE, "Liga Portugal": ORANGE, "Süper Lig": AQUA}
+    panels, seen = [], set()
+    for b in w.briefs:
+        s = w.shortlists[f"{b['slot']}:{b['role']}"]
+        if s["role"] is None or not s["tables"]:
+            continue
+        d = pd.concat(s["tables"].values()).drop_duplicates("player_id")
+        key = (s["role"], tuple(sorted(d["player_id"])))
+        if key in seen:
+            continue
+        seen.add(key)
+        slots = [x["slot"] for x in w.briefs if w.shortlists[f"{x['slot']}:{x['role']}"]["role"] == s["role"]]
+        title = f"{'/'.join(dict.fromkeys(slots))} · ranked as {s['role'].replace('_', ' ')}" + (
+            " (stand-in role)" if s["substitute"] else "")
+        panels.append((title, s["role"], d.sort_values("est_score", ascending=False).head(per_panel)))
+    if not panels:
+        return out_dir / FIG_DIR / "05_wider_search.png"
+    rows = sum(len(p[2]) for p in panels)
+    fig, axes = plt.subplots(len(panels), 1, figsize=(8.5, 0.3 * rows + 0.55 * len(panels) + 1.5), sharex=True,
+                             gridspec_kw={"height_ratios": [len(p[2]) + 0.8 for p in panels]})
+    axes = np.atleast_1d(axes)
+    fig.subplots_adjust(left=0.36, right=0.97, top=1 - 1.35 / fig.get_figheight(),
+                        bottom=0.6 / fig.get_figheight(), hspace=0.3)
+    for ax, (title, role, d) in zip(axes, panels):
+        d = d.iloc[::-1]
+        ys = np.arange(len(d))
+        for y, r in zip(ys, d.itertuples()):
+            col = league_colour.get(r.league_2025_26, INK2)
+            ax.plot([r.est_low, r.est_high], [y, y], color=col, linewidth=2.2, alpha=0.4, solid_capstyle="round")
+            ax.scatter(r.est_score, y, s=42, color=col, edgecolors=SURFACE, linewidths=1.2, zorder=3)
+        ax.set_yticks(ys)
+        def club(c: object) -> str:
+            c = str(c)
+            return c if len(c) <= 24 else c[:23].rstrip() + "…"
+        ax.set_yticklabels([f"{r.name} ({club(r.club_now)}, {int(r.age)})" for r in d.itertuples()], fontsize=8)
+        a = u.anchors[role]
+        levels = [(a["pl_starter"], "3★"), (a["pl_top5"], "4★"), (a["eu_top5"], "5★")]
+        for i, (lvl, lab) in enumerate(levels):
+            ax.axvline(lvl, color=INK2, linewidth=1.2, linestyle=(0, (5, 4)), zorder=1)
+            close_prev = i > 0 and lvl - levels[i - 1][0] < 5
+            close_next = i < 2 and levels[i + 1][0] - lvl < 5
+            ha = "left" if close_prev else "right" if close_next else "center"
+            dx = 0.6 if ha == "left" else -0.6 if ha == "right" else 0
+            ax.text(lvl + dx, len(d) - 0.25, lab, color=INK2, fontsize=8, ha=ha, va="bottom")
+        ax.set_ylim(-0.6, len(d) + 0.35)
+        ax.set_title(title, fontsize=9, color=INK, loc="left", pad=4)
+        _clean(ax)
+    axes[-1].set_xlim(0, 100)
+    axes[-1].set_xlabel("Estimated role score (0-100), line = ± cross-validated error")
+    axes[0].legend(handles=[Line2D([], [], marker="o", linestyle="", markersize=7, color=c, label=lg)
+                            for lg, c in league_colour.items()],
+                   loc="lower left", bbox_to_anchor=(-0.5, 1.1), ncol=3, frameon=False, fontsize=8,
+                   handletextpad=0.3, columnspacing=1.2)
+    _header(fig, "Wider search: the best estimates outside the top five leagues",
+            "Light Sofascore metrics, 2025-26 to April; attacking output discounted by league. "
+            "Estimates, not measurements.")
+    return _save(fig, out_dir / FIG_DIR / "05_wider_search.png")

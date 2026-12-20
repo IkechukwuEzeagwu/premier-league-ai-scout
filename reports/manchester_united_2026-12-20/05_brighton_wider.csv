@@ -1,0 +1,36 @@
+date,player,from,fee_eur_m,season_before,position,league,minutes,coverage,ga90,ga90_adj,ga90_pct_vs_top5
+2021-07-16,Kjell Scherpen,Ajax,5.0,2020-21,Goalkeeper,Eredivisie,180.0,under 900 minutes,,,
+2021-08-10,Kaoru Mitoma,Kawasaki Front.,3.0,2020-21,Attack,not in the data,,league not in the data,,,
+2021-08-31,Marc Cucurella,Getafe,18.0,2020-21,Defender,LaLiga,3249.0,top-5 data,0.14,,
+2021-08-31,Abdallah Sima,Slavia Praha,8.0,2020-21,Attack,not in the data,,league not in the data,,,
+2022-01-05,Kacper Kozlowski,Pogon Szczecin,11.0,2020-21,Midfield,not in the data,,league not in the data,,,
+2022-01-30,Deniz Undav,Union SG,7.0,2020-21,Attack,not in the data,,league not in the data,,,
+2022-07-01,Julio Enciso,Libertad,11.6,2021-22,Midfield,not in the data,,league not in the data,,,
+2022-07-01,Simon Adingra,Nordsjaelland,8.0,2021-22,Attack,Danish Superliga,1052.0,wider (basic),0.77,0.47,50.0
+2022-08-16,Pervis Estupiñán,Villarreal,17.8,2021-22,Defender,LaLiga,1575.0,top-5 data,0.06,,
+2022-09-01,Billy Gilmour,Chelsea,8.3,2021-22,Midfield,Premier League,1858.0,top-5 data,0.05,,
+2023-01-01,Facundo Buonanotte,Rosario Central,6.0,2021-22,Midfield,not in the data,,league not in the data,,,
+2023-01-26,Mark O'Mahony,Cork City,0.1,2021-22,Attack,not in the data,,league not in the data,,,
+2023-01-30,Yasin Ayari,AIK,4.0,2021-22,Midfield,not in the data,,league not in the data,,,
+2023-07-01,João Pedro,Watford,34.2,2022-23,Attack,not in the data,,league not in the data,,,
+2023-07-03,Bart Verbruggen,RSC Anderlecht,20.0,2022-23,Goalkeeper,Belgian Pro League,1530.0,wider (basic),0.0,0.0,45.0
+2023-07-26,Igor Julio,Fiorentina,16.5,2022-23,Defender,Serie A,2059.0,top-5 data,0.0,,
+2023-08-29,Carlos Baleba,Lille,27.0,2022-23,Midfield,Ligue 1,472.0,under 900 minutes,,,
+2024-01-01,Adrian Mazilu,FCV Farul,3.0,2022-23,Attack,not in the data,,league not in the data,,,
+2024-01-20,Valentín Barco,Boca Juniors,9.2,2022-23,Midfield,not in the data,,league not in the data,,,
+2024-07-01,Ibrahim Osman,Nordsjaelland,19.5,2023-24,Attack,Danish Superliga,1314.0,wider (basic),0.41,0.25,15.0
+2024-07-01,Yankuba Minteh,Newcastle,35.0,2023-24,Attack,Eredivisie,1462.0,wider (basic),0.98,0.63,74.0
+2024-07-05,Mats Wieffer,Feyenoord,32.0,2023-24,Defender,Eredivisie,2591.0,wider (basic),0.28,0.18,79.0
+2024-07-12,Malick Yalcouyé,IFK Göteborg,7.0,2023-24,Midfield,not in the data,,league not in the data,,,
+2024-08-14,Brajan Gruda,Mainz,31.5,2023-24,Midfield,Bundesliga,1650.0,top-5 data,0.38,,
+2024-08-19,Georginio Rutter,Leeds,46.7,2023-24,Attack,not in the data,,league not in the data,,,
+2024-08-24,Ferdi Kadıoğlu,Fenerbahçe,30.0,2023-24,Defender,Süper Lig,3328.0,wider (basic),0.14,0.11,59.0
+2024-08-26,Matt O'Riley,Celtic,29.5,2023-24,Midfield,Scottish Premiership,2815.0,wider (basic),0.77,0.49,90.0
+2025-01-01,Diego Gómez,Miami,13.0,2023-24,Midfield,not in the data,,league not in the data,,,
+2025-01-31,Eiran Cashin,Derby,10.8,2023-24,Defender,not in the data,,league not in the data,,,
+2025-02-03,Stefanos Tzimas,1.FC Nuremberg,26.5,2023-24,Attack,Greek Super League,279.0,under 900 minutes,,,
+2025-07-01,Nils Ramming,E. Frankfurt II,0.8,2024-25,Goalkeeper,not in the data,,league not in the data,,,
+2025-07-01,Charalampos Kostoulas,Olympiacos,35.0,2024-25,Attack,Greek Super League,1177.0,wider (basic),0.54,0.31,24.0
+2025-07-01,Tom Watson,Sunderland,12.0,2024-25,Attack,not in the data,,league not in the data,,,
+2025-07-01,Diego Coppola,Hellas Verona,11.0,2024-25,Defender,Serie A,2926.0,top-5 data,0.06,,
+2025-07-05,Maxim De Cuyper,Club Brugge,20.0,2024-25,Defender,Belgian Pro League,2212.0,wider (basic),0.28,0.2,85.0

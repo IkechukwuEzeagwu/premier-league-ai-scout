@@ -396,6 +396,9 @@ reports/manchester_united_{date}/        # as built (20 Dec 2026)
 ├── 03_targets.json          # grid payload read by Stage 7; 03_candidates.csv = every scored candidate
 ├── 04_reports.md            # index of the LLM scouting reports
 ├── 04_reports/{slot}_{player}.md   # one report per grid player, with a must-verify checklist
+├── 05_wider_search.md       # beyond the top five: estimated role scores (Eredivisie, Liga Portugal, Süper Lig),
+│                            # basic-data watch lists (6 more leagues), league factors, Brighton check, wider
+│                            # (+ 05_wider_candidates.csv, 05_league_factors.csv, 05_brighton_wider.csv)
 ├── 06_decision_sheet.md     # for the "coach": lead per need, cheaper / ready-now / later options,
 │                            # first questions for scouts, budget picture, decisions, limits
 ├── 07_backtest.md           # backtest (as of summer 2024 and 2025) and Brighton check
@@ -407,6 +410,7 @@ reports/manchester_united_{date}/        # as built (20 Dec 2026)
     ├── 03_value_{slot}.png          # per need: role score vs market value (log), grid players highlighted,
     │                                # budget tiers and the current starter as reference lines
     ├── 04_profiles/{slot}_{player}.png  # per report: metric percentiles vs current starter vs Europe top-5 avg
+    ├── 05_wider_search.png          # estimated role score ± error for the best wider-search players
     └── 07_backtest_rho.png          # rank correlation of each ranking with what happened next
 ```
 
@@ -517,6 +521,45 @@ Salas (Sevilla, €14m) replaces Maxence Lacroix (€50m); at RCB, Moustapha Mbo
 Chabot (€15m). In the Brighton check, Estupiñán drops out of his cell's top 3 (2 of 6 visible signings now
 shortlisted, was 3).
 
+### Stage 11 as built (20 Dec 2026): wider search beyond the top five leagues
+
+`src/ai_scout/wider.py`, report `05_wider_search.md`, run with `python -m ai_scout wider`. Data: Sofascore
+2025-26 to 20 April 2026 for the Eredivisie, Liga Portugal and Süper Lig (light metrics only), and Transfermarkt
+appearances (minutes, goals, assists) for nine leagues outside the top five since 2012-13. See
+`docs/data_sources.md` §10.
+
+```
+# league factors: how much attacking output survives a move up
+pairs  = attackers/midfielders with 900+ min in league L (season s) and 900+ min in a top-5 league (s+1)
+factor_L = [mean G+A/90 after / mean G+A/90 before]_L  /  [same ratio for moves between top-5 leagues]
+
+# light role models (top-5 players who are in both data sets)
+X = percentiles of xG, xA, shots, shots on target, goals, assists, tackles, interceptions /90, start share
+y = full role score; ridge regression; 5-fold cross-validated R^2 and error; usable if R^2 >= 0.5
+    (Sofascore rating left out: not comparable across leagues)
+
+# wider candidates (Eredivisie, Liga Portugal, Süper Lig, 900+ min)
+attacking /90 *= factor_L (defensive /90 unchanged); est = model(X) ± error
+brief role not usable -> the usable role from the same positions with the most similar metric weights
+age, value, contract: Transfermarkt (99% linked); position, club now: FC 27 card (61%) else Transfermarkt
+per horizon age window: top 5 by estimate (long term: estimated potential), flag "meets bar" yes / within error / no
+
+# watch list (Belgium, Denmark, Greece, Scotland, Russia, Ukraine: basic data only)
+regulars (1500+ min) who fit the slot and the brief's ages, ranked by market value (the backtest showed market
+value ranks next-season level almost as well as the past role score)
+
+# Brighton check, wider: which data set would have shown each paid signing's season before the move?
+```
+
+Results: the league factors run from 0.81 (Süper Lig) to 0.57 (Greece); the Eredivisie, where output looks
+biggest, is discounted most among the three Sofascore leagues (0.64). The light metrics estimate 17 of 28 roles
+(attacking and wide roles best, R² up to 0.84) but not the centre-back roles in the briefs (R² 0.22-0.35) or
+goalkeepers; the two centre-back briefs are ranked as stopper (R² 0.62), labelled as a stand-in. RB has four
+players who clear the short-term bar on the central estimate (Vagiannidis, van Rooij, Pala, Lopes Cabral, all
+€10m or less); LB has none at the 4★ minimum. In the Brighton check the wider data sees 9 more of the 35 paid
+signings (15 in all, was 6), and on goals and assists alone O'Riley, De Cuyper and Wieffer would have stood out;
+17 came from leagues no free data covers, including Rutter and João Pedro (Championship).
+
 ---
 
 ## 6. Build plan
@@ -533,7 +576,8 @@ shortlisted, was 3).
 | 8 | LLM reports + fact checker | Done: `reports/manchester_united_2026-12-20/04_reports.md` |
 | 9 | Backtest + write-up | Done: decision sheet (`06_decision_sheet.md`), backtest and Brighton check (`07_backtest.md`) |
 | 10 | Re-weight from the backtest and retest | Done: `08_reweight.md` |
-| 11 | *(Optional)* Streamlit app: choose a club, edit weights, regenerate | |
+| 11 | Wider search beyond the top five leagues | Done: `05_wider_search.md` |
+| 12 | *(Optional)* Streamlit app: choose a club, edit weights, regenerate | |
 
 ### Running it
 
@@ -546,6 +590,7 @@ python -m ai_scout targets --config configs/man_utd.yaml # 01 + 02 + 03_targets.
 python -m ai_scout reports --config configs/man_utd.yaml # 01-03 + 04_reports.md (needs OPENAI_API_KEY; --no-llm for templates)
 python -m ai_scout decision --config configs/man_utd.yaml # everything above + 06_decision_sheet.md
 python -m ai_scout backtest --config configs/man_utd.yaml # 07_backtest.md + 08_reweight.md (about a minute once the caches exist)
+python -m ai_scout wider --config configs/man_utd.yaml    # 05_wider_search.md (first run reads the 200 MB appearances file)
                                                            # (every stage also redraws its figures/ PNGs)
 pytest
 ```
@@ -562,6 +607,8 @@ Raw data stays in `data/raw/` and is never committed. The benchmark ↔ FC 27 li
 - Every number in a final report appears in that report's payload.
 - Each figure writes a PNG at the file name the markdown links to (`tests/test_figures.py`, synthetic inputs).
 - Backtest helpers (`tests/test_backtest.py`): clubs are summed and rates recomputed, the price-adjusted outcome is a residual, signings are filtered and dated correctly.
+- Re-weighting (`tests/test_reweight.py`): candidate weightings sum to 1 with style and risk fixed, tuning moves weight towards the signal, long-term weights are unchanged.
+- Wider search (`tests/test_wider.py`): league factors are relative to moves within the top five, only attacking output is discounted, the light model recovers a planted signal and rejects noise, the stand-in role is the most similar usable one.
 
 ## 8. Known limitations (stated in every report footer)
 

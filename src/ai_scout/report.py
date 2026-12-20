@@ -1048,3 +1048,211 @@ def write_backtest(bt, cfg: dict, out_dir: Path) -> Path:
     bt.stats.round(4).to_csv(out_dir / "07_backtest_correlations.csv", index=False)
     bt.brighton.to_csv(out_dir / "07_brighton_check.csv", index=False)
     return md
+
+
+# ---------------------------------------------------------------- 05 wider search
+def _range_stars(r) -> str:
+    lo, mid, hi = star_label(r.stars_low), star_label(r.stars_now), star_label(r.stars_high)
+    return mid if lo == hi else f"{mid} ({r.stars_low:g}–{r.stars_high:g})"
+
+
+def render_wider(w, cfg: dict) -> str:
+    from .wider import CAND_MIN, MIN_R2, SHOW, WATCH_MIN
+    f = w.factors
+    L = [f"# {cfg['club']}: wider search beyond the top five leagues", ""]
+    L.append(f"As of {pd.Timestamp(cfg['as_of_date']):%d %B %Y}. The target grid (`03_targets.md`) only sees the "
+             "five big leagues. Brighton buy much of their squad elsewhere, so this stage looks at the leagues the "
+             "free data can reach, with less detail and more uncertainty. Every score here is an **estimate**: treat "
+             "it as a reason to watch a player, not a verdict.")
+    L.append("")
+    L.append("![Estimated role score with error range, best players per role](figures/05_wider_search.png)")
+    L.append("")
+
+    # ---- findings
+    L.append("## What it found")
+    L.append("")
+    c = w.coverage
+    by = ", ".join(f"{k} {v}" for k, v in c["pool_by_league"].items())
+    L.append(f"- **Coverage.** {c['pool']} players with {CAND_MIN}+ minutes in the Eredivisie, Liga Portugal and "
+             f"Süper Lig (Sofascore, season to {c['sofa_last_update']}): {by}. {c['tm_linked']:.0%} linked to "
+             f"Transfermarkt (age, value, contract) and {c['fc_linked']:.0%} to an FC 27 card (position, current "
+             f"club). Nine more leagues have only minutes, goals and assists (Transfermarkt).")
+    ok = f.dropna(subset=["factor"])
+    L.append(f"- **League strength.** Attacking output shrinks when players move up: per 90, a goal or assist in "
+             + ", ".join(f"the {r.league} is worth {r.factor:.2f}" for r in ok.itertuples())
+             + " of one in the top five (attackers and midfielders who moved, relative to moves between top-5 "
+             "leagues). Every attacking number from those leagues is discounted by this factor before scoring.")
+    briefed = {b["role"] for b in w.briefs}
+    usable = [r for r in briefed if r in w.models and w.models[r].usable]
+    L.append(f"- **What the light data can estimate.** A role is estimated only if the light metrics explain at "
+             f"least {MIN_R2:.0%} of the full role score for top-5 players (cross-validated). Of the "
+             f"{len(briefed)} briefed roles, {len(usable)} pass ("
+             + (", ".join(f"{r.replace('_', ' ')} R² {w.models[r].r2:.2f}" for r in sorted(usable)) or "none")
+             + "). The others depend on passing, aerial or goalkeeping numbers the light data does not have; "
+             "centre-backs are ranked on the closest role it can estimate, goalkeepers only on the watch list.")
+    for b in w.briefs:
+        s = w.shortlists[f"{b['slot']}:{b['role']}"]
+        if s["role"] is None:
+            continue
+        best = pd.concat(s["tables"].values()) if s["tables"] else pd.DataFrame()
+        yes = best[best.get("meets_bar", pd.Series(dtype=str)) == "yes"].drop_duplicates("player_id") if len(best) else best
+        names = ", ".join(f"{r.name} ({r.club_now}, {_money(r.value_eur)})" for r in yes.head(4).itertuples())
+        L.append(f"- **{b['slot']} ({b['role'].replace('_', ' ')}).** "
+                 + (f"Clear the horizon rules on the central estimate: {names}." if names else
+                    "Nobody clears the horizon rules on the central estimate; the best are listed below with "
+                    "their range.")
+                 + (f" Ranked as {s['role'].replace('_', ' ')} (stand-in)." if s["substitute"] else ""))
+    br = w.brighton
+    top5 = (br["coverage"] == "top-5 data").sum()
+    wide = br[br["coverage"] == "wider (basic)"]
+    out = br[br["coverage"] == "league not in the data"]
+    L.append(f"- **Brighton check, wider.** Of {len(br)} paid Brighton signings (2021-2025), {top5} played 900+ "
+             f"minutes in a top-5 league the season before; the wider leagues add {len(wide)} more ("
+             + ", ".join(f"{r.player}" for r in wide.itertuples())
+             + "), all through Transfermarkt's goals and assists (the Sofascore file covers only 2025-26). "
+             + (lambda st: f"On those numbers alone, {len(st)} would have stood out, in the top quarter of top-5 "
+                f"players in their position group after the league discount ("
+                + ", ".join(f"{r.player} {r.ga90_pct_vs_top5:.0f}th" for r in st.itertuples()) + "). "
+                if len(st) else "")(wide[wide["ga90_pct_vs_top5"] >= 75])
+             + f"{len(out)} came "
+             "from leagues none of the free data covers (the Championship, Scandinavia outside Denmark, South "
+             "America, Japan, Czechia ...), including "
+             + ", ".join(r.player for r in out.nlargest(3, "fee_eur_m").itertuples()) + ".")
+    L.append("")
+
+    # ---- tables
+    L.append("## League factors")
+    L.append("")
+    L.append(f"Based on {f.attrs.get('base_pairs', '?')} moves between top-5 leagues (G+A per 90 kept "
+             f"{f.attrs.get('base_ratio', float('nan')):.2f} after the move) and the moves below; 90% interval "
+             "from resampling players.")
+    L.append("")
+    L.append("| League | Movers to the top five | Seasons | Factor (90% interval) |")
+    L.append("|---|---|---|---|")
+    for r in f.itertuples():
+        fac = f"{r.factor:.2f} ({r.low:.2f}–{r.high:.2f})" if pd.notna(r.factor) else "too few movers"
+        L.append(f"| {r.league} | {r.pairs} | {r.seasons} | {fac} |")
+    L.append("")
+    L.append("## Light role models")
+    L.append("")
+    L.append("Ridge regression of the full role score on percentiles of nine light metrics (xG, xA, shots, shots on "
+             "target, goals, assists, tackles, interceptions per 90, share of starts), trained on top-5 players "
+             "who appear in both data sets. The Sofascore rating is left out: it is not comparable across leagues.")
+    L.append("")
+    L.append("| Role | Training players | Cross-validated R² | Error (score points) | Used |")
+    L.append("|---|---|---|---|---|")
+    roles_shown = sorted({b["role"] for b in w.briefs} | {s["role"] for s in w.shortlists.values() if s["role"]})
+    for r in roles_shown:
+        m = w.models.get(r)
+        if m is None:
+            L.append(f"| {r.replace('_', ' ')} | – | – | – | no data |")
+            continue
+        L.append(f"| {r.replace('_', ' ')} | {m.n} | {m.r2:.2f} | ±{m.rmse:.0f} | {'yes' if m.usable else 'no'} |")
+    n_ok = sum(m.usable for m in w.models.values())
+    L.append("")
+    L.append(f"{n_ok} of {len(w.models)} roles pass overall; attacking and wide roles do best "
+             "(shadow striker, inside forward R² above 0.8).")
+    L.append("")
+
+    hz_name = {"short_term": "Short term (ready now)", "medium_term": "Medium term", "long_term": "Long term"}
+    for b in w.briefs:
+        key = f"{b['slot']}:{b['role']}"
+        s = w.shortlists[key]
+        L.append(f"## {b['slot']}: {b['role'].replace('_', ' ')} (minimum {star_label(b['target_minimum_stars'])})")
+        L.append("")
+        if s["role"] is None:
+            L.append("No light model for this role: see the watch list.")
+        else:
+            m = w.models[s["role"]]
+            L.append(f"Ranked as **{s['role'].replace('_', ' ')}**"
+                     + (" (stand-in: the closest role the light data can estimate)" if s["substitute"] else "")
+                     + f"; error ±{m.rmse:.0f} score points. {s['n_fit']} players fit the slot. Top {SHOW} per "
+                     "horizon by estimated score (long term: estimated potential). *Meets bar*: the horizon's rule "
+                     "holds on the central estimate (yes), only at the top of the range (within error), or not (no).")
+            L.append("")
+            for hz, t in s["tables"].items():
+                L.append(f"**{hz_name[hz]}**")
+                L.append("")
+                if t.empty:
+                    L.append("*nobody in the age window*")
+                    L.append("")
+                    continue
+                L.append("| Player | Club now | 2025-26 league | Age | Value | Est. score | Stars now (range) | "
+                         "Potential | Meets bar | xG+xA /90 (adj.) | Tackles+int /90 |")
+                L.append("|---|---|---|---|---|---|---|---|---|---|---|")
+                for r in t.itertuples():
+                    att = r.expected_goals_p90 + r.expected_assists_p90
+                    dfn = r.tackles_p90 + r.interceptions_p90
+                    L.append(f"| {r.name} | {r.club_now} | {r.league_2025_26} | {int(r.age)} | {_money(r.value_eur)} | "
+                             f"{r.est_score:.0f} ± {m.rmse:.0f} | {_range_stars(r)} | {star_label(r.stars_potential)} | "
+                             f"{r.meets_bar} | {att:.2f} | {dfn:.1f} |")
+                L.append("")
+        wl = w.watch[key]
+        L.append(f"**Watch list, basic data only** (other leagues, {WATCH_MIN}+ minutes in 2025-26, age window of the "
+                 "brief, by market value; no performance score)")
+        L.append("")
+        if wl.empty:
+            L.append("*nobody*")
+        else:
+            L.append("| Player | Club | League | Age | Minutes | G+A /90 (adj.) | Value | Contract |")
+            L.append("|---|---|---|---|---|---|---|---|")
+            for r in wl.itertuples():
+                con = f"{r.contract_expiration_date:%b %Y}" if pd.notna(r.contract_expiration_date) else "–"
+                L.append(f"| {r.player_name} | {r.current_club_name} | {r.league} | {int(r.age)} | {r.minutes:.0f} | "
+                         f"{r.ga90_adj:.2f} | {_money(r.market_value_in_eur)} | {con} |")
+        L.append("")
+
+    L.append("## Brighton check, wider")
+    L.append("")
+    L.append("Which data would have shown each paid signing's season before the move? For the wider leagues: his "
+             "goals and assists per 90, discounted by the league factor, as a percentile of top-5 players in the "
+             "same Transfermarkt position group that season.")
+    L.append("")
+    L.append("| Date | Player | From | Fee | Season before | League | Minutes | Coverage | G+A /90 adj. (pct vs top 5) |")
+    L.append("|---|---|---|---|---|---|---|---|---|")
+    for r in br.itertuples():
+        ga = (f"{r.ga90_adj:.2f} ({r.ga90_pct_vs_top5:.0f})" if pd.notna(getattr(r, "ga90_adj", float("nan")))
+              else "–")
+        mins = f"{r.minutes:.0f}" if pd.notna(r.minutes) else "–"
+        L.append(f"| {r.date} | {r.player} | {r._3} | €{r.fee_eur_m:g}m | {r.season_before} | {r.league} | {mins} | "
+                 f"{r.coverage} | {ga} |")
+    L.append("")
+    L.append("## Limits")
+    L.append("")
+    L.append("- **Estimates, not measurements.** The error is the cross-validated error on top-5 players; for "
+             "other leagues it is probably larger, because the league discount is itself uncertain.")
+    L.append("- **Only attacking output is discounted.** Tackles and interceptions depend more on how much a team "
+             "defends than on league level, and there is no data here to estimate a defensive factor. Defensive "
+             "estimates from weaker leagues may be too high.")
+    L.append("- **Part season.** The Sofascore file stops on 20 April 2026, before the last rounds; per-90 rates "
+             "are used, so this matters little for ranking.")
+    L.append("- **Club and position.** Current club from FC 27 (October 2026) or Transfermarkt (July 2026); several "
+             "players have since moved, some to top-5 clubs. Position from the FC 27 card where linked, else "
+             "Transfermarkt.")
+    L.append("- **Not covered:** the Championship, Scandinavia outside Denmark, Austria, Switzerland, Czechia, "
+             "South America and Asia. Rutter and João Pedro (Championship) and Mitoma (Japan) stay invisible.")
+    L.append("- **Brighton check positions** are Transfermarkt's current ones: Wieffer, a midfielder at Feyenoord, "
+             "is compared with defenders because Transfermarkt now lists him as one.")
+    L.append("")
+    L.append("Built with `python -m ai_scout wider`. Files: `05_wider_candidates.csv` (every scored player and role "
+             "estimate), `05_league_factors.csv`, `05_brighton_wider.csv`.")
+    L.append("")
+    return "\n".join(L)
+
+
+def write_wider(w, cfg: dict, out_dir: Path) -> Path:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    md = out_dir / "05_wider_search.md"
+    md.write_text(render_wider(w, cfg), encoding="utf-8")
+    rows = []
+    for key, s in w.shortlists.items():
+        for hz, t in s["tables"].items():
+            rows.append(t.assign(brief=key, role_used=s["role"], horizon_table=hz))
+    keep = ["brief", "role_used", "horizon_table", "player_id", "tm_id", "name", "club_now", "league_2025_26", "age",
+            "value_eur", "main_position", "position_source", "minutes_played", "est_score", "est_low", "est_high",
+            "stars_low", "stars_now", "stars_high", "est_potential", "stars_potential", "meets_bar", "budget"]
+    (pd.concat(rows)[keep] if rows else pd.DataFrame(columns=keep)).round(2).to_csv(
+        out_dir / "05_wider_candidates.csv", index=False)
+    w.factors.round(3).to_csv(out_dir / "05_league_factors.csv", index=False)
+    w.brighton.to_csv(out_dir / "05_brighton_wider.csv", index=False)
+    return md

@@ -29,6 +29,8 @@ KAGGLE_DATASETS = {
     "fc27_players": "mikedpad/ea-sports-fc27-player-ratings",
     # FBref top-5-league seasons 2017-18 to 2024-25 (CC0), used only by the backtest
     "history_2017_2025": "emrey3lmaz/top-5-league-football-player-stats-2017-2025",
+    # Sofascore 2025-26 to 20 April 2026, incl. Eredivisie, Liga Portugal, Super Lig: wider search
+    "sofascore_extra_2025_26": "kaanyorgun/european-top-leagues-player-stats-25-26",
 }
 
 # single files from Kaggle datasets: key -> (dataset ref, file name)
@@ -38,6 +40,10 @@ KAGGLE_FILES = {
     # market value history and transfers, used only by the backtest
     "transfermarkt_valuations": ("davidcariboo/player-scores", "player_valuations.csv"),
     "transfermarkt_transfers": ("davidcariboo/player-scores", "transfers.csv"),
+    # per-game minutes, goals and assists in 14 leagues: league factors and the wider search
+    "transfermarkt_appearances": ("davidcariboo/player-scores", "appearances.csv"),
+    "transfermarkt_games": ("davidcariboo/player-scores", "games.csv"),
+    "transfermarkt_competitions": ("davidcariboo/player-scores", "competitions.csv"),
 }
 
 FPL_CORE_BASE = "https://raw.githubusercontent.com/olbauday/FPL-Core-Insights/main/data"

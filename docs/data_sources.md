@@ -239,3 +239,20 @@ Also checked and not used: hubertsidorowicz/football-players-stats-2024-2025 (FB
 
 **Caveat:** FBref's metrics differ from the Sofascore/Understat metrics of the production benchmark, so the as-of role scores use proxies for seven metrics (listed in `configs/metric_map_fbref.yaml`). Outcomes are measured with the production metrics, which makes the test harder, not easier: any ranking has to survive a change of data source.
 
+
+---
+
+## 10. Wider search data (added 20 Dec 2026, files downloaded and inspected)
+
+Used by the AI Scout wider search (`src/ai_scout/wider.py`, report `05_wider_search.md`). Raw files stay in `data/raw/` and are never committed.
+
+| Dataset | Use | What the files actually contain |
+|---|---|---|
+| **kaanyorgun/european-top-leagues-player-stats-25-26** (licence "Other": the description says the data belong to Sofascore and allows educational, research and non-commercial portfolio use only; updated 20 Apr 2026) | Light role-score estimates for the Eredivisie, Liga Portugal and Süper Lig; top-5 rows to train the estimates | `all_player_profiles.csv` (4,588 players: `player_id`, `name`, `league`, `position` G/D/M/F, `market_value`) and `all_player_stats.csv` (3,730 rows × 17: `player_id`, `league`, `appearances`, `matches_started`, `minutes_played`, `goals`, `assists`, `expected_goals`, `expected_assists`, `rating`, `total_shots`, `shots_on_target`, `yellow_cards`, `red_cards`, `tackles`, `interceptions`, `saves`). Eight leagues: the top five plus Eredivisie, Liga Portugal, Süper Lig. Season 2025-26 up to 20 April 2026. `player_id` is the Sofascore id, the same as the main benchmark's `player id` (97% of its top-5 rows match). No passing, aerial, crossing or goalkeeping detail beyond saves. |
+| **davidcariboo/player-scores**: `appearances.csv`, `games.csv`, `competitions.csv` (CC0) | League factors (players who moved into the top five), watch lists, Brighton check, wider | One row per player per game: minutes, goals, assists, cards, competition. Domestic-league appearances exist for **14 leagues** only: the top five plus Belgium, Denmark, Greece, the Netherlands, Portugal, Russia, Scotland, Turkey and Ukraine, seasons 2012-13 to 2025-26 (Russia to 2023-24). The other leagues in `competitions.csv` (Brazil, Argentina, MLS, Austria, Switzerland, Scandinavia outside Denmark, Japan, ...) have no appearances. No Championship. |
+
+Also checked and not used:
+- seangularity/european-footballers-statistics-2324-8-leagues: a free one-season sample (2023-24) of appearances, goals, assists and minutes; the full dataset is sold separately. Transfermarkt appearances cover the same and more.
+- nightlydata/english-football-analytics-open-data (CC BY 4.0): Premier League and Championship club models plus 2026-27 player percentiles, but without the values behind them (within-division percentiles only), so Championship players cannot be put on the benchmark scale.
+
+**Caveat:** the Sofascore numbers in the light data and the main benchmark come from the same provider, so the estimates are trained and applied on the same definitions. The league factors use goals and assists only, so only attacking output is discounted; defensive actions are not adjusted for league level.
