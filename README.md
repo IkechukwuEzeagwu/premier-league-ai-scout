@@ -2,7 +2,7 @@
 
 **Author:** IkechukwuEzeagwu
 **Stack:** Python, Pandas, scikit-learn, OpenAI API
-**Status:** plan v2. It includes the club's scouting requirements and the Brighton research.
+**Status:** plan v2.1. It includes the club's scouting requirements, the Brighton research, and the chosen European data sources.
 
 An AI-assisted recruitment system that:
 
@@ -43,7 +43,8 @@ Manchester United cannot copy Brighton's whole model: they need to win now and c
 |---|---|---|---|
 | United squad 2026-27, PL player stats (xG, xA, defensive actions, GK stats) | FPL Core Insights (`players`, `team_history`, `playermatchstats`, `playerstats`) | PL 2024-25 to now, updated twice a day | No age, value or contract |
 | Age, foot, height, sub-position, contract expiry, market value history, basic stats for about 35 leagues | Transfermarkt datasets (CC0) | Up to **6 July 2026** (updates paused) | No 2026-27 squads; no xG |
-| European advanced per-90 stats | **Unresolved** (FBref blocked for automated access; Understat unreachable) | — | See `docs/data_sources.md` §7 |
+| **Benchmark stats, all top-5 leagues** (xG, xA, xGChain, xGBuildup, passing, duels, defending, GK) | Kaggle `chuongtrinh/top-5-league-individual-stats-season-20252026` (FBref + Understat + Sofascore merge) | Full 2025-26 season; 2,839 players × 171 columns | No progressive passes/carries (proxies used) |
+| Current-season form, non-PL players | Kaggle `hubertsidorowicz/football-players-stats-2026-2027` | 2026-27 to date, updated during the season | Basic stats only |
 | Team style (possession, directness, pressing proxies) | FPL Core `matches` | PL | — |
 | Value estimates | Project 2 output (optional) | — | — |
 
@@ -138,7 +139,7 @@ adjusted_metric = per90_shrunk * league_strength_index ** alpha
 Every player gets a 0-100 score for each role they are eligible for, from percentiles within their position group across the **Europe benchmark pool**.
 
 ```
-ROLES (configs/roles.yaml; editable):
+ROLES (configs/roles.yaml; editable; metric names map to dataset columns in configs/metric_map.yaml):
   ball_playing_cb:     {pos: [CB], w: {prog_passes_p90:.25, pass_pct:.20, interceptions_p90:.20,
                                        aerial_win_pct:.15, tackles_won_p90:.10, long_ball_pct:.10}}
   dominant_cb:         {pos: [CB], w: {aerial_win_pct:.30, clearances_p90:.20, blocks_p90:.15,

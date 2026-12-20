@@ -156,7 +156,7 @@ kaggle datasets download -d marcohuiii/english-premier-league-epl-match-data-200
 - **Leagues collected (from `config.yml`):** the top five leagues (GB1, ES1, IT1, L1, FR1), plus the Netherlands, Portugal, Belgium (including play-offs), Turkey, Greece, Scotland, Russia, Ukraine, Denmark, Austria, Switzerland, Poland, Sweden, Norway, the Czech Republic, Croatia, Serbia, Romania, Brazil, Argentina, the USA (MLS), Mexico, Colombia, Saudi Arabia, Japan, South Korea and Australia, along with domestic cups and European club competitions. Ecuador and Paraguay, Brighton's examples, are **not** in the list.
 - **Performance data:** `appearances` holds goals, assists, cards and minutes per game. There is **no xG or advanced stats**.
 
-## 7. European advanced stats: an unresolved gap
+## 7. European advanced stats
 
 To compare players "with the best 5 in Europe" on xG, progression and defensive actions, we need per-90 advanced stats outside the Premier League. Status when checked on 20 Dec 2026. All of these sites use bot protection that blocks automated requests; this project does **not** try to get around that protection:
 
@@ -170,5 +170,24 @@ To compare players "with the best 5 in Europe" on xG, progression and defensive 
 | StatsBomb open data | Free, but only selected competitions and seasons |
 | soccerdata (Python package, Apache-2.0) | A scraper for FBref, Understat, WhoScored, Sofascore and others. Its README tells users to follow each site's terms of service, and it does not grant data rights. |
 | Paid providers (Opta, Wyscout, StatsBomb) | Full coverage; costs money |
+
+### 7.1 Chosen source: Kaggle (checked 20 Dec 2026, files downloaded and inspected)
+
+| Dataset | Use in the AI Scout | What the files actually contain |
+|---|---|---|
+| **chuongtrinh/top-5-league-individual-stats-season-20252026** ("Top 5 league individual stats season 2025/2026"), MIT, v3, updated 11 Jun 2026 | **Main benchmark ("full" tier):** ranks every player against the PL top 5 and Europe top 5 | One file, `PERFECT_scouting_data_2026.csv`: 2,839 players × 171 columns, a **complete 2025-26 season** (PL, La Liga, Serie A, Bundesliga, Ligue 1). The uploader describes it as merged from FBref, Understat and Sofascore. Column groups: FBref basics (`Playing Time_*`, `Performance_*`, `Standard_*`); Understat (`xg_under`, `np_xg_under`, `xa_under`, `xg_chain_under`, `xg_buildup_under`, `key_passes_under`); Sofascore (`accuratePasses`, `accurateFinalThirdPasses`, `accurateLongBalls`, `accurateCrosses`, `aerialDuelsWon(Percentage)`, `groundDuelsWon`, `tackles`, `tacklesWon`, `interceptions`, `clearances`, `outfielderBlocks`, `ballRecovery`, `possessionWonAttThird`, `dribbledPast`, `successfulDribbles`, `bigChancesCreated`, `keyPasses`, `expectedGoals`, `expectedAssists`, `touches`, `possessionLost`, `goalsPrevented`, `highClaims`, `runsOut`, `saves*`, `rating`, ...). Of the 1,577 players with ≥ 900 minutes, 100% have the Sofascore stats and 99% have the Understat stats. `goalsPrevented` is filled only for goalkeepers. |
+| **hubertsidorowicz/football-players-stats-2026-2027**, MIT, v16, updated 14 Dec 2026 (the description says "automatically updated throughout the season") | **Current-season form ("basic" tier)** for non-PL players | 2,377 players × 102 columns, 2026-27 to date. FBref **basic** stats only: minutes, starts, goals, assists, shots, shots on target, tackles won, interceptions, crosses, fouls, cards, on-pitch +/-, goalkeeper basics. **No xG, progression or passing columns.** |
+| hubertsidorowicz/football-players-stats-2025-2026 | Not used | The description lists xG, PrgP and more, but the **current file (v36) has none of them**: the same 102 basic columns as 2026-27. This fits FBref's notice about removing advanced data. |
+| kenmutisya/football-xg-stats-sample | Not used | A one-off scrape (24 Nov 2026) with a "check the original source's terms" licence and a paid upsell. Redundant with the main dataset. |
+
+**Licence caveat:** the Kaggle uploaders label their datasets MIT, but the numbers originally come from FBref, Understat and Sofascore, and their terms (which could not be read, see above) may restrict reuse. This project therefore uses the data only for **personal, non-commercial analysis**. **Raw files are never committed** to the repository (`data/raw/` is in `.gitignore`). The README tells readers to download them from Kaggle.
+
+**How the sources fit together:**
+- *Benchmarks and role scores* use the 2025-26 full-season merged dataset, so every league has the same metrics.
+- *Current form* uses FPL Core Insights 2026-27 for Premier League players (full stats) and the hubertsidorowicz 2026-27 file for other leagues (basic stats). It adjusts a player's rating up or down; it does not replace the benchmark.
+- *Age, value and contract* come from Transfermarkt (snapshot to July 2026).
+- *Linking players across sources:* name + club + birth year (`born_` / `Born`) + position, using the same fuzzy matching as Project 2.
+
+**Still missing:** FBref-style progressive passes and carries. Proxies: `accurateFinalThirdPasses`, `successfulDribbles`, Understat `xg_buildup_under` and `xg_chain_under`.
 
 **Fallback design:** the pipeline accepts any per-player CSV that has the columns defined in `configs/metric_map.yaml`. Until one is available, European players are compared on Transfermarkt's basic stats (minutes, goals, assists per 90) plus market value, and the report labels those comparisons as **"basic-stats only"**.

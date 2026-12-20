@@ -1,0 +1,34 @@
+# Maps the generic metric names used in configs/roles.yaml to source columns.
+# Benchmark source: chuongtrinh/top-5-league-individual-stats-season-20252026 (2025-26).
+# Per-90 rates are computed in code as 90 * total / minutes.
+minutes: "Playing Time_Min"
+npxg: np_xg_under                  # Understat
+xa: xa_under                       # Understat
+xg_chain: xg_chain_under           # Understat; involvement in possessions ending in a shot
+xg_buildup: xg_buildup_under       # Understat; progression proxy (excludes shot and key pass)
+key_passes: keyPasses
+big_chances_created: bigChancesCreated
+final_third_passes: accurateFinalThirdPasses   # proxy for prog_passes
+long_balls_acc: accurateLongBalls
+long_ball_pct: accurateLongBallsPercentage
+pass_pct: accuratePassesPercentage
+crosses_acc: accurateCrosses
+dribbles: successfulDribbles       # proxy for prog_carries
+touches: touches
+possession_lost: possessionLost
+tackles_won: tacklesWon
+interceptions: interceptions
+recoveries: ballRecovery
+possession_won_att_third: possessionWonAttThird
+clearances: clearances
+blocks: outfielderBlocks
+aerial_won: aerialDuelsWon
+aerial_win_pct: aerialDuelsWonPercentage
+ground_duels_won: groundDuelsWon
+dribbled_past: dribbledPast
+errors_to_shot: errorLeadToShot
+goals_prevented: goalsPrevented    # GK only
+high_claims: highClaims
+runs_out_success: successfulRunsOut
+saves: saves
+sofascore_rating: rating
