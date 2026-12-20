@@ -1,36 +1,62 @@
 club: "Manchester United"
+club_aliases: ["Manchester United", "Manchester Utd", "Man Utd"]
 season: "2026-27"
 as_of_date: "2026-12-20"
 
-formation: "TO_CONFIRM"            # e.g. 3-4-2-1 or 4-2-3-1; drives the slots below
-slots:                              # position slot -> role the coach wants in it
-  GK:  sweeper_keeper
-  RCB: ball_playing_cb
-  CB:  dominant_cb
-  LCB: ball_playing_cb
-  RWB: attacking_wing_back
-  LWB: attacking_wing_back
-  CM1: deep_playmaker
-  CM2: ball_winning_mid
-  AM1: creative_10
-  AM2: inside_forward
-  ST:  complete_forward
+# Formations, given by the user: 4-2-3-1 as the main shape, 4-3-3 sometimes.
+# weight = share of the needs analysis that each formation drives.
+# Slot roles are a PROPOSAL derived from the FC 27 FC IQ roles of United's current
+# senior men's squad (see README section 3). Edit them to match the coach's intent.
+formations:
+  "4-2-3-1":
+    weight: 0.7
+    slots:
+      GK:  ball_playing_keeper
+      RB:  wingback
+      RCB: ball_playing_defender
+      LCB: defender
+      LB:  attacking_wingback
+      RDM: holding
+      LDM: deep_lying_playmaker
+      CAM: playmaker
+      RW:  inside_forward
+      LW:  inside_forward
+      ST:  advanced_forward
+  "4-3-3":
+    weight: 0.3
+    slots:
+      GK:  ball_playing_keeper
+      RB:  wingback
+      RCB: ball_playing_defender
+      LCB: defender
+      LB:  attacking_wingback
+      CDM: holding
+      RCM: box_to_box
+      LCM: playmaker
+      RW:  inside_forward
+      LW:  winger
+      ST:  advanced_forward
 
-horizons:                           # age at as_of_date
+squad_filter:
+  gender: "Men's Football"            # FC 27 "Man Utd" also contains the women's team
+  league: "Premier League"
+
+horizons:                             # age at as_of_date
   short_term:  {age_min: 24, age_max: 31, ready_now: true}
   medium_term: {age_min: 20, age_max: 25}
   long_term:   {age_min: 16, age_max: 21}
 
-budget_tiers_eur_m:                 # on market value (or the Project 2 model value)
+budget_tiers_eur_m:                   # on market value (or the Project 2 model value)
   low:  [0, 20]
   mid:  [20, 50]
   high: [50, null]
 
 min_minutes: 900
-shortlist_per_cell: 3               # 3 horizons x 3 budgets x 3 = up to 27 per need
+shortlist_per_cell: 3                 # 3 horizons x 3 budgets x 3 = up to 27 per need
 benchmark_pool:
-  premier_league: {competitions: [GB1]}
-  europe:         {competitions: [GB1, ES1, IT1, L1, FR1], include_ucl: true}
+  premier_league: {competitions: ["ENG-Premier League"]}
+  europe:         {competitions: ["ENG-Premier League", "ESP-La Liga", "ITA-Serie A", "GER-Bundesliga", "FRA-Ligue 1"]}
+role_familiarity_weight: 0.05         # weight of EA's FC IQ role rating in the fit score (game data, kept small)
 llm:
   model: "SET_CURRENT_OPENAI_MODEL"
   temperature: 0.3

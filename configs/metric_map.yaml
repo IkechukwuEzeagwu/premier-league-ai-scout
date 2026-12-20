@@ -32,3 +32,24 @@ high_claims: highClaims
 runs_out_success: successfulRunsOut
 saves: saves
 sofascore_rating: rating
+
+# Basic-tier source: hubertsidorowicz/football-players-stats-2026-2027 (current season, non-PL).
+basic_tier:
+  minutes: Min
+  np_goals: G-PK
+  assists: Ast
+  goals_plus_assists: G+A-PK      # non-penalty goals + assists
+  shots: Sh
+  shots_on_target: SoT
+  tackles_won: TklW
+  interceptions: Int
+  crosses: Crs
+  saves: Saves
+
+# Role-familiarity source: dahipoomjj/ea-fc-27-player-ratings-and-detailed-in-game-stats (FC 27, 24 Oct 2026).
+fc27:
+  positions: positions             # e.g. "CAM, CM"
+  fc_iq_roles: fc_iq_roles         # "CAM Playmaker ++: 84.8; CM Playmaker ++: 84.6"
+  overall: overall
+  preferred_foot: preferred_foot
+  height: height

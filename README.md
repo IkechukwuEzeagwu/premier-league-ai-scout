@@ -2,7 +2,7 @@
 
 **Author:** IkechukwuEzeagwu
 **Stack:** Python, Pandas, scikit-learn, OpenAI API
-**Status:** plan v2.1. It includes the club's scouting requirements, the Brighton research, and the chosen European data sources.
+**Status:** plan v2.2. It includes the club's scouting requirements, the Brighton research, the chosen European data sources, and United's formations with FC 27 roles.
 
 An AI-assisted recruitment system that:
 
@@ -47,6 +47,8 @@ Manchester United cannot copy Brighton's whole model: they need to win now and c
 | Current-season form, non-PL players | Kaggle `hubertsidorowicz/football-players-stats-2026-2027` | 2026-27 to date, updated during the season | Basic stats only |
 | Team style (possession, directness, pressing proxies) | FPL Core `matches` | PL | — |
 | Value estimates | Project 2 output (optional) | — | — |
+| Squads, detailed positions, **player roles** for every club | Kaggle `dahipoomjj/ea-fc-27-player-ratings-and-detailed-in-game-stats` (EA SPORTS FC 27 FC IQ roles; collected from FUT.GG, 24 Oct 2026) | 9,962 cards; 96% of PL players in EA's full list, 75-88% in the other top leagues; also Eredivisie, Liga Portugal, Argentina, MLS, Championship | Game ratings, not match data; mixes men's and women's teams under one club name; misses some fringe players |
+| Full FC 27 player list with birthdates | Kaggle `mikedpad/ea-sports-fc27-player-ratings` (EA ratings API, 12 Sep 2026) | 17,849 men's players | No roles; heights not yet published |
 
 **Data rules for this project**
 - Every comparison states its **data tier**: `full` (advanced stats) or `basic` (minutes, goals, assists only). Players are never ranked across tiers without a label.
@@ -57,45 +59,59 @@ Manchester United cannot copy Brighton's whole model: they need to win now and c
 
 ## 3. Configuration (club profile = what the "coach" asks for)
 
+### Formations
+United play a **4-2-3-1** as their main shape and sometimes a **4-3-3**. Both go in the config, each with a weight for how much it counts in the needs analysis (4-2-3-1: 0.7, 4-3-3: 0.3). The squad audit fits every player into his best slot in **each** formation. A position counts as a need if it is weak in the main shape, or weak in both.
+
+### Slot roles: a proposal taken from FC 27
+Role names follow EA SPORTS FC 27's **FC IQ roles** (Playmaker, Deep Lying Playmaker, Inside Forward, Advanced Forward and so on), so they read like the in-game player roles. The proposed role for each slot comes from the FC IQ roles of United's current senior men's squad (full table: [docs/man_utd_fc27_squad.md](docs/man_utd_fc27_squad.md)):
+
+| Slot (4-2-3-1) | Proposed role | Evidence from United's FC 27 squad |
+|---|---|---|
+| GK | Ball Playing Keeper | Lammens: GK Ball Playing Keeper + (80.7) |
+| RB | Wingback | Dalot: RB Inverted Wingback / Wingback; Mazraoui: RB Fullback ++ |
+| RCB | Ball Playing Defender | Martínez: CB Ball Playing Defender + |
+| LCB | Defender | de Ligt, Maguire, Yoro, Heaven: CB Defender + |
+| LB | Attacking Wingback | Dorgu: LB Attacking Wingback + |
+| RDM | Holding | Baleba, Andrey Santos: CDM/CM Holding + |
+| LDM | Deep Lying Playmaker | Tielemans, Mainoo: CDM Deep Lying Playmaker + |
+| CAM | Playmaker | Bruno Fernandes: CAM Playmaker ++ (84.8) |
+| RW | Inside Forward | Mbeumo: RM/RW Inside Forward + (86.5); Amad: RM/RW Inside Forward + |
+| LW | Inside Forward | Cunha, Rashford: LM/LW Inside Forward + |
+| ST | Advanced Forward | Rashford: ST Advanced Forward + (85.7); Zirkzee: ST Advanced Forward +; **but** Šeško is listed as Poacher / Target Forward |
+
+For the 4-3-3, the back five stay the same, then **CDM** Holding, **RCM** Box to Box (Ugarte: CM Box to Box +), **LCM** Playmaker (Bruno), **RW** Inside Forward, **LW** Winger (Rashford: LW Winger + 83.5), **ST** Advanced Forward.
+
+These are EA's views of the *players*, not the manager's instructions. Treat the table as a starting point and edit `configs/man_utd.yaml` to match how the coach actually wants each slot played. The striker slot needs a decision: an Advanced Forward profile fits Rashford and Zirkzee, while Šeško, the main striker signing, is rated as a Poacher / Target Forward.
+
+### Every club, not just United
+The same FC 27 file gives positions and FC IQ roles for every club in the leagues it covers. Two uses:
+1. **Any club's config can be generated automatically:** take the club's strongest XI by FC 27 overall, assign each slot of the chosen formation the most common top FC IQ role among the players who fill it, then let the user edit.
+2. **Every target gets EA's role tags**, which feed a small "role familiarity" term in the fit score (weight 0.05; Stage 6) and help with position eligibility.
+
+### Config file
 `configs/man_utd.yaml` (abbreviated):
 
 ```yaml
-club: "Manchester United"
-season: "2026-27"
-as_of_date: "2026-12-20"
-
-formation: "TO_CONFIRM"            # e.g. 3-4-2-1 or 4-2-3-1; drives the slots below
-slots:                              # position slot -> role the coach wants in it
-  GK:  sweeper_keeper
-  RCB: ball_playing_cb
-  CB:  dominant_cb
-  LCB: ball_playing_cb
-  RWB: attacking_wing_back
-  LWB: attacking_wing_back
-  CM1: deep_playmaker
-  CM2: ball_winning_mid
-  AM1: creative_10
-  AM2: inside_forward
-  ST:  complete_forward
-
-horizons:                           # age at as_of_date
+formations:
+  "4-2-3-1":
+    weight: 0.7
+    slots: {GK: ball_playing_keeper, RB: wingback, RCB: ball_playing_defender, LCB: defender,
+            LB: attacking_wingback, RDM: holding, LDM: deep_lying_playmaker, CAM: playmaker,
+            RW: inside_forward, LW: inside_forward, ST: advanced_forward}
+  "4-3-3":
+    weight: 0.3
+    slots: {GK: ball_playing_keeper, RB: wingback, RCB: ball_playing_defender, LCB: defender,
+            LB: attacking_wingback, CDM: holding, RCM: box_to_box, LCM: playmaker,
+            RW: inside_forward, LW: winger, ST: advanced_forward}
+squad_filter: {gender: "Men's Football", league: "Premier League"}   # FC 27 "Man Utd" includes the women's team
+horizons:
   short_term:  {age_min: 24, age_max: 31, ready_now: true}
   medium_term: {age_min: 20, age_max: 25}
   long_term:   {age_min: 16, age_max: 21}
-
-budget_tiers_eur_m:                 # on market value (or the Project 2 model value)
-  low:  [0, 20]
-  mid:  [20, 50]
-  high: [50, null]
-
+budget_tiers_eur_m: {low: [0, 20], mid: [20, 50], high: [50, null]}
 min_minutes: 900
-shortlist_per_cell: 3               # 3 horizons x 3 budgets x 3 = up to 27 per need
-benchmark_pool:
-  premier_league: {competitions: [GB1]}
-  europe:         {competitions: [GB1, ES1, IT1, L1, FR1], include_ucl: true}
-llm:
-  model: "SET_CURRENT_OPENAI_MODEL"
-  temperature: 0.3
+shortlist_per_cell: 3
+role_familiarity_weight: 0.05
 ```
 
 The horizon age bands overlap on purpose (24-25, 20-21). A player in an overlap is placed in the horizon where they score highest, and is never listed in two horizons.
@@ -139,23 +155,20 @@ adjusted_metric = per90_shrunk * league_strength_index ** alpha
 Every player gets a 0-100 score for each role they are eligible for, from percentiles within their position group across the **Europe benchmark pool**.
 
 ```
-ROLES (configs/roles.yaml; editable; metric names map to dataset columns in configs/metric_map.yaml):
-  ball_playing_cb:     {pos: [CB], w: {prog_passes_p90:.25, pass_pct:.20, interceptions_p90:.20,
-                                       aerial_win_pct:.15, tackles_won_p90:.10, long_ball_pct:.10}}
-  dominant_cb:         {pos: [CB], w: {aerial_win_pct:.30, clearances_p90:.20, blocks_p90:.15,
-                                       tackles_won_p90:.20, dribbled_past_p90:-.15}}
-  attacking_wing_back: {pos: [RB,LB,RWB,LWB], w: {xa_p90:.25, crosses_acc_p90:.20, prog_carries_p90:.20,
-                                       final_third_passes_p90:.15, tackles_won_p90:.20}}
-  ball_winning_mid:    {pos: [DM,CM], w: {tackles_won_p90:.25, interceptions_p90:.25, recoveries_p90:.25,
-                                       pass_pct:.25}}
-  deep_playmaker:      {pos: [DM,CM], w: {prog_passes_p90:.30, pass_pct:.25, long_ball_acc_p90:.20,
-                                       final_third_passes_p90:.25}}
-  creative_10:         {pos: [AM,CM], w: {xa_p90:.30, chances_created_p90:.30, dribbles_p90:.20, npxg_p90:.20}}
-  inside_forward:      {pos: [LW,RW,AM], w: {npxg_p90:.30, dribbles_p90:.25, touches_box_p90:.25, xa_p90:.20}}
-  complete_forward:    {pos: [ST], w: {npxg_p90:.35, touches_box_p90:.20, xa_p90:.15,
-                                       aerial_win_pct:.15, shot_on_target_pct:.15}}
-  sweeper_keeper:      {pos: [GK], w: {goals_prevented_p90:.45, sweeper_actions_p90:.25, gk_long_ball_acc:.30}}
-  BASIC_TIER fallback: {npxg_p90 -> goals_p90, xa_p90 -> assists_p90}; other weights renormalised
+ROLES: configs/roles.yaml defines 28 roles named after FC 27 FC IQ roles (some apply at more than one position), grouped by position:
+  GK:  goalkeeper, ball_playing_keeper, sweeper_keeper
+  CB:  defender, ball_playing_defender, stopper, wideback
+  RB/LB: fullback, wingback, attacking_wingback, inverted_wingback, falseback
+  CDM: holding, deep_lying_playmaker, centre_half, box_crasher, wide_half
+  CM:  box_to_box, deep_lying_playmaker, holding, playmaker, half_winger
+  CAM: playmaker, shadow_striker, half_winger
+  RW/LW/RM/LM: inside_forward, winger, wide_playmaker, wide_midfielder
+  ST:  advanced_forward, poacher, target_forward
+  each role = {positions: [...], weights: {metric: w}}, e.g.
+    deep_lying_playmaker: {xg_buildup .25, long_balls_acc .20, pass_pct .20, final_third_passes .20, recoveries .15}
+    inside_forward:       {npxg .30, dribbles .25, xg_chain .25, xa .20}
+  metric names -> dataset columns: configs/metric_map.yaml
+  BASIC_TIER fallback: npxg -> np_goals, xa -> assists, xg_chain -> goals+assists; others dropped, weights renormalised
 
 FUNCTION role_score(player, role):
     pct[m] = percentile of player's adjusted metric m among the role's positions in the Europe pool
@@ -163,14 +176,19 @@ FUNCTION role_score(player, role):
     RETURN raw  (0-100)
 ```
 
-Positions come from Transfermarkt's `sub_position` (Centre-Back, Left-Back, Defensive Midfield and so on), which is more detailed than FPL's four groups.
+**Positions** come from FC 27's position list (GK, CB, RB, LB, CDM, CM, CAM, RM, LM, RW, LW, ST), falling back to Transfermarkt's `sub_position`. Both are more detailed than FPL's four groups or FBref's FW/MF/DF/GK.
+
+**Two separate role signals, never mixed up:**
+- **Role score (0-100):** real 2025-26 match performance, weighted as above. This drives rankings and stars.
+- **Role familiarity:** EA's FC IQ rating for the same role (for example "CAM Playmaker ++: 84.8"). It is game data, so it only (a) confirms position eligibility and (b) adds a small term to the fit score. Reports label it "EA FC 27 role rating", never as a statistic.
 
 ### Stage 3: Squad audit (Manchester United against the top 5)
 
 ```
 FUNCTION squad_audit(club, universe, cfg):
-    FOR each slot s IN cfg.slots:
-        role = cfg.slots[s]
+    FOR each formation f IN cfg.formations:          # 4-2-3-1 (weight 0.7), 4-3-3 (0.3)
+      FOR each slot s IN f.slots:
+        role = f.slots[s]
         pl_top5 = top 5 by role_score among Premier League players eligible for role (min minutes)
         eu_top5 = top 5 by role_score among the Europe pool
         FOR each club player p eligible for role:
@@ -247,7 +265,7 @@ Display example: `★★★★☆ now · ★★★★½ potential · 🟢 fit` (
 
 ```
 FUNCTION scout(need, universe, cfg):
-    role = cfg.slots[need.slot]
+    role = cfg.formations[need.formation].slots[need.slot]
     pool = universe WHERE eligible(role) AND club != cfg.club AND minutes >= cfg.min_minutes
 
     FOR each candidate c IN pool:
@@ -263,7 +281,9 @@ FUNCTION scout(need, universe, cfg):
             value         = Project 2 gap_pct percentile, OR output-per-€ percentile
             market_ineff  = league price-per-output index (Brighton "ponds"; R5)
             risk          = 100 - risk_score (below)
-        weights by horizon:
+            familiarity   = EA FC 27 FC IQ rating for this role (0-100; 0 if not listed for it)
+        weights by horizon (then familiarity gets cfg.role_familiarity_weight = 0.05,
+                            and the other weights are scaled by 0.95):
             short_term:  perf .45, style .20, risk .20, value .10, potential .05
             medium_term: perf .30, potential .25, style .15, value .15, risk .10, market_ineff .05
             long_term:   potential .40, perf .15, market_ineff .15, value .15, style .10, risk .05

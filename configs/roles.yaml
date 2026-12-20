@@ -1,0 +1,60 @@
+# Role definitions, named after EA SPORTS FC 27 "FC IQ" roles so they read the same
+# as the in-game player roles. The weights below are OUR definitions, scored on
+# real 2025-26 performance data (see configs/metric_map.yaml). EA's own role
+# ratings are used only as a separate "role familiarity" signal (see README Stage 2).
+#
+# positions: FC 27 position codes a player must be listed at to be scored for the role.
+# weights:   metric -> weight. Negative weight = lower is better (scored as 100 - percentile).
+#            Weights in each role sum to 1.0 in absolute value. All counting metrics are per 90.
+
+goalkeeper:
+  goalkeeper:            {positions: [GK], weights: {goals_prevented: 0.50, saves: 0.20, high_claims: 0.15, errors_to_shot: -0.15}}
+  ball_playing_keeper:   {positions: [GK], weights: {goals_prevented: 0.35, pass_pct: 0.25, long_ball_pct: 0.20, long_balls_acc: 0.10, errors_to_shot: -0.10}}
+  sweeper_keeper:        {positions: [GK], weights: {goals_prevented: 0.35, runs_out_success: 0.30, pass_pct: 0.20, errors_to_shot: -0.15}}
+
+centre_back:
+  defender:              {positions: [CB], weights: {aerial_win_pct: 0.20, clearances: 0.20, interceptions: 0.20, tackles_won: 0.20, dribbled_past: -0.20}}
+  ball_playing_defender: {positions: [CB], weights: {pass_pct: 0.20, long_balls_acc: 0.20, xg_buildup: 0.15, interceptions: 0.15, aerial_win_pct: 0.15, dribbled_past: -0.15}}
+  stopper:               {positions: [CB], weights: {tackles_won: 0.30, ground_duels_won: 0.20, aerial_won: 0.20, interceptions: 0.15, dribbled_past: -0.15}}
+  wideback:              {positions: [CB], weights: {dribbles: 0.20, final_third_passes: 0.20, tackles_won: 0.20, ground_duels_won: 0.20, interceptions: 0.20}}
+
+full_back:               # applies to RB and LB
+  fullback:              {positions: [RB, LB], weights: {tackles_won: 0.25, interceptions: 0.20, crosses_acc: 0.20, pass_pct: 0.15, dribbled_past: -0.20}}
+  wingback:              {positions: [RB, LB], weights: {crosses_acc: 0.25, xa: 0.20, tackles_won: 0.20, dribbles: 0.20, recoveries: 0.15}}
+  attacking_wingback:    {positions: [RB, LB], weights: {xa: 0.25, crosses_acc: 0.20, dribbles: 0.20, final_third_passes: 0.20, big_chances_created: 0.15}}
+  inverted_wingback:     {positions: [RB, LB], weights: {pass_pct: 0.25, xg_buildup: 0.25, final_third_passes: 0.20, interceptions: 0.15, tackles_won: 0.15}}
+  falseback:             {positions: [RB, LB], weights: {pass_pct: 0.25, xg_buildup: 0.20, interceptions: 0.20, tackles_won: 0.20, dribbled_past: -0.15}}
+
+defensive_midfield:
+  holding:               {positions: [CDM, CM], weights: {tackles_won: 0.25, interceptions: 0.25, recoveries: 0.20, pass_pct: 0.15, dribbled_past: -0.15}}
+  deep_lying_playmaker:  {positions: [CDM, CM], weights: {xg_buildup: 0.25, long_balls_acc: 0.20, pass_pct: 0.20, final_third_passes: 0.20, recoveries: 0.15}}
+  centre_half:           {positions: [CDM], weights: {aerial_win_pct: 0.20, clearances: 0.20, interceptions: 0.20, tackles_won: 0.20, pass_pct: 0.20}}
+  box_crasher:           {positions: [CDM], weights: {npxg: 0.20, xg_chain: 0.20, recoveries: 0.20, tackles_won: 0.20, dribbles: 0.20}}
+  wide_half:             {positions: [CDM], weights: {recoveries: 0.25, final_third_passes: 0.20, tackles_won: 0.20, pass_pct: 0.20, crosses_acc: 0.15}}
+
+central_midfield:
+  box_to_box:            {positions: [CM], weights: {recoveries: 0.20, xg_chain: 0.20, tackles_won: 0.15, npxg: 0.15, dribbles: 0.15, final_third_passes: 0.15}}
+  playmaker:             {positions: [CM, CAM], weights: {xa: 0.25, key_passes: 0.25, final_third_passes: 0.20, xg_buildup: 0.15, dribbles: 0.15}}
+  half_winger:           {positions: [CM, CAM], weights: {dribbles: 0.25, xa: 0.20, key_passes: 0.20, final_third_passes: 0.20, npxg: 0.15}}
+
+attacking_midfield:
+  shadow_striker:        {positions: [CAM], weights: {npxg: 0.35, xg_chain: 0.20, xa: 0.15, key_passes: 0.15, dribbles: 0.15}}
+  # "playmaker" and "half_winger" above also apply at CAM
+
+wide:                    # applies to RW, LW, RM, LM
+  inside_forward:        {positions: [RW, LW, RM, LM], weights: {npxg: 0.30, dribbles: 0.25, xg_chain: 0.25, xa: 0.20}}
+  winger:                {positions: [RW, LW, RM, LM], weights: {dribbles: 0.30, crosses_acc: 0.25, xa: 0.25, npxg: 0.20}}
+  wide_playmaker:        {positions: [RW, LW, RM, LM], weights: {xa: 0.30, key_passes: 0.25, final_third_passes: 0.20, dribbles: 0.15, pass_pct: 0.10}}
+  wide_midfielder:       {positions: [RM, LM], weights: {crosses_acc: 0.20, xa: 0.20, recoveries: 0.20, tackles_won: 0.20, final_third_passes: 0.20}}
+
+striker:
+  advanced_forward:      {positions: [ST], weights: {npxg: 0.40, dribbles: 0.20, xg_chain: 0.20, xa: 0.20}}
+  poacher:               {positions: [ST], weights: {npxg: 0.55, xg_chain: 0.25, aerial_win_pct: 0.20}}
+  target_forward:        {positions: [ST], weights: {aerial_won: 0.30, npxg: 0.30, aerial_win_pct: 0.15, xa: 0.15, ground_duels_won: 0.10}}
+
+# Fallback when only "basic" stats exist (current-season file for non-PL leagues):
+basic_tier_substitutes:
+  npxg: np_goals          # non-penalty goals per 90
+  xa: assists
+  xg_chain: goals_plus_assists
+  # metrics with no basic equivalent are dropped and the remaining weights renormalised

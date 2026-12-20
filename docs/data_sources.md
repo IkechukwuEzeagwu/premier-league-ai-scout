@@ -191,3 +191,23 @@ To compare players "with the best 5 in Europe" on xG, progression and defensive 
 **Still missing:** FBref-style progressive passes and carries. Proxies: `accurateFinalThirdPasses`, `successfulDribbles`, Understat `xg_buildup_under` and `xg_chain_under`.
 
 **Fallback design:** the pipeline accepts any per-player CSV that has the columns defined in `configs/metric_map.yaml`. Until one is available, European players are compared on Transfermarkt's basic stats (minutes, goals, assists per 90) plus market value, and the report labels those comparisons as **"basic-stats only"**.
+
+---
+
+## 8. EA SPORTS FC 27 player data (squads, positions, roles)
+
+Checked 20 Dec 2026; files downloaded and inspected.
+
+| Dataset | Use | What the files contain |
+|---|---|---|
+| **dahipoomjj/ea-fc-27-player-ratings-and-detailed-in-game-stats** (CC0 on Kaggle; v1, 26 Oct 2026) | **FC IQ roles and detailed positions for every club** | `fc27_players_database.csv`: 9,962 Ultimate Team cards × 55 columns, collected from FUT.GG on 24 Oct 2026. Includes `positions` ("CAM, CM"), `fc_iq_roles` ("CAM Playmaker ++: 84.8; CM Playmaker ++: 84.6"; 99.9% filled), `overall`, `age`, `height`, `preferred_foot`, PlayStyles, and 29 in-game attributes. Covers 587 Premier League, 483 La Liga, 465 Serie A, 443 Bundesliga and 377 Ligue 1 cards, plus the Championship, Eredivisie, Liga Portugal, Argentina, MLS, Liga MX and others. |
+| **mikedpad/ea-sports-fc27-player-ratings** (licence "other": unofficial, non-commercial; v4, snapshot 12 Sep 2026) | Full player list and birthdates, to cross-check squads | `players.csv`: 19,789 players (17,849 men's) from EA's public ratings API, with `position`, `alternate_positions`, `birthdate`, a `gender` column, and all EA attributes. **No FC IQ roles**; height and weight are empty in this version. |
+| samteoid/fc-27-players-dataset (ODbL; 11 Oct 2026) | Not used | Scraped from FIFPlay; overlaps the two above |
+
+**Things to handle in code**
+- **Women's teams share club names.** "Man Utd" in the FC IQ file holds 47 base cards, about half from Manchester United Women. Filter with `league == "Premier League"` (or the `gender` column in the mikedpad file).
+- **Special cards:** keep only base cards (`rarity == "Rare"` and similar); drop promo versions (Team of the Week, Future Stars and so on) so each player appears once.
+- **The FC IQ file misses some fringe players.** For the five top leagues, 75-96% of EA's full player list is included. Players without a card get positions from the mikedpad file and no familiarity term.
+- **Snapshot dates:** the squads are as of September-October 2026. Check moves since then against FPL Core `team_history` (Premier League) and the 2026-27 Kaggle file (other leagues).
+- **Licence and IP:** player names, ratings and roles belong to Electronic Arts. The uploaders describe their data as non-commercial and educational. This project uses it the same way and never commits the raw files.
+- **It is game data.** EA ratings are expert opinion built for a video game. The AI Scout uses them only for positions and role familiarity, never as performance evidence.
