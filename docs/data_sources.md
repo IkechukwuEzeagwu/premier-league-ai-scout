@@ -158,12 +158,15 @@ kaggle datasets download -d marcohuiii/english-premier-league-epl-match-data-200
 
 ## 7. European advanced stats: an unresolved gap
 
-To compare players "with the best 5 in Europe" on xG, progression and defensive actions, we need per-90 advanced stats outside the Premier League. Status when checked on 20 Dec 2026:
+To compare players "with the best 5 in Europe" on xG, progression and defensive actions, we need per-90 advanced stats outside the Premier League. Status when checked on 20 Dec 2026. All of these sites use bot protection that blocks automated requests; this project does **not** try to get around that protection:
 
 | Source | Result |
 |---|---|
 | FBref | **Blocked for automated access** (Cloudflare "Just a moment…" challenge, HTTP 403). Its current columns and terms could not be read. |
 | Understat | Returned an error page instead of content. |
+| WhoScored | **Blocked** (Cloudflare "Sorry, you have been blocked", HTTP 403). robots.txt (readable) disallows only `/accounts/`, `/predictions/`, `/users/`; the terms of use page is behind the same block, so it could not be read. |
+| Sofascore (site and `api.sofascore.com`) | **Blocked**: HTTP 403 `{"error": {"code": 403, "reason": "Forbidden"}}` on the homepage, robots.txt, terms page and API |
+| Squawka | **Blocked** (Cloudflare block page, HTTP 403) on the homepage, terms page and sitemap; robots.txt (readable) disallows only `/wp-admin/` and `/cdn-cgi/` |
 | StatsBomb open data | Free, but only selected competitions and seasons |
 | soccerdata (Python package, Apache-2.0) | A scraper for FBref, Understat, WhoScored, Sofascore and others. Its README tells users to follow each site's terms of service, and it does not grant data rights. |
 | Paid providers (Opta, Wyscout, StatsBomb) | Full coverage; costs money |
