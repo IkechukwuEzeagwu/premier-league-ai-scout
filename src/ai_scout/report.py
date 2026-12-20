@@ -604,7 +604,42 @@ def _who(r, link: bool = True) -> str:
             f"{r.payload['horizon']}")
 
 
-def render_decision(decisions: list, a, n, t, cfg: dict, calib: pd.DataFrame) -> str:
+def wider_picks(w, decisions: list) -> list:
+    """(rows, kind) per need, in the sheet's order; a name given for an earlier need is not repeated."""
+    from .wider import picks_for_brief
+    used, out = set(), []
+    for d in decisions:
+        rows, kind = picks_for_brief(w, d.brief, exclude=used)
+        if len(rows):
+            used.update(rows["player_id"])
+        out.append((rows, kind))
+    return out
+
+
+def _wider_line(w, brief: dict, pick: tuple) -> str | None:
+    """One decision-sheet line with the wider-search names for a need."""
+    rows, kind = pick
+    if kind == "none":
+        return None
+    hz = {"short_term": "short term", "medium_term": "medium term", "long_term": "long term"}
+    if kind == "watch":
+        names = "; ".join(f"{r.player_name} ({r.current_club_name}, {r.league}, {int(r.age)}, "
+                          f"{_money(r.market_value_in_eur)})" for r in rows.itertuples())
+        s = w.shortlists[f"{brief['slot']}:{brief['role']}"]
+        why = ("nobody in the Eredivisie, Liga Portugal or Süper Lig clears the bar on the estimate"
+               if s["role"] is not None else "the light data cannot estimate this role")
+        return (f"- **Outside the top five (watch list, no score):** {names}. Here {why}; these are regulars from "
+                "six more leagues, ranked by market value. `05_wider_search.md`.")
+    s = w.shortlists[f"{brief['slot']}:{brief['role']}"]
+    names = "; ".join(f"{r.name} ({r.club_now}, {r.league_2025_26} 2025-26, {int(r.age)}, {_money(r.value_eur)}) "
+                      f"{_range_stars(r)} est., {hz[r.horizon_shown]}" for r in rows.itertuples())
+    how = "clears the bar on the central estimate" if kind == "yes" else "clears the bar only at the top of its range"
+    role = (f" Ranked as {s['role'].replace('_', ' ')}, a stand-in role." if s["substitute"] else "")
+    return (f"- **Outside the top five (estimate, {how}):** {names}.{role} Light data and a league discount: "
+            "scout before comparing with the names above. `05_wider_search.md`.")
+
+
+def render_decision(decisions: list, a, n, t, cfg: dict, calib: pd.DataFrame, w=None) -> str:
     L: list[str] = []
     L.append(f"# {cfg['club']}: decision sheet")
     L.append("")
@@ -641,6 +676,7 @@ def render_decision(decisions: list, a, n, t, cfg: dict, calib: pd.DataFrame) ->
     L.append("For each need: the lead to scout first, then alternatives that answer a different question. Links go "
              "to the scouting reports.")
     L.append("")
+    picks = wider_picks(w, decisions) if w is not None else [None] * len(decisions)
     for i, d in enumerate(decisions, 1):
         b = d.brief
         L.append(f"### {i}. {b['slot']} · {_title(b['role'])} — {b['need_type']}")
@@ -650,8 +686,11 @@ def render_decision(decisions: list, a, n, t, cfg: dict, calib: pd.DataFrame) ->
                                        f"{', '.join(_style_label(s) for s in b['style_reasons'])}."
                                        if b.get("style_reasons") else ""))
         L.append("")
+        wl = _wider_line(w, b, picks[i - 1]) if w is not None else None
         if d.lead is None:
             L.append("No candidate in the grid. Widen the search (other leagues, lower minutes) before deciding.")
+            if wl:
+                L.append(wl)
             L.append("")
             continue
         L.append(f"- **Lead ({d.lead.verdict}):** {_who(d.lead)}")
@@ -663,6 +702,8 @@ def render_decision(decisions: list, a, n, t, cfg: dict, calib: pd.DataFrame) ->
             L.append(f"- **Ready now:** {_who(d.ready_now)}")
         if d.for_later:
             L.append(f"- **One for later:** {_who(d.for_later)}")
+        if wl:
+            L.append(wl)
         mv = d.lead.report.get("must_verify", [])[:3]
         if mv:
             L.append("- **Scouts must answer first:**")
@@ -689,7 +730,19 @@ def render_decision(decisions: list, a, n, t, cfg: dict, calib: pd.DataFrame) ->
              v.player if v else "–", f"€{v.payload['player']['market_value_eur_m']:g}m" if v else "–"]
             for d, v in zip(decisions, value)]
     rows.append(["**Total**", "", f"**€{total(leads):g}m**", "", f"**€{total(value):g}m**"])
-    L.append(_table(["Need", "Leads", "Market value", "Value route", "Market value"], rows))
+    headers = ["Need", "Leads", "Market value", "Value route", "Market value"]
+    if w is not None:
+        wide_total = 0.0
+        for row, (p, kind) in zip(rows, picks):
+            if kind in ("yes", "within error"):
+                r = p.iloc[0]
+                row += [f"{r['name']}" + ("" if kind == "yes" else " (within error)"), _money(r["value_eur"])]
+                wide_total += float(r["value_eur"]) / 1e6 if pd.notna(r["value_eur"]) else 0
+            else:
+                row += ["–" if kind == "none" else "watch list only", "–"]
+        rows[-1] += ["", f"**€{wide_total:.0f}m**"]
+        headers += ["Outside the top five (estimate)", "Market value"]
+    L.append(_table(headers, rows))
     L.append("")
     L.append("Market values are Transfermarkt's from June 2026; fees are usually higher, more so for players with "
              "4+ years left on their contracts and for clubs that do not need to sell. Two centre-back leads in one "
@@ -710,7 +763,10 @@ def render_decision(decisions: list, a, n, t, cfg: dict, calib: pd.DataFrame) ->
     L.append("")
     L.append("- Whether a club will sell, the real fee, wages, or the player's interest in moving.")
     L.append("- Character, adaptation, injuries outside the Premier League, and medical details.")
-    L.append("- Players outside Europe's top five leagues (Brighton's usual markets) and players under 900 minutes.")
+    L.append("- Players outside Europe's top five leagues are covered only in part: estimates from light data for the "
+             "Eredivisie, Liga Portugal and Süper Lig, a watch list for six more leagues, nothing for the "
+             "Championship, South America or Scandinavia outside Denmark (`05_wider_search.md`). Players under 900 "
+             "minutes are not covered.")
     L.append("- Potential is an age-based estimate; the stats are from one season (2025-26).")
     L.append("")
     L.append("## 6. Checks on the method")
@@ -726,6 +782,11 @@ def render_decision(decisions: list, a, n, t, cfg: dict, calib: pd.DataFrame) ->
              f"{', '.join(f'{v} {k}' for k, v in statuses.items())}.")
     L.append("- Backtest and Brighton check (the scout run as of summer 2024 and 2025, and as of the summer before "
              "each Brighton signing): `07_backtest.md`, built with `python -m ai_scout backtest`.")
+    if w is not None:
+        usable = sum(m.usable for m in w.models.values())
+        L.append(f"- Wider search: the light-data estimates pass a cross-validation check for {usable} of "
+                 f"{len(w.models)} roles (R² ≥ 0.5 on top-5 players), with an error of about ±10 score points; "
+                 "they were not backtested on later seasons. `05_wider_search.md`.")
     L.append("")
     return "\n".join(L)
 
@@ -734,10 +795,10 @@ def t_reports(decisions: list) -> list:
     return [r for d in decisions for r in (d.lead, d.cheaper, d.ready_now, d.for_later) if r is not None]
 
 
-def write_decision(decisions: list, a, n, t, cfg: dict, calib: pd.DataFrame, out_dir: Path) -> Path:
+def write_decision(decisions: list, a, n, t, cfg: dict, calib: pd.DataFrame, out_dir: Path, w=None) -> Path:
     out_dir.mkdir(parents=True, exist_ok=True)
     md = out_dir / "06_decision_sheet.md"
-    md.write_text(render_decision(decisions, a, n, t, cfg, calib), encoding="utf-8")
+    md.write_text(render_decision(decisions, a, n, t, cfg, calib, w), encoding="utf-8")
     return md
 
 

@@ -560,6 +560,13 @@ players who clear the short-term bar on the central estimate (Vagiannidis, van R
 signings (15 in all, was 6), and on goals and assists alone O'Riley, De Cuyper and Wieffer would have stood out;
 17 came from leagues no free data covers, including Rutter and João Pedro (Championship).
 
+The decision sheet (`06_decision_sheet.md`) now carries an "Outside the top five" line per need, with up to two
+wider-search names (those clearing the horizon bar on the central estimate, else within error, else the watch
+list), no name repeated across needs, and a matching column in the budget table: Nwaiwu (LCB, €10m),
+Vagiannidis (RB, €8m) and Hubner (RCB, within error, €1m), €19m in all; GK and LB get watch-list names only.
+`python -m ai_scout decision` rebuilds the wider search too; the scouting reports come from the LLM cache when
+their inputs have not changed.
+
 ---
 
 ## 6. Build plan

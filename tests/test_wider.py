@@ -67,3 +67,19 @@ def test_stand_in_role_is_the_most_similar_usable_one():
     assert role_for_brief("stopper", cfg, models) == ("stopper", False)
     w = roles["defender"]["weights"]
     assert abs(weight_similarity(w, w) - 1.0) < 1e-9
+
+
+def test_decision_sheet_picks_do_not_repeat_across_needs():
+    from types import SimpleNamespace
+    from ai_scout.report import wider_picks
+    t = pd.DataFrame({"player_id": [1, 2, 3], "meets_bar": ["yes", "yes", "within error"],
+                      "fc_league": ["Eredivisie", None, None], "est_score": [70, 65, 60]})
+    s = {"role": "stopper", "substitute": True, "tables": {"medium_term": t}}
+    briefs = [{"slot": "LCB", "role": "defender", "horizons": ["medium_term"]},
+              {"slot": "RCB", "role": "bpd", "horizons": ["medium_term"]}]
+    w = SimpleNamespace(shortlists={"LCB:defender": s, "RCB:bpd": s},
+                        watch={"LCB:defender": pd.DataFrame(columns=["player_id"]),
+                               "RCB:bpd": pd.DataFrame(columns=["player_id"])})
+    picks = wider_picks(w, [SimpleNamespace(brief=b) for b in briefs])
+    assert picks[0][0]["player_id"].tolist() == [1, 2] and picks[0][1] == "yes"
+    assert picks[1][0]["player_id"].tolist() == [3] and picks[1][1] == "within error"

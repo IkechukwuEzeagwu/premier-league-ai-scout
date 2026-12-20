@@ -482,3 +482,32 @@ def run_wider(u: Universe, cfg: dict, briefs: list[dict], refresh: bool = False)
         "sofa_last_update": "20 April 2026",
     }
     return Wider(factors, models, pool, shortlists, watch, brighton, coverage, briefs)
+
+
+TOP5_FC_LEAGUES = ("Premier League", "LALIGA EA SPORTS", "Serie A Enilive", "Bundesliga", "Ligue 1 McDonald's")
+
+
+def picks_for_brief(w: Wider, brief: dict, n: int = 2, exclude: set | None = None) -> tuple[pd.DataFrame, str]:
+    """Wider-search names for the decision sheet: players who clear the horizon bar on the
+    central estimate (brief's horizon order), else the best within error. Players who have
+    since joined a top-5 club are left out (they are no longer outside the top five).
+    Returns (rows, kind) with kind 'yes', 'within error', 'watch' or 'none'."""
+    s = w.shortlists[brief_key(brief)]
+    if s["role"] is not None and s["tables"]:
+        rows = []
+        for hz in brief["horizons"]:
+            t = s["tables"].get(hz)
+            if t is not None and len(t):
+                rows.append(t.assign(horizon_shown=hz))
+        d = pd.concat(rows) if rows else pd.DataFrame()
+        if len(d):
+            d = d[~d["fc_league"].isin(TOP5_FC_LEAGUES) & ~d["player_id"].isin(exclude or set())]
+            for kind in ("yes", "within error"):
+                k = d[d["meets_bar"] == kind].drop_duplicates("player_id")
+                if len(k):
+                    return k.head(n), kind
+    wl = w.watch[brief_key(brief)]
+    wl = wl[~wl["player_id"].isin(exclude or set())]
+    if len(wl):
+        return wl.head(n), "watch"
+    return pd.DataFrame(), "none"

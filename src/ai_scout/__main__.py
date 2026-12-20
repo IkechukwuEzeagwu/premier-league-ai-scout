@@ -78,7 +78,12 @@ def main(argv: list[str] | None = None) -> None:
                 if args.command == "decision":
                     from .decision import decide, star_calibration
                     from .report import write_decision
-                    out = write_decision(decide(t.briefs, reps), a, n, t, cfg, star_calibration(u, cfg), out_dir)
+                    from .report import write_wider
+                    from .wider import run_wider
+                    w = run_wider(u, cfg, n.briefs)
+                    figs.wider_figure(w, u, out_dir)
+                    print(f"wrote {write_wider(w, cfg, out_dir)}")
+                    out = write_decision(decide(t.briefs, reps), a, n, t, cfg, star_calibration(u, cfg), out_dir, w)
                     print(f"wrote {out}")
 
 
