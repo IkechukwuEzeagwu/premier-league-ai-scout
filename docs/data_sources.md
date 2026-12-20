@@ -1,0 +1,171 @@
+# Data Sources
+
+This file describes every dataset the projects use: what it contains, how to get it, how the datasets join together, and what is missing. Where a schema is listed, it was read from the source's own documentation or files in December 2026. Re-check it before you build, because these sources change between seasons.
+
+> **Kaggle datasets:** the three Kaggle datasets below could not be inspected while writing these plans, because Kaggle requires a signed-in account to list or download files. Their column lists are therefore **not** given here. Step 0 of each project is to download them and write their real schemas into this file.
+
+---
+
+## 1. Datahub: English Premier League (football-data.co.uk)
+
+- **Link:** https://datahub.io/football/english-premier-league (source repository: https://github.com/datasets/football-datasets)
+- **Origin:** football-data.co.uk, with seasons from 1993 to the current year, updated daily by GitHub Actions.
+- **Licence:** ODC Public Domain Dedication and Licence (PDDL) v1.0.
+- **Grain:** one row per match.
+- **Columns (from the repository's `schema.json`):**
+
+| Column | Meaning |
+|---|---|
+| `Date` | Match date (YYYY-MM-DD) |
+| `HomeTeam`, `AwayTeam` | Team names |
+| `FTHG`, `FTAG`, `FTR` | Full-time home goals, away goals, result (H/D/A) |
+| `HTHG`, `HTAG`, `HTR` | Half-time goals and result |
+| `Referee` | Referee |
+| `HS`, `AS` | Shots |
+| `HST`, `AST` | Shots on target |
+| `HF`, `AF` | Fouls committed |
+| `HC`, `AC` | Corners |
+| `HY`, `AY`, `HR`, `AR` | Yellow cards and red cards |
+
+- **Best for:** long-run history (30+ seasons) for Elo ratings, home advantage, and the match-outcome training set.
+- **Gaps:** no xG, no minute-by-minute events, no player data. The raw football-data.co.uk files also contain bookmaker odds columns (for example `B365H`, `B365D`, `B365A`). Check whether the Datahub version keeps them; if it does not, download the season CSVs from football-data.co.uk directly. Odds are the most important baseline for Project 1.
+
+---
+
+## 2. FPL Core Insights (GitHub: olbauday/FPL-Core-Insights)
+
+- **Link:** https://github.com/olbauday/FPL-Core-Insights
+- **What it is:** official Fantasy Premier League API data, joined to detailed match statistics and ClubElo team ratings. It is refreshed twice a day (07:30 and 17:30 UTC). The data is free to use; the author asks for a link back to the repository.
+- **Seasons present:** `data/2024-2025/`, `data/2025-2026/`, `data/2026-2027/`.
+- **Layout (2025-26 onward):**
+  - Season root: `players.csv`, `teams.csv`, `playerstats.csv`, `gameweek_summaries.csv`, `team_history.csv`
+  - `By Gameweek/GW{x}/`: `fixtures.csv`, `matches.csv`, `players.csv`, `teams.csv`, `playerstats.csv`, `playermatchstats.csv`, `player_gameweek_stats.csv`
+  - `By Tournament/{tournament}/GW{x}/`: the same files, filtered to one competition (Premier League, FA Cup, EFL Cup, Champions League, Europa League, Conference League, friendlies)
+  - 2024-25 uses a different layout: `matches/`, `playermatchstats/`, `players/`, `playerstats/`, `teams/` folders.
+
+### Key tables
+
+**`matches` / `fixtures`** (`fixtures` has the same columns, with stats empty until the match is played)
+- IDs and context: `match_id`, `gameweek`, `kickoff_time`, `home_team`, `away_team`, `finished`
+- Strength: `home_team_elo`, `away_team_elo` (ClubElo rating at kickoff)
+- Result: `home_score`, `away_score`
+- Team stats, each with a `home_` and an `away_` version: `possession`, `expected_goals_xg`, `xg_open_play`, `xg_set_play`, `non_penalty_xg`, `xg_on_target_xgot`, `total_shots`, `shots_on_target`, `big_chances`, `big_chances_missed`, `touches_in_opposition_box`, `accurate_passes(_pct)`, `passes`, `own_half`, `opposition_half`, long balls, crosses, `corners`, `fouls_committed`, `yellow_cards`, `red_cards`, `tackles_won(_pct)`, `interceptions`, `blocks`, `clearances`, `keeper_saves`, duels (ground and aerial), `successful_dribbles(_pct)`, `offsides`
+
+**`playermatchstats`** (one row per player per match)
+- `player_id`, `match_id`, `start_min`, `finish_min`, `minutes_played`
+- Attack: `goals`, `assists`, `xg`, `xa`, `xgot`, `total_shots`, `shots_on_target`, `big_chances_missed`, `penalties_scored`, `penalties_missed`, `touches`, `touches_opposition_box`, `successful_dribbles(_percent)`
+- Passing: `accurate_passes(_percent)`, `chances_created`, `final_third_passes`, `accurate_crosses(_percent)`, `accurate_long_balls(_percent)`
+- Defending: `tackles`, `tackles_won(_percent)`, `interceptions`, `recoveries`, `blocks`, `clearances`, `headed_clearances`, `dribbled_past`, duels won and lost (ground and aerial), `fouls_committed`, `was_fouled`, `offsides`
+- Goalkeeping: `saves`, `goals_conceded`, `team_goals_conceded`, `xgot_faced`, `goals_prevented`, `sweeper_actions`, `high_claim`, `gk_accurate_passes`, `gk_accurate_long_balls`
+- **Note from the README:** use `minutes_played` as the source of truth. Do **not** compute minutes as `finish_min - start_min`, because unused substitutes would then be credited with a full match.
+
+**`players`**: `player_code`, `player_id`, `first_name`, `second_name`, `web_name`, `team_code`, `position` (Goalkeeper / Defender / Midfielder / Forward in the 2026-27 file)
+
+**`playerstats`** (FPL API snapshot, one row per player per gameweek)
+- Availability: `status` (`a` = available, `i` = injured, and so on), `news`, `news_added`, `chance_of_playing_this_round`, `chance_of_playing_next_round`
+- Price and ownership: `now_cost`, `cost_change_*`, `selected_by_percent`, `transfers_in/out(_event)`
+- Season totals: `minutes`, `starts`, `goals_scored`, `assists`, `clean_sheets`, `goals_conceded`, cards, `saves`, `bonus`, `bps`, `total_points`
+- Expected stats: `expected_goals`, `expected_assists`, `expected_goal_involvements`, `expected_goals_conceded`, each also `_per_90`
+- FPL indices: `form`, `influence`, `creativity`, `threat`, `ict_index`, `defensive_contribution(_per_90)`
+- Set pieces: `penalties_order`, `direct_freekicks_order`, `corners_and_indirect_freekicks_order`
+- `gw`: the gameweek of the snapshot
+
+**`player_gameweek_stats`**: the same columns as `playerstats`, but counting stats are converted from season totals to that gameweek only. This is the recommended table for week-by-week analysis.
+
+**`teams`**: `code`, `id`, `name`, `short_name`, `strength*` (FPL ratings, home and away, attack and defence), `pulse_id`, `elo`, `fotmob_name`
+
+**`team_history`**: `player_id`, `gw`, `team_code`, showing which club a player belonged to in each gameweek (this captures mid-season transfers).
+
+### Join keys
+
+```
+matches.home_team / away_team  ──► teams.id
+matches.match_id               ──► playermatchstats.match_id
+playermatchstats.player_id     ──► players.player_id
+playerstats.id                 ──► players.player_id
+players.team_code              ──► teams.code        (note: code, not id)
+```
+
+### Gaps
+- Only 2024-25 onward, so it is too short on its own to train a match model (use Datahub for history).
+- **No transfer market values and no contract lengths.** `now_cost` is the FPL game price, not a transfer fee. This matters for Project 2.
+- No player age or date of birth in `players.csv`.
+- Coverage is Premier League players, plus their cup and European matches. It is not "all of world football".
+
+---
+
+## 3. StatsBomb Open Data (GitHub: hudl/open-data)
+
+- **Link:** https://github.com/hudl/open-data
+- **Format:** JSON exported from the StatsBomb API.
+  - `data/competitions.json`
+  - `data/matches/{competition_id}/{season_id}.json`
+  - `data/events/{match_id}.json`: every on-ball event, with x/y location, timestamp, player, and type
+  - `data/lineups/{match_id}.json`
+  - `data/three-sixty/{match_id}.json`: freeze frames of player positions for selected matches
+  - Event and JSON specifications are in `doc/`.
+- **Premier League coverage:** only **2015/16** and **2003/04** (checked in `competitions.json`). Neither season has 360 data. Other competitions (World Cups, Euros, La Liga, the Women's Super League and others) add many more matches.
+- **Terms:** if you publish anything built on this data, credit StatsBomb as the source and use their logo from the media pack.
+- **Best for:** event-level ideas (comebacks, red-card timing, substitution impact, formation changes). The `Starting XI` and `Tactical Shift` events carry a `tactics.formation` field, which is ready-made ground truth for formation labels.
+- **Tip:** the `statsbombpy` Python package reads this repository directly.
+
+---
+
+## 4. Kaggle datasets (to be documented after download)
+
+| Dataset | Link | Expected use |
+|---|---|---|
+| EPL match data 2000-2025 | https://www.kaggle.com/datasets/marcohuiii/english-premier-league-epl-match-data-2000-2025 | Alternative or extra match history for Project 1. The Kaggle page describes it as "ready-to-use English Premier League match statistics for data science projects". |
+| EPL 2025/26 player stats (GW1-31) | https://www.kaggle.com/datasets/sananmuzaffarov/epl-202526-player-stats-gw131 | Player features for Projects 2 and 3 |
+| Fantasy Premier League 2025-2026 | https://www.kaggle.com/datasets/calvinrostanto/fantasy-premier-league-2025-2026 | FPL price, form and availability (overlaps with FPL Core Insights) |
+
+How to download:
+
+```bash
+pip install kaggle
+```
+
+```bash
+kaggle datasets download -d marcohuiii/english-premier-league-epl-match-data-2000-2025 -p data/raw/kaggle_matches --unzip
+```
+
+(This needs a Kaggle API token in `~/.kaggle/kaggle.json`.)
+
+---
+
+## 5. Data still needed (not in the list above)
+
+| Need | Used by | Notes |
+|---|---|---|
+| **Transfer market values** (history) | Project 2, Project 3 | Transfermarkt-derived public datasets exist on Kaggle and GitHub. Check the licence and terms before use, and never scrape against a site's terms. |
+| Player date of birth | Projects 2 and 3 | Usually in the same Transfermarkt-derived datasets, or in FBref player pages. |
+| Contract expiry dates | Project 2 | Hard to find for free. If unavailable, drop this feature and say so in the write-up. |
+| Bookmaker odds | Project 1 baseline | football-data.co.uk season CSVs |
+| Match footage | Formation recognition, highlight generator | Broadcast footage is copyrighted. Use StatsBomb 360 or tracking data instead, or footage you have rights to. |
+
+---
+
+## 6. Transfermarkt datasets (dcaribou/transfermarkt-datasets), added for the AI Scout
+
+- **Link:** https://github.com/dcaribou/transfermarkt-datasets (Kaggle mirror: `davidcariboo/player-scores`)
+- **Licence:** CC0-1.0
+- **Status (checked 20 Dec 2026): updates are paused.** In the README's words: "The dataset is current to 6 July 2026 … `games` contains nothing after 2026-07-06, `appearances` nothing after 2026-06-28, `player_valuations` nothing after 2026-06-12, and 2026/27 squads are not covered."
+- **Tables (12):** competitions, clubs, players, games, appearances, player_valuations, club_games, game_events, game_lineups, transfers, countries, national_teams.
+- **`players` columns** (read from `dbt/models/base/transfermarkt_scraper/base_players.sql` and `curated/players.sql`): `player_id`, `player_code`, `first_name`, `last_name`, `name`, `date_of_birth`, `city_of_birth`, `country_of_birth`, `country_of_citizenship`, `position`, `sub_position`, `foot`, `height_in_cm`, **`contract_expiration_date`**, `agent_name`, `current_club_id`, `current_club_name`, `current_club_domestic_competition_id`, `current_national_team_id`, `international_caps`, `international_goals`, `last_season`, `market_value_in_eur`, `highest_market_value_in_eur`, `image_url`, `url`
+- **`player_valuations` columns:** `player_id`, `date`, `market_value_in_eur`, `current_club_name`, `current_club_id`, `player_club_domestic_competition_id`
+- **Leagues collected (from `config.yml`):** the top five leagues (GB1, ES1, IT1, L1, FR1), plus the Netherlands, Portugal, Belgium (including play-offs), Turkey, Greece, Scotland, Russia, Ukraine, Denmark, Austria, Switzerland, Poland, Sweden, Norway, the Czech Republic, Croatia, Serbia, Romania, Brazil, Argentina, the USA (MLS), Mexico, Colombia, Saudi Arabia, Japan, South Korea and Australia, along with domestic cups and European club competitions. Ecuador and Paraguay, Brighton's examples, are **not** in the list.
+- **Performance data:** `appearances` holds goals, assists, cards and minutes per game. There is **no xG or advanced stats**.
+
+## 7. European advanced stats: an unresolved gap
+
+To compare players "with the best 5 in Europe" on xG, progression and defensive actions, we need per-90 advanced stats outside the Premier League. Status when checked on 20 Dec 2026:
+
+| Source | Result |
+|---|---|
+| FBref | **Blocked for automated access** (Cloudflare "Just a moment…" challenge, HTTP 403). Its current columns and terms could not be read. |
+| Understat | Returned an error page instead of content. |
+| StatsBomb open data | Free, but only selected competitions and seasons |
+| soccerdata (Python package, Apache-2.0) | A scraper for FBref, Understat, WhoScored, Sofascore and others. Its README tells users to follow each site's terms of service, and it does not grant data rights. |
+| Paid providers (Opta, Wyscout, StatsBomb) | Full coverage; costs money |
+
+**Fallback design:** the pipeline accepts any per-player CSV that has the columns defined in `configs/metric_map.yaml`. Until one is available, European players are compared on Transfermarkt's basic stats (minutes, goals, assists per 90) plus market value, and the report labels those comparisons as **"basic-stats only"**.

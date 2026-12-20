@@ -1,0 +1,10 @@
+data/raw/
+data/interim/
+data/processed/
+!data/**/.gitkeep
+.env
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.kaggle/
