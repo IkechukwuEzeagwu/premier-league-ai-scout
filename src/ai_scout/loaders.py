@@ -148,3 +148,42 @@ def load_fpl_squad(club_aliases: list[str], folder: Path = DATA_RAW / "fpl_core"
         raise ValueError(f"none of {club_aliases} found in FPL Core teams.csv")
     code = team["code"].iloc[0]
     return players[players["team_code"] == code].reset_index(drop=True)
+
+
+FPL_CORE = DATA_RAW / "fpl_core"
+
+
+def fpl_team_code(club_aliases: list[str], season: str = "2026-2027") -> int:
+    teams = pd.read_csv(FPL_CORE / season / "teams.csv")
+    team = teams[teams["name"].isin(club_aliases)]
+    if team.empty:
+        raise ValueError(f"none of {club_aliases} found in FPL Core {season} teams.csv")
+    return int(team["code"].iloc[0])
+
+
+def load_fpl_playerstats(season: str) -> pd.DataFrame:
+    """One row per player per gameweek snapshot (status, news, minutes...), with the
+    season-independent `player_code` added from players.csv."""
+    stats = pd.read_csv(FPL_CORE / season / "playerstats.csv", low_memory=False)
+    players = pd.read_csv(FPL_CORE / season / "players.csv")[["player_id", "player_code"]]
+    return stats.merge(players, left_on="id", right_on="player_id", how="left")
+
+
+def load_fpl_matches(season: str, tournament: str = "prem") -> pd.DataFrame:
+    """Finished matches of one competition, one row per match (home_/away_ columns)."""
+    files = sorted((FPL_CORE / season / "matches").glob("GW*.csv"))
+    if not files:
+        raise FileNotFoundError(f"no match files for {season}; run `python -m ai_scout download`")
+    m = pd.concat([pd.read_csv(f) for f in files], ignore_index=True)
+    m = m[(m["tournament"] == tournament) & (m["finished"] == True)]  # noqa: E712
+    m = m.drop_duplicates("match_id")
+    m["kickoff_time"] = pd.to_datetime(m["kickoff_time"], utc=True, errors="coerce")
+    return m.reset_index(drop=True)
+
+
+def load_transfermarkt(folder: Path = KAGGLE / "transfermarkt") -> pd.DataFrame:
+    """Transfermarkt players (snapshot current to early July 2026)."""
+    tm = pd.read_csv(folder / "players.csv")
+    tm["date_of_birth"] = pd.to_datetime(tm["date_of_birth"], errors="coerce")
+    tm["contract_expiration_date"] = pd.to_datetime(tm["contract_expiration_date"], errors="coerce")
+    return tm

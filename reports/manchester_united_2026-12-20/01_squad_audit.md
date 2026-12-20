@@ -632,3 +632,4 @@ Cross-check with the FPL 2026-27 squad list (35 players): 8 not in the FC 27 squ
 - No 2025-26 top-5-league data (not scored): Harry Amass, Tom Heaton.
 - 2025-26 stats: Kaggle top-5-league dataset (FBref + Understat + Sofascore columns). Squad and positions: EA SPORTS FC 27 data on Kaggle. FC IQ ratings are game data and are shown for role familiarity only; they do not affect the score.
 - 2026-27 minutes: FBref basic stats on Kaggle, season to date.
+- "Club now (FC 27)" is shown only when the FC 27 club differs from the 2025-26 club. FC 27 uses invented names for clubs it has no licence for (for example "Lombardia FC"), so check a move before relying on it.

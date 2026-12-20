@@ -47,3 +47,16 @@ def test_audit_runs_for_man_utd(universe):
         starters = lu["starter"].str.rstrip("*")
         assert starters.is_unique, form
         assert len(lu) == 11
+
+
+def test_needs_run_for_man_utd(universe):
+    from ai_scout.audit import run_audit
+    from ai_scout.needs import run_needs
+    cfg, u = universe
+    n = run_needs(run_audit(u, cfg), cfg, u.anchors)
+    assert len(n.briefs) == 5
+    assert n.combined["combined_need"].is_monotonic_decreasing
+    assert (n.combined["combined_need"] >= 0).all()
+    # a contract date is only used when Transfermarkt lists the player at the club
+    known = n.context.dropna(subset=["contract_until"])
+    assert (known["contract_note"] == "Transfermarkt").all()

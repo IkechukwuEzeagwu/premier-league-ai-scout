@@ -29,10 +29,18 @@ KAGGLE_DATASETS = {
     "fc27_players": "mikedpad/ea-sports-fc27-player-ratings",
 }
 
+# single files from Kaggle datasets: key -> (dataset ref, file name)
+KAGGLE_FILES = {
+    # Transfermarkt (CC0). Snapshot current to early July 2026: contracts and market values.
+    "transfermarkt": ("davidcariboo/player-scores", "players.csv"),
+}
+
 FPL_CORE_BASE = "https://raw.githubusercontent.com/olbauday/FPL-Core-Insights/main/data"
 FPL_CORE_FILES = {
-    "2026-2027": ["players.csv", "teams.csv", "team_history.csv"],
+    "2025-2026": ["players.csv", "teams.csv", "playerstats.csv"],
+    "2026-2027": ["players.csv", "teams.csv", "team_history.csv", "playerstats.csv"],
 }
+FPL_CORE_MATCH_SEASONS = ["2025-2026", "2026-2027"]   # By Gameweek/GW{n}/matches.csv
 
 
 def _kaggle_auth() -> tuple[str, str] | None:
@@ -63,6 +71,40 @@ def download_kaggle(ref: str, dest: Path, force: bool = False) -> Path:
     return dest
 
 
+def download_kaggle_file(ref: str, fname: str, dest: Path, force: bool = False) -> Path:
+    target = dest / fname
+    if target.exists() and not force:
+        return target
+    url = f"https://www.kaggle.com/api/v1/datasets/download/{ref}/{fname}"
+    resp = requests.get(url, auth=_kaggle_auth(), timeout=300)
+    resp.raise_for_status()
+    dest.mkdir(parents=True, exist_ok=True)
+    content = resp.content
+    if content[:2] == b"PK":                      # some files come zipped
+        with zipfile.ZipFile(io.BytesIO(content)) as zf:
+            content = zf.read(zf.namelist()[0])
+    target.write_bytes(content)
+    return target
+
+
+def download_fpl_matches(dest_root: Path, force: bool = False) -> None:
+    """Per-gameweek match stats (Premier League only). Gameweeks not yet played
+    return 404 or an empty file and are skipped."""
+    for season in FPL_CORE_MATCH_SEASONS:
+        dest = dest_root / season / "matches"
+        dest.mkdir(parents=True, exist_ok=True)
+        for gw in range(1, 39):
+            target = dest / f"GW{gw}.csv"
+            if target.exists() and not force:
+                continue
+            url = f"{FPL_CORE_BASE}/{season}/By%20Gameweek/GW{gw}/matches.csv"
+            resp = requests.get(url, timeout=120)
+            if resp.status_code == 404 or len(resp.content) < 50:
+                continue
+            resp.raise_for_status()
+            target.write_bytes(resp.content)
+
+
 def download_fpl_core(dest_root: Path, force: bool = False) -> None:
     for season, files in FPL_CORE_FILES.items():
         dest = dest_root / season
@@ -80,5 +122,9 @@ def download_all(force: bool = False) -> None:
     for key, ref in KAGGLE_DATASETS.items():
         path = download_kaggle(ref, DATA_RAW / "kaggle" / key, force=force)
         print(f"kaggle  {ref:65s} -> {path.relative_to(DATA_RAW.parent.parent)}")
+    for key, (ref, fname) in KAGGLE_FILES.items():
+        path = download_kaggle_file(ref, fname, DATA_RAW / "kaggle" / key, force=force)
+        print(f"kaggle  {ref + '/' + fname:65s} -> {path.relative_to(DATA_RAW.parent.parent)}")
     download_fpl_core(DATA_RAW / "fpl_core", force=force)
-    print("fpl     olbauday/FPL-Core-Insights (2026-27 players, teams, team_history)")
+    download_fpl_matches(DATA_RAW / "fpl_core", force=force)
+    print("fpl     olbauday/FPL-Core-Insights (players, playerstats, matches for 2025-26 and 2026-27)")

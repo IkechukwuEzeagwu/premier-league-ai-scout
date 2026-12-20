@@ -187,3 +187,139 @@ def write_audit(a: Audit, cfg: dict, u_anchors: dict, out_dir: Path) -> Path:
     if rows:
         pd.concat(rows).to_csv(out_dir / "01_squad_audit_slots.csv", index=False)
     return md
+
+
+# ------------------------------------------------------------------ Stage 4: needs
+NEED_ICON = {"upgrade starter": "⬆️", "add depth": "➕", "plan succession": "⏳",
+             "add cover (fitness)": "🩹", "covered": "✅"}
+
+
+def _pct(v: object) -> str:
+    return "–" if v is None or pd.isna(v) else f"{float(v):.0%}"
+
+
+def render_needs(n, cfg: dict) -> str:
+    from .needs import (AGE_RISK_FROM, CONTRACT_RISK_MONTHS, INJURED_GW_THRESHOLD, STYLE_CAP, STYLE_STEP,
+                        STYLE_WEAK_RANK, WEIGHTS)
+    L: list[str] = []
+    L.append(f"# {cfg['club']}: positional needs")
+    L.append("")
+    L.append(f"As of {pd.Timestamp(cfg['as_of_date']):%d %B %Y}. Built on the squad audit (`01_squad_audit.md`).")
+    L.append("")
+    L.append("Brighton's recruitment starts from a positional need agreed with the coach, not from a list of "
+             "available players. This page ranks the needs. The top ones become the briefs that the target "
+             "search (Stage 6) works from.")
+    L.append("")
+    L.append("**How the need score works** (0 = no need, higher = more urgent):")
+    L.append("")
+    L.append(f"- Quality gap ({WEIGHTS['quality']:.0%}): how far the best-XI starter's score is below the average "
+             "of the Premier League top 5 for the slot's role, scaled so 30 points or more = 1.")
+    L.append(f"- Depth gap ({WEIGHTS['depth']:.0%}): 0 if two or more squad players reach 3★ (typical PL starter) "
+             "for the slot, 0.5 if one does, 1 if none does.")
+    L.append(f"- Age ({WEIGHTS['age']:.0%}), contract ({WEIGHTS['contract']:.0%}) and availability "
+             f"({WEIGHTS['availability']:.0%}): the share of the slot (starter 70%, cover 30%) that is aged "
+             f"{AGE_RISK_FROM}+, has {CONTRACT_RISK_MONTHS} months or less left on their contract, or was flagged "
+             f"injured in FPL in {INJURED_GW_THRESHOLD}+ gameweeks of the last 365 days.")
+    L.append(f"- Team-style bonus: +{STYLE_STEP} for each team weakness (United ranked {STYLE_WEAK_RANK}th or "
+             f"lower of 20 this season) linked to the slot's role, up to +{STYLE_CAP}.")
+    L.append("- Formations are combined by weight (4-2-3-1 0.7, 4-3-3 0.3): a slot in both formations counts "
+             "in full, a slot only in 4-3-3 counts 0.3.")
+    L.append("")
+
+    # ---- briefs
+    L.append("## Scouting briefs (top needs)")
+    L.append("")
+    for i, b in enumerate(n.briefs, 1):
+        stars = star_label(b["current_starter_stars"]) if b["current_starter_stars"] is not None else "n/a"
+        L.append(f"{i}. **{b['slot']} · {_title(b['role'])}** — {NEED_ICON.get(b['need_type'], '')} "
+                 f"{b['need_type']} (need {b['combined_need']:.2f}; {b['formations']}). "
+                 f"Current starter: {b['current_starter'].rstrip('*')} {stars}. "
+                 f"Search horizons: {', '.join(h.replace('_', ' ') for h in b['horizons'])}; "
+                 f"minimum target level {star_label(b['target_minimum_stars'])}."
+                 + (" Why: " + "; ".join(b["reasons"]) + "." if b["reasons"] else "")
+                 + (" Team-style reasons: " + ", ".join(_style_label(h) for h in b["style_reasons"]) + "."
+                    if b["style_reasons"] else ""))
+    L.append("")
+
+    # ---- combined table
+    L.append("## All slots, ranked")
+    L.append("")
+    rows = []
+    for r in n.combined.itertuples():
+        starter = r.starter.rstrip("*") + (" *(low sample)*" if r.starter_low_sample else "")
+        rows.append([r.slot, _title(r.role), r.formations, f"{r.combined_need:.2f}",
+                     f"{NEED_ICON.get(r.need_type, '')} {r.need_type}", starter, star_label(r.starter_stars),
+                     f"{r.quality_gap:.2f}", f"{r.depth_gap:.1f}", _pct(r.age_risk), _pct(r.contract_risk),
+                     _pct(r.availability_risk), f"+{r.style_bonus:.2f}" if r.style_bonus else "–"])
+    L.append(_table(["Slot", "Role", "Formations", "Need", "Type", "Starter", "Stars", "Quality gap", "Depth gap",
+                     "Age 30+", "Contract ≤18m", "Injury record", "Style"], rows))
+    L.append("")
+    L.append("Need = combined score across formations. Quality and depth gaps are 0-1; the risk columns are the "
+             "share of the slot (starter 70%, cover 30%) affected.")
+    L.append("")
+
+    # ---- team style
+    if not n.style.empty:
+        L.append("## Team-style check")
+        L.append("")
+        cur = n.style[n.style["season"] == n.style["season"].max()].set_index("metric")
+        prev = n.style[n.style["season"] != n.style["season"].max()].set_index("metric")
+        m_cur = int(cur["matches"].iloc[0])
+        L.append(f"United's per-match averages in the Premier League, {n.style['season'].max()} to date "
+                 f"({m_cur} matches), against the league average. Rank 1 = best of 20. "
+                 "2025-26 is shown for comparison.")
+        L.append("")
+        rows = []
+        for key, r in cur.iterrows():
+            p = prev.loc[key] if key in prev.index else None
+            rows.append([r["label"], f"{r['value']:.2f}", f"{r['league_avg']:.2f}", f"{int(r['rank'])}",
+                         f"{int(p['rank'])}" if p is not None else "–", "⚠️ weakness" if r["weakness"] else ""])
+        L.append(_table(["Metric", "United", "League avg", "Rank 26-27", "Rank 25-26", ""], rows))
+        L.append("")
+        L.append("Weaknesses raise the need score of slots whose role can address them (for example set-piece xG "
+                 "against → goalkeeper and centre-backs). The link between a team number and one position is "
+                 "loose: a high xG against can come from the press, the midfield or the back line. That is why the "
+                 "bonus is small.")
+        L.append("")
+
+    # ---- context
+    L.append("## Squad context: contracts and injuries")
+    L.append("")
+    rows = []
+    for r in n.context.sort_values("age", ascending=False).itertuples():
+        until = f"{r.contract_until:%b %Y}" if pd.notna(r.contract_until) else "unknown"
+        mv = f"€{r.market_value_eur / 1e6:.0f}m" if pd.notna(r.market_value_eur) and r.market_value_eur >= 1e6 else (
+            f"€{r.market_value_eur / 1e3:.0f}k" if pd.notna(r.market_value_eur) else "–")
+        inj = "–" if pd.isna(r.injured_gws) else str(int(r.injured_gws))
+        rows.append([r.name, _fmt(r.age), until, mv, inj, r.injury_note if isinstance(r.injury_note, str) else ""])
+    L.append(_table(["Player", "Age", "Contract until", "Market value (Jun 2026)", "Injured GWs (365 d)",
+                     "Latest injury news"], rows))
+    L.append("")
+    L.append("## Data notes")
+    L.append("")
+    for note in n.notes:
+        L.append(f"- {note}")
+    L.append("- Contracts and market values: Transfermarkt via Kaggle (`davidcariboo/player-scores`), a snapshot "
+             "current to early July 2026. Dates for players who joined after it are not known.")
+    L.append("- Injuries: FPL status flags per gameweek from FPL Core (2025-26 and 2026-27). They cover Premier "
+             "League gameweeks only, so time out while at a club abroad is missed.")
+    L.append("- Team style: FPL Core match stats (Premier League matches only).")
+    L.append("- A starter marked *low sample* played under 900 minutes in 2025-26, so his score, and the gap built "
+             "on it, is less certain.")
+    L.append("")
+    return "\n".join(L)
+
+
+def _style_label(metric: str) -> str:
+    from .needs import STYLE_METRICS
+    return STYLE_METRICS[metric]["label"]
+
+
+def write_needs(n, cfg: dict, out_dir: Path) -> Path:
+    import json
+    out_dir.mkdir(parents=True, exist_ok=True)
+    md = out_dir / "02_needs.md"
+    md.write_text(render_needs(n, cfg), encoding="utf-8")
+    n.combined.to_csv(out_dir / "02_needs.csv", index=False)
+    (out_dir / "02_briefs.json").write_text(json.dumps(n.briefs, indent=2, ensure_ascii=False), encoding="utf-8")
+    return md

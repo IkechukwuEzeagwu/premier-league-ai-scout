@@ -156,6 +156,17 @@ kaggle datasets download -d marcohuiii/english-premier-league-epl-match-data-200
 - **Leagues collected (from `config.yml`):** the top five leagues (GB1, ES1, IT1, L1, FR1), plus the Netherlands, Portugal, Belgium (including play-offs), Turkey, Greece, Scotland, Russia, Ukraine, Denmark, Austria, Switzerland, Poland, Sweden, Norway, the Czech Republic, Croatia, Serbia, Romania, Brazil, Argentina, the USA (MLS), Mexico, Colombia, Saudi Arabia, Japan, South Korea and Australia, along with domestic cups and European club competitions. Ecuador and Paraguay, Brighton's examples, are **not** in the list.
 - **Performance data:** `appearances` holds goals, assists, cards and minutes per game. There is **no xG or advanced stats**.
 
+### 6.1 How the AI Scout uses it (checked 20 Dec 2026)
+
+- Downloaded from the Kaggle mirror (`davidcariboo/player-scores`, file `players.csv`, 50,149 rows; latest `last_season` = 2025). The direct R2 bucket host was not reachable from the build environment.
+- Used for **contract end dates** and **market values** in the needs analysis (Stage 4), and later for the budget tiers.
+- The snapshot predates the summer 2026 window. For example, Senne Lammens is still listed at Royal Antwerp, Carlos Baleba at Brighton and Andrey Santos at Chelsea. A contract date is therefore used only when Transfermarkt already lists the player at the club being audited; otherwise it is reported as unknown. Expired dates for players still in the squad (e.g. Harry Amass, June 2026) are treated as renewed and unknown.
+
+### 6.2 FPL Core files added for the needs analysis
+
+- `data/{season}/playerstats.csv` for 2025-26 and 2026-27: one row per player per gameweek with `status` (a/d/i/s/u/n), `chance_of_playing_next_round`, `news`. A gameweek counts as injured when `status = i`, or `status = d` with a chance of 25% or less. Players are linked across seasons by `player_code` (from `players.csv`).
+- `data/{season}/By Gameweek/GW{n}/matches.csv`: match stats per side (possession, xG, set-piece xG, big chances, crosses, duels...). Only `tournament = prem` rows that are `finished` are used. 2025-26 is complete; 2026-27 runs to gameweek 16 (last kickoff 19 Dec 2026).
+
 ## 7. European advanced stats
 
 To compare players "with the best 5 in Europe" on xG, progression and defensive actions, we need per-90 advanced stats outside the Premier League. Status when checked on 20 Dec 2026. All of these sites use bot protection that blocks automated requests; this project does **not** try to get around that protection:

@@ -231,6 +231,16 @@ FUNCTION needs(audit, cfg):
 
 Team-style check: compare United's team profile (from FPL Core `matches`: possession, long-ball share, crosses, xG against from set plays) with the profile the formation needs, then raise `need_score` for slots linked to weaknesses. For example, high xG conceded from crosses raises the score for `dominant_cb`.
 
+**As built (20 Dec 2026)** — `src/ai_scout/needs.py`, report `02_needs.md`, briefs `02_briefs.json`:
+
+- `best` is the starter of the best XI from the audit (one player per slot), not the slot maximum, so one player cannot cover two needs.
+- Depth counts squad players at 3★ or more for the slot (a typical PL starter) instead of a fixed score of 60, so it means the same for every role.
+- The age, contract and availability shares weight the starter 70% and the cover 30%.
+- Contracts come from Transfermarkt; unknown dates count as no risk and are listed in the report. Availability comes from FPL gameweek flags (8+ injured gameweeks in the last 365 days ≈ 60 days).
+- A fifth type, **add cover (fitness)**, covers slots whose starter has a long injury record but no other gap.
+- Team-style check: 11 match metrics from FPL Core. A metric where the club ranks 14th-20th this season is a weakness and adds +0.05 (max +0.10) to slots whose role group is linked to it.
+- Formations are combined by weight; the top 5 slots become briefs with a need type, search horizons, a minimum star level and the reasons.
+
 ### Stage 5: The 5-star rating
 
 Stars are **anchored to benchmark groups**, not to arbitrary cut-offs, so "5 stars" always means "as good as the best in Europe at this role".
@@ -396,8 +406,8 @@ Example grid layout (for one need):
 | 2 | Per-90 table, shrinkage, league-strength adjustment | Per-90 + shrinkage done; league-strength adjustment not yet |
 | 3 | Role scoring + star anchors; unit tests | Done |
 | 4 | Squad audit for Manchester United (first output to review) | Done: `reports/manchester_united_2026-12-20/01_squad_audit.md` |
-| 5 | Needs analysis + team-style check | Next |
-| 6 | Growth model (stars_potential), risk score, market-inefficiency index | |
+| 5 | Needs analysis + team-style check | Done: `reports/manchester_united_2026-12-20/02_needs.md` |
+| 6 | Growth model (stars_potential), risk score, market-inefficiency index | Next |
 | 7 | 3 × 3 target grid + shadow squad | |
 | 8 | LLM reports + fact checker | |
 | 9 | Backtest + write-up | |
@@ -408,7 +418,8 @@ Example grid layout (for one need):
 ```bash
 pip install -e ".[dev]"
 python -m ai_scout download          # needs a Kaggle account (KAGGLE_USERNAME / KAGGLE_KEY or ~/.kaggle/kaggle.json)
-python -m ai_scout audit --config configs/man_utd.yaml
+python -m ai_scout audit --config configs/man_utd.yaml   # 01_squad_audit.md
+python -m ai_scout needs --config configs/man_utd.yaml   # 01 + 02_needs.md and 02_briefs.json
 pytest
 ```
 

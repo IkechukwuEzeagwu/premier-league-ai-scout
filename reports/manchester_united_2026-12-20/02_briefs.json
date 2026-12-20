@@ -1,0 +1,111 @@
+[
+  {
+    "slot": "LCB",
+    "role": "defender",
+    "formations": "4-2-3-1, 4-3-3",
+    "need_type": "plan succession",
+    "combined_need": 0.439,
+    "current_starter": "Harry Maguire",
+    "current_starter_stars": 3.5,
+    "target_minimum_stars": 3.5,
+    "horizons": [
+      "long_term",
+      "medium_term"
+    ],
+    "reasons": [
+      "starter 63 vs PL top-5 average 73",
+      "starter Harry Maguire: age 33, contract to Jun 2027"
+    ],
+    "style_reasons": [
+      "xg_against",
+      "xg_set_play_against",
+      "big_chances_against"
+    ]
+  },
+  {
+    "slot": "GK",
+    "role": "ball_playing_keeper",
+    "formations": "4-2-3-1, 4-3-3",
+    "need_type": "add depth",
+    "combined_need": 0.345,
+    "current_starter": "Senne Lammens",
+    "current_starter_stars": 3.5,
+    "target_minimum_stars": 3.0,
+    "horizons": [
+      "medium_term",
+      "short_term"
+    ],
+    "reasons": [
+      "starter 49 vs PL top-5 average 60",
+      "cover Karl Darlow: age 36"
+    ],
+    "style_reasons": [
+      "xg_set_play_against"
+    ]
+  },
+  {
+    "slot": "RB",
+    "role": "wingback",
+    "formations": "4-2-3-1, 4-3-3",
+    "need_type": "upgrade starter",
+    "combined_need": 0.335,
+    "current_starter": "Diogo Dalot",
+    "current_starter_stars": 3.0,
+    "target_minimum_stars": 3.5,
+    "horizons": [
+      "short_term",
+      "medium_term"
+    ],
+    "reasons": [
+      "starter 63 vs PL top-5 average 84"
+    ],
+    "style_reasons": [
+      "big_chances_against"
+    ]
+  },
+  {
+    "slot": "RCB",
+    "role": "ball_playing_defender",
+    "formations": "4-2-3-1, 4-3-3",
+    "need_type": "plan succession",
+    "combined_need": 0.33,
+    "current_starter": "Lisandro Martínez",
+    "current_starter_stars": 3.5,
+    "target_minimum_stars": 3.5,
+    "horizons": [
+      "long_term",
+      "medium_term"
+    ],
+    "reasons": [
+      "starter 66 vs PL top-5 average 76",
+      "starter Lisandro Martínez: contract to Jun 2027"
+    ],
+    "style_reasons": [
+      "xg_against",
+      "xg_set_play_against",
+      "big_chances_against"
+    ]
+  },
+  {
+    "slot": "LB",
+    "role": "attacking_wingback",
+    "formations": "4-2-3-1, 4-3-3",
+    "need_type": "plan succession",
+    "combined_need": 0.255,
+    "current_starter": "Patrick Dorgu",
+    "current_starter_stars": 4.0,
+    "target_minimum_stars": 4.0,
+    "horizons": [
+      "long_term",
+      "medium_term"
+    ],
+    "reasons": [
+      "starter 84 vs PL top-5 average 87",
+      "starter Patrick Dorgu: injured in 16 gameweeks of the last year",
+      "cover Luke Shaw: age 31, contract to Jun 2027"
+    ],
+    "style_reasons": [
+      "big_chances_against"
+    ]
+  }
+]
